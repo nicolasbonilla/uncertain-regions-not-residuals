@@ -1,0 +1,20 @@
+name: tests
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -r requirements.txt
+      - name: the signs against all paths, the last check, the twins
+        run: python tests/test_all.py
+      - name: the examples
+        run: |
+          python examples/02_twins.py
+          python examples/01_leftovers_or_doubts.py 5 0.004 20000

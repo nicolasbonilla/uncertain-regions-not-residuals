@@ -1,0 +1,104 @@
+{
+ "control": {
+  "shots_done": 524288,
+  "shots_asked": 524288,
+  "bases": [
+   "X",
+   "Z"
+  ],
+  "published_q_per_round": 0.00476937491190163,
+  "q_per_round_ours": 0.004826659390432725,
+  "our_standard_error": 3.318889893587403e-05,
+  "z": 1.7260132263434436,
+  "q_per_round_plain_matching_ours": 0.005223662046891425,
+  "complete": true,
+  "passed": true
+ },
+ "tables": {
+  "strings": 1232,
+  "on_path": 1169,
+  "half_rule_equals_pipeline": 1169,
+  "lightest_path_is_the_line": true,
+  "count_rule": true,
+  "worlds": [
+   [
+    "X",
+    21,
+    21
+   ],
+   [
+    "X",
+    31,
+    31
+   ]
+  ],
+  "top_extra": 0,
+  "all_strings_present": true,
+  "tables_complete": [
+   true,
+   true,
+   true
+  ],
+  "clash": {
+   "bulk": 0,
+   "top": 0,
+   "bottom": 0,
+   "c": 0,
+   "c_vs_delta": 0
+  },
+  "entries": {
+   "bulk": 1024,
+   "top": 1024,
+   "bottom": 512
+  },
+  "sizes": {
+   "bulk": 1024,
+   "c": 512,
+   "top": 1024,
+   "bottom": 512
+  },
+  "bulk_anomalies": 0,
+  "edge_entries_from_exact_string": 512,
+  "edge_table_two_sums_differ": 0,
+  "edge_table_readings_agree": true,
+  "bulk_clean": true,
+  "clean": true,
+  "top_not_ok": 48,
+  "bottom_not_ok": 0,
+  "ratio": "13/7",
+  "ratio_float": 1.8571428571428572,
+  "ratio_second_programme": "13/7",
+  "certificate_holds": true,
+  "potential_range": 16,
+  "witness": "0101010110011",
+  "level_H": 2,
+  "corrects": 155,
+  "edge_table": "00000000000000000000000000000000000000001111001111111111111111110000000011010000111111110000110000000000000000001111001100000000000000000000000000000000000000000000000011110010111111110010111100000000000000000000000000000000000000001111001011111111000011110000000000000000000000000000000000000000111100111111111111111111000000000000000011111111000011000000000000000000111100110000110000000000000000000000000000000000000000001111001111111111001111110000000000000000111100110000000000000000110100001111111100001100",
+  "entries_different_from_reference": 11,
+  "records_against_tables_differences": 0,
+  "w_min": {
+   "21": 7,
+   "25": 8,
+   "31": 10,
+   "41": 12,
+   "61": 18,
+   "101": 28
+  },
+  "worlds_seen": [
+   [
+    21,
+    21,
+    "X",
+    "qadapt-fast-best"
+   ],
+   [
+    31,
+    31,
+    "X",
+    "qadapt-fast-best"
+   ]
+  ]
+ },
+ "entries_different_from_first_checkpoint": 12,
+ "outcome": "a"
+}

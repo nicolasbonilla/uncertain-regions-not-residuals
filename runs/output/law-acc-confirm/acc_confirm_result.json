@@ -1,0 +1,98 @@
+{
+ "tag": "acc_confirm",
+ "predictions_sha256": "ec200db4dd83f0b83ab2d43f208b20d24b6227e707fc60f50e26da00106c3cca",
+ "distances": {
+  "33": {
+   "T": 33,
+   "min_path": {
+    "w_min": 125.97401038864771,
+    "boundary_path_weight": 125.97401038864771,
+    "attained_by": "the boundary-to-boundary path",
+    "edges": 33,
+    "diagonal_weight": 125.97401038864777,
+    "diagonal_minus_w_min": 5.684341886080802e-14,
+    "lightest_path_is_the_diagonal": true,
+    "interior_loops_all_even": true,
+    "seconds": 0.6915328502655029
+   },
+   "count_rule": true,
+   "tally": {
+    "smallest failing, whole path": {
+     "n": 12,
+     "residual_as_predicted": 12,
+     "on_path_as_predicted": 12,
+     "outcome_as_predicted": 12,
+     "wrong": 12,
+     "exact_proof_holds": 6,
+     "exact_proof_asked": 6
+    },
+    "near miss, whole path": {
+     "n": 12,
+     "residual_as_predicted": 12,
+     "on_path_as_predicted": 12,
+     "outcome_as_predicted": 12,
+     "wrong": 0,
+     "exact_proof_holds": 0,
+     "exact_proof_asked": 0
+    },
+    "random": {
+     "n": 30,
+     "residual_as_predicted": 30,
+     "on_path_as_predicted": 30,
+     "outcome_as_predicted": 30,
+     "wrong": 7,
+     "exact_proof_holds": 0,
+     "exact_proof_asked": 0
+    }
+   },
+   "w_min_path_predicted": 10,
+   "w_min_interior_predicted": null
+  },
+  "41": {
+   "T": 41,
+   "min_path": {
+    "w_min": 156.94227120740175,
+    "boundary_path_weight": 156.94227120740175,
+    "attained_by": "the boundary-to-boundary path",
+    "edges": 41,
+    "diagonal_weight": 156.94227120740175,
+    "diagonal_minus_w_min": 0.0,
+    "lightest_path_is_the_diagonal": true,
+    "interior_loops_all_even": true,
+    "seconds": 1.4527630805969238
+   },
+   "count_rule": true,
+   "tally": {
+    "smallest failing, whole path": {
+     "n": 12,
+     "residual_as_predicted": 12,
+     "on_path_as_predicted": 12,
+     "outcome_as_predicted": 12,
+     "wrong": 12,
+     "exact_proof_holds": 6,
+     "exact_proof_asked": 6
+    },
+    "near miss, whole path": {
+     "n": 2,
+     "residual_as_predicted": 2,
+     "on_path_as_predicted": 2,
+     "outcome_as_predicted": 2,
+     "wrong": 0,
+     "exact_proof_holds": 0,
+     "exact_proof_asked": 0
+    },
+    "random": {
+     "n": 30,
+     "residual_as_predicted": 30,
+     "on_path_as_predicted": 30,
+     "outcome_as_predicted": 30,
+     "wrong": 5,
+     "exact_proof_holds": 0,
+     "exact_proof_asked": 0
+    }
+   },
+   "w_min_path_predicted": 12,
+   "w_min_interior_predicted": null
+  }
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "controls": [],
+ "sizes": {
+  "d3": {
+   "shots": 360000,
+   "accurate": 32157,
+   "accurate_list": 32235,
+   "plain": 37611,
+   "fast": 32477,
+   "matching": 30137,
+   "accurate_proof": 31717,
+   "accurate_rule": 31463,
+   "fast_rule": 31619,
+   "per_cycle": {
+    "accurate": 0.007512450980007246,
+    "accurate_list": 0.007532442762279323,
+    "plain": 0.008934370968757321,
+    "fast": 0.007594530602856753,
+    "matching": 0.006998076937375308,
+    "accurate_proof": 0.0073998588607587235,
+    "accurate_rule": 0.0073350028211340845,
+    "fast_rule": 0.007374823523029428
+   },
+   "pairs": {
+    "accurate against fast": {
+     "only_first_wrong": 3799,
+     "only_second_wrong": 4119,
+     "p": 0.000336567058281416
+    },
+    "accurate against plain": {
+     "only_first_wrong": 9509,
+     "only_second_wrong": 14963,
+     "p": 1.9145925106819168e-268
+    },
+    "matching against accurate": {
+     "only_first_wrong": 8301,
+     "only_second_wrong": 10321,
+     "p": 1.2667848566975997e-49
+    },
+    "accurate_rule against accurate": {
+     "only_first_wrong": 1588,
+     "only_second_wrong": 2282,
+     "p": 5.738556483617145e-29
+    },
+    "accurate_rule against matching": {
+     "only_first_wrong": 8039,
+     "only_second_wrong": 6713,
+     "p": 9.620188495441555e-28
+    }
+   }
+  },
+  "d5": {
+   "shots": 160000,
+   "accurate": 7498,
+   "accurate_list": 7353,
+   "plain": 10692,
+   "fast": 8822,
+   "matching": 6963,
+   "accurate_proof": 7338,
+   "accurate_rule": 6893,
+   "fast_rule": 7432,
+   "per_cycle": {
+    "accurate": 0.003770804788500226,
+    "accurate_list": 0.003694534317668141,
+    "plain": 0.005487598520644454,
+    "fast": 0.004473820606067214,
+    "matching": 0.00349008817358637,
+    "accurate_proof": 0.0036866522910620203,
+    "accurate_rule": 0.0034534994170000166,
+    "fast_rule": 0.0037360711317074857
+   },
+   "pairs": {
+    "accurate against fast": {
+     "only_first_wrong": 1593,
+     "only_second_wrong": 2917,
+     "p": 1.2003789902063329e-87
+    },
+    "accurate against plain": {
+     "only_first_wrong": 2885,
+     "only_second_wrong": 6079,
+     "p": 7.813394112165233e-255
+    },
+    "matching against accurate": {
+     "only_first_wrong": 2584,
+     "only_second_wrong": 3119,
+     "p": 1.4813823291747176e-12
+    },
+    "accurate_rule against accurate": {
+     "only_first_wrong": 283,
+     "only_second_wrong": 888,
+     "p": 4.2628227847735004e-73
+    },
+    "accurate_rule against matching": {
+     "only_first_wrong": 2231,
+     "only_second_wrong": 2301,
+     "p": 0.30538470737523316
+    }
+   }
+  },
+  "d7": {
+   "shots": 100000,
+   "accurate": 2935,
+   "accurate_list": 2693,
+   "plain": 4131,
+   "fast": 3639,
+   "matching": 2235,
+   "accurate_proof": 2845,
+   "accurate_rule": 2182,
+   "fast_rule": 2355,
+   "per_cycle": {
+    "accurate": 0.0023212634788412068,
+    "accurate_list": 0.00212488469870864,
+    "plain": 0.0033056969551840676,
+    "fast": 0.0028978933503456816,
+    "matching": 0.0017557505546588192,
+    "accurate_proof": 0.002248121419793081,
+    "accurate_rule": 0.0017132452905257445,
+    "fast_rule": 0.0018521499923958573
+   },
+   "pairs": {
+    "accurate against fast": {
+     "only_first_wrong": 892,
+     "only_second_wrong": 1596,
+     "p": 1.057312624505181e-45
+    },
+    "accurate against plain": {
+     "only_first_wrong": 1495,
+     "only_second_wrong": 2691,
+     "p": 3.2768832465424325e-77
+    },
+    "matching against accurate": {
+     "only_first_wrong": 1047,
+     "only_second_wrong": 1747,
+     "p": 2.5011230521849637e-40
+    },
+    "accurate_rule against accurate": {
+     "only_first_wrong": 123,
+     "only_second_wrong": 876,
+     "p": 1.246728503646278e-140
+    },
+    "accurate_rule against matching": {
+     "only_first_wrong": 871,
+     "only_second_wrong": 924,
+     "p": 0.21967738522987293
+    }
+   }
+  }
+ },
+ "guesses": {
+  "A1": {
+   "values": {
+    "3": 0.8549892318736539,
+    "5": 0.7012719790497568,
+    "7": 0.7104817235536189
+   },
+   "holds": {
+    "3": true,
+    "5": false,
+    "7": true
+   }
+  },
+  "A2": {
+   "values": {
+    "3": 0.007512450980007246,
+    "5": 0.003770804788500226,
+    "7": 0.0023212634788412068
+   },
+   "holds": true
+  },
+  "A3": {
+   "values": {
+    "3": 0.9901468731717831,
+    "5": 0.8499206529131716,
+    "7": 0.8065402583127232
+   },
+   "holds": true
+  },
+  "A4": {
+   "values": {
+    "3": 0.9784183847995771,
+    "5": 0.9193118164843959,
+    "7": 0.7434412265758092
+   },
+   "holds": {
+    "3": true,
+    "5": true,
+    "7": true
+   }
+  },
+  "A5": {
+   "values": {
+    "3": 0.9371831949497776,
+    "5": 0.9286476393704988,
+    "7": 0.7614991482112436
+   },
+   "holds": true
+  },
+  "against": {
+   "met": false
+  }
+ }
+}

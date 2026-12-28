@@ -1,0 +1,136 @@
+{
+ "fast": {
+  "runs": 740000,
+  "strong": 32830,
+  "released": 43974,
+  "delta only": {
+   "errors": 32039,
+   "strong": 32830,
+   "worse": 5935,
+   "better": 6726,
+   "ratio": [
+    0.9759061833688699,
+    0.969188505211814,
+    0.9826238615259258
+   ],
+   "share": 0.10995331734090646,
+   "runs in doubt": 0.13712432432432434,
+   "answers that differ": 0
+  },
+  "room only": {
+   "errors": 34623,
+   "strong": 32830,
+   "worse": 10991,
+   "better": 9198,
+   "ratio": [
+    1.0546146816935729,
+    1.046131815968149,
+    1.0630975474189968
+   ],
+   "share": 0.058174749624378796,
+   "runs in doubt": 0.07177297297297297,
+   "answers that differ": 760
+  },
+  "both": {
+   "errors": 31695,
+   "strong": 32830,
+   "worse": 4531,
+   "better": 5666,
+   "ratio": [
+    0.965427962229668,
+    0.9593992938070864,
+    0.9714566306522495
+   ],
+   "share": 0.12712353423093387,
+   "runs in doubt": 0.15440675675675675,
+   "answers that differ": 0
+  },
+  "runs with no sign": {
+   "runs": 625739,
+   "released": 13382,
+   "strong": 14472
+  },
+  "runs with only delta": {
+   "runs": 61149,
+   "released": 11021,
+   "strong": 8254
+  },
+  "runs with only room": {
+   "runs": 12789,
+   "released": 2211,
+   "strong": 1940
+  },
+  "runs with both signs": {
+   "runs": 40323,
+   "released": 17360,
+   "strong": 8164
+  }
+ },
+ "accurate": {
+  "runs": 740000,
+  "strong": 32830,
+  "released": 36432,
+  "delta only": {
+   "errors": 30077,
+   "strong": 32830,
+   "worse": 5845,
+   "better": 8598,
+   "ratio": [
+    0.9161437709412124,
+    0.908968903292669,
+    0.9233186385897557
+   ],
+   "share": 0.06676262828098153,
+   "runs in doubt": 0.0846391891891892,
+   "answers that differ": 0
+  },
+  "room only": {
+   "errors": 31454,
+   "strong": 32830,
+   "worse": 8400,
+   "better": 9776,
+   "ratio": [
+    0.9580871154431922,
+    0.9500382559583671,
+    0.9661359749280174
+   ],
+   "share": 0.0416224708873035,
+   "runs in doubt": 0.051563513513513515,
+   "answers that differ": 352
+  },
+  "both": {
+   "errors": 30119,
+   "strong": 32830,
+   "worse": 4511,
+   "better": 7222,
+   "ratio": [
+    0.9174230886384405,
+    0.9109562842559182,
+    0.9238898930209627
+   ],
+   "share": 0.08212118247442204,
+   "runs in doubt": 0.10202162162162162,
+   "answers that differ": 0
+  },
+  "runs with no sign": {
+   "runs": 664504,
+   "released": 15541,
+   "strong": 18114
+  },
+  "runs with only delta": {
+   "runs": 37339,
+   "released": 7377,
+   "strong": 6145
+  },
+  "runs with only room": {
+   "runs": 12863,
+   "released": 2466,
+   "strong": 2526
+  },
+  "runs with both signs": {
+   "runs": 25294,
+   "released": 11048,
+   "strong": 6045
+  }
+ }
+}

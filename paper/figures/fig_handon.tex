@@ -1,0 +1,37 @@
+\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\scriptsize,
+  arr/.style={-{Stealth[length=1.7mm,width=1.3mm]},line width=.6pt,draw=ink2},
+  det/.style={circle,draw=ink2,line width=.5pt,fill=white,minimum size=2.1mm,inner sep=0pt},
+  evt/.style={circle,draw=event,line width=.5pt,fill=event,minimum size=2.1mm,inner sep=0pt},
+  num/.style={circle,draw=ink2,line width=.5pt,fill=white,minimum size=3.5mm,inner sep=0pt},
+  numevt/.style={num,draw=event,line width=1pt},
+  edge/.style={draw=black!28,line width=.6pt},
+  flt/.style={draw=commit,line width=2.2pt},
+  cor/.style={draw=advice,line width=2.2pt},
+  side/.style={draw=ink2,line width=1.6pt,line cap=round},
+  lab/.style={font=\sffamily\scriptsize,align=left,inner sep=0pt}]
+\node[anchor=north west,inner sep=0pt] at (0,0) {\includegraphics{figures/fig_run}};
+\node[font=\sffamily\bfseries\small] at (.1,-.12) {a};
+\begin{scope}[shift={(10.15,-7.05)}]
+\node[font=\sffamily\bfseries\small] at (-.2,6.93) {b};
+\node[lab,anchor=west] at (.1,6.93) {two sets of three faults at $d=7$ leave the same event};
+\def\pathrow#1#2#3#4{%
+  \draw[side] (0,#1-.17)--(0,#1+.17); \draw[side] (4.62,#1-.17)--(4.62,#1+.17);
+  \draw[edge] (0,#1)--(4.62,#1);
+  \foreach \i in {#2} {\draw[flt] (\i*.66,#1)--(\i*.66+.66,#1);}
+  \foreach \i in {#3} {\draw[cor] (\i*.66,#1)--(\i*.66+.66,#1);}
+  \foreach \i in {1,...,6} {\node[det] at (\i*.66,#1) {};}
+  \foreach \i in {#4} {\node[evt] at (\i*.66,#1) {};}}
+\pathrow{6.15}{1,2,3}{}{1,4}
+\pathrow{4.85}{}{0}{4}
+\pathrow{3.25}{4,5,6}{}{4}
+\pathrow{1.95}{}{}{4}
+\node[lab,anchor=west] at (4.85,6.15) {three faults\\ on the left};
+\node[lab,anchor=west] at (4.85,4.85) {what is left has to\\ be joined to the left};
+\node[lab,anchor=west] at (4.85,3.25) {three faults\\ on the right};
+\node[lab,anchor=west] at (4.85,1.95) {what is left has to\\ be joined to the right};
+\draw[arr] (.33,5.93)--node[right,inner sep=4pt]{the network takes the left event for an isolated fault} (.33,5.07);
+\draw[arr] (.33,3.03)--node[right,inner sep=4pt]{nothing to clear within its view} (.33,2.17);
+
+\node[lab,anchor=north west,font=\sffamily\scriptsize\bfseries,text width=7.0cm] at (0,1.12) {The same leftover needs opposite answers:\\ no second decoder can be right on both.};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,13 @@
+{
+ "graphs": 328,
+ "corrections": 20320,
+ "choices": 25560,
+ "choices_with_proof": 23643,
+ "several_pieces": 438,
+ "wrong_pairs_with_proof": 2182248,
+ "wrong_pairs": 2295254,
+ "flips": 27378,
+ "least_ratio_over_beta": 0.9999999999999998,
+ "least_ratio": 0.09090909090909091,
+ "seconds": 75.3
+}

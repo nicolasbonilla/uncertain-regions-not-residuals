@@ -1,0 +1,22 @@
+{
+ "repository": "github.com/LangeMoritz/GNN_decoder",
+ "commit": "15d8443bedf7862ef72ec1b5239ecd01163eb8d6",
+ "licence": "MIT",
+ "article": "Lange et al., Phys. Rev. Research 7, 023181 (2025), arXiv:2307.01241",
+ "files": {
+  "GNN_decoder/LICENSE": "4922accf65d1eb1d41a40b6a65a6d962b00bfc44c10e564efdef729e19293c55",
+  "GNN_decoder/README.md": "a3dd0f7aa563f6f32412f327591107f65efaf7adf939ed74d3891e587f602d3e",
+  "GNN_decoder/requirements.txt": "f726ff188ab89eac3a6ca8314fa0f56c0fde910c7c8e80e8cf8c546015744330",
+  "GNN_decoder/config_surface_codes_3_3.yaml": "3f1ad86fe7b02d82cdaa5f75e7876bcd2a3fd014489be674fe01a3f6f095807c",
+  "GNN_decoder/config_surface_codes_9_3.yaml": "a3784f127963a59a17de978b0dafc75d1c15e71a48ee90e9b892a7c735c828f4",
+  "GNN_decoder/train_nn.py": "cf8ba5d3eec029284ba9cbf11b28313fc62c5f7d5f5bfcbf043f814d3cf32ee2",
+  "GNN_decoder/src/decoder.py": "f35fbb9f6772ca3349ecc1c8fb3dca36e8b705a8faabb6854fe8de92797896d1",
+  "GNN_decoder/src/gnn_models.py": "1e5392fe3a07a319ab18992fa334654f397472dfec7a2ca64814e2993b129f0b",
+  "GNN_decoder/src/graph_representation.py": "d48aeb232ab054ca1df86291f28887c3255bb07a2f25abfa21f8297a5aa253d1",
+  "GNN_decoder/src/utils.py": "44c003235abcc5e2f2290dc7b84b6eaad82c737c1466046acde3b99e643132dd",
+  "GNN_decoder/models/circuit_level_noise/d3/d3_d_t_3.pt": "f90d7a2786070397697d1e9f514f96f66b822fe5be8bb9830652533e1ef9d2ae",
+  "GNN_decoder/models/circuit_level_noise/d5/d5_d_t_5.pt": "9a0fc6607a8c0ea3aa73dd243223460c7037cf76884228338928d8a26ae0a7cf",
+  "GNN_decoder/models/circuit_level_noise/d7/d7_d_t_7.pt": "14bcfca05757064d9931f45e315023a020f007a7c557bad40d051c10544bda9b",
+  "GNN_decoder/models/circuit_level_noise/d9/d9_d_t_9.pt": "8b3d1af756a9feef89576682720bdee1283fefa8a18a367913baab1a1c5ab2c2"
+ }
+}

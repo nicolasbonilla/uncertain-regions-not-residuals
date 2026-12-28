@@ -1,0 +1,213 @@
+{
+ "level_2_2_1": {
+  "9": {
+   "plain": 5,
+   "with_matching": 4,
+   "best_second_decoder": 4,
+   "twins": {
+    "F": "111100000",
+    "G": "000011011",
+    "left_F": "111100000"
+   }
+  },
+  "11": {
+   "plain": 6,
+   "with_matching": 5,
+   "best_second_decoder": 5,
+   "twins": {
+    "F": "11011000000",
+    "G": "00000111011",
+    "left_F": "11111000000"
+   }
+  },
+  "13": {
+   "plain": 7,
+   "with_matching": 6,
+   "best_second_decoder": 6,
+   "twins": {
+    "F": "1101100000000",
+    "G": "0000011011011",
+    "left_F": "1111100000000"
+   }
+  },
+  "15": {
+   "plain": 8,
+   "with_matching": 6,
+   "best_second_decoder": 6,
+   "twins": {
+    "F": "111101100000000",
+    "G": "000000011011011",
+    "left_F": "111111100000000"
+   }
+  },
+  "21": {
+   "plain": 11,
+   "with_matching": 8,
+   "best_second_decoder": 8,
+   "twins": {
+    "F": "111101101100000000000",
+    "G": "000000000011011011011",
+    "left_F": "111111111100000000000"
+   }
+  },
+  "ratio": {
+   "mean_faults_of_the_pair_per_edge": "2/3",
+   "rho_star": "3/2",
+   "proved_no_lighter_cycle": true
+  }
+ },
+ "level_2_3_2": {
+  "9": {
+   "plain": 5,
+   "with_matching": 4,
+   "best_second_decoder": 4,
+   "twins": {
+    "F": "111100000",
+    "G": "000011011",
+    "left_F": "111100000"
+   }
+  },
+  "11": {
+   "plain": 6,
+   "with_matching": 5,
+   "best_second_decoder": 5,
+   "twins": {
+    "F": "10111000000",
+    "G": "00000111011",
+    "left_F": "11111000000"
+   }
+  },
+  "13": {
+   "plain": 7,
+   "with_matching": 5,
+   "best_second_decoder": 5,
+   "twins": {
+    "F": "1100111000000",
+    "G": "0000000111011",
+    "left_F": "1111111000000"
+   }
+  },
+  "21": {
+   "plain": 11,
+   "with_matching": 8,
+   "best_second_decoder": 8,
+   "twins": {
+    "F": "110110011100000000000",
+    "G": "000000000011011011011",
+    "left_F": "111111111100000000000"
+   }
+  },
+  "ratio": {
+   "mean_faults_of_the_pair_per_edge": "3/5",
+   "rho_star": "5/3",
+   "proved_no_lighter_cycle": true
+  }
+ },
+ "fast": {
+  "31": {
+   "plain": 16,
+   "with_matching": 9,
+   "best_second_decoder": 9,
+   "twins": {
+    "F": "0011011010011011000000000000000",
+    "G": "0000000000000000111001101010101",
+    "left_F": "1111111111111111000000000000000"
+   }
+  },
+  "9": {
+   "plain": 5,
+   "with_matching": 4,
+   "best_second_decoder": 4,
+   "twins": {
+    "F": "110110000",
+    "G": "001010011",
+    "left_F": "111110000"
+   }
+  },
+  "11": {
+   "plain": 6,
+   "with_matching": 4,
+   "best_second_decoder": 4,
+   "twins": {
+    "F": "00110110000",
+    "G": "00001010011",
+    "left_F": "11111110000"
+   }
+  },
+  "13": {
+   "plain": 7,
+   "with_matching": 4,
+   "best_second_decoder": 4,
+   "twins": {
+    "F": "0011011000000",
+    "G": "0000000110110",
+    "left_F": "1111111000000"
+   }
+  },
+  "15": {
+   "plain": 8,
+   "with_matching": 5,
+   "best_second_decoder": 5,
+   "twins": {
+    "F": "100110110000000",
+    "G": "000000001110011",
+    "left_F": "111111110000000"
+   }
+  },
+  "17": {
+   "plain": 9,
+   "with_matching": 6,
+   "best_second_decoder": 6,
+   "twins": {
+    "F": "10011011000000000",
+    "G": "00000000111010011",
+    "left_F": "11111111000000000"
+   }
+  },
+  "41": {
+   "plain": 21,
+   "with_matching": 12,
+   "best_second_decoder": 12,
+   "twins": {
+    "F": "01011001101101001101100000000000000000000",
+    "G": "00000000000000000000011011010011011010011",
+    "left_F": "11111111111111111111100000000000000000000"
+   }
+  },
+  "19": {
+   "plain": 10,
+   "with_matching": 6,
+   "best_second_decoder": 6,
+   "twins": {
+    "F": "0011011011000000000",
+    "G": "0000000000111010011",
+    "left_F": "1111111111000000000"
+   }
+  },
+  "21": {
+   "plain": 11,
+   "with_matching": 7,
+   "best_second_decoder": 7,
+   "twins": {
+    "F": "001101101100000000000",
+    "G": "000000000011011010011",
+    "left_F": "111111111100000000000"
+   }
+  },
+  "25": {
+   "plain": 13,
+   "with_matching": 8,
+   "best_second_decoder": 8,
+   "twins": {
+    "F": "0011101001101100000000000",
+    "G": "0000000000000011011010011",
+    "left_F": "1111111111111100000000000"
+   }
+  },
+  "ratio": {
+   "mean_faults_of_the_pair_per_edge": "7/13",
+   "rho_star": "13/7",
+   "proved_no_lighter_cycle": true
+  }
+ }
+}

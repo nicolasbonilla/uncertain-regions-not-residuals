@@ -1,0 +1,17 @@
+\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\scriptsize,
+  num/.style={circle,draw=ink2,line width=.5pt,fill=white,minimum size=3.7mm,inner sep=0pt},
+  numevt/.style={num,draw=event,line width=1.1pt},
+  edge/.style={draw=black!28,line width=.6pt},
+  cor/.style={draw=advice,line width=2.2pt},
+  side/.style={draw=ink2,line width=1.6pt,line cap=round},
+  lab/.style={font=\sffamily\scriptsize,align=left,inner sep=0pt}]
+\foreach \y in {1.70,.90,.10} {\draw[edge] (0,\y)--(4.0,\y);}
+\foreach \c in {1,2,3,4} {\draw[edge] (\c*.8,1.70)--(\c*.8,.10);}
+\draw[side] (0,-.15)--(0,1.95); \draw[side] (4.0,-.15)--(4.0,1.95);
+\node[inner sep=1pt] at (0,-.38) {0}; \node[inner sep=1pt] at (4.0,-.38) {5};
+\draw[cor] (1.6,.90)--(2.4,.90); \draw[cor] (0,.10)--(.8,.10);
+\foreach \c/\v in {1/1,2/2,3/3,4/4} {\node[num] at (\c*.8,1.70) {\v};}
+\node[num] at (.8,.90) {1}; \node[numevt] at (1.6,.90) {2}; \node[numevt] at (2.4,.90) {2}; \node[num] at (3.2,.90) {4};
+\node[numevt] at (.8,.10) {0}; \node[num] at (1.6,.10) {2}; \node[num] at (2.4,.10) {3}; \node[num] at (3.2,.10) {4};
+\node[lab,anchor=west,text width=3.9cm] at (4.35,.90) {\hyphenpenalty10000 From left to right the numbers climb from 0 to 5, by at most 2 on every edge and not at all on the correction. So the answer can be wrong only if at least three faults lie on one path.};
+\end{tikzpicture}

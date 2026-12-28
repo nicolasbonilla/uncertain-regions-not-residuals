@@ -1,0 +1,26 @@
+{
+ "model": "accurate",
+ "d": 5,
+ "basis": "Z",
+ "p": 0.003,
+ "failing_pairs": {
+  "released": 281,
+  "plain": 588,
+  "single_released": 0,
+  "single_plain": 0
+ },
+ "probability": {
+  "released": 3.5815270421222675e-06,
+  "best_second_decoder": 1.937172787718318e-06,
+  "best_second_decoder_leading_order": 1.937172787718318e-06,
+  "best_second_decoder_told_the_flip": 1.184357206877507e-06,
+  "best_second_decoder_told_the_flip_leading_order": 1.184357206877507e-06,
+  "plain_matching": 5.868368009653065e-06,
+  "best_raw": 0.0
+ },
+ "residuals": 2670,
+ "residuals_that_need_both": 54,
+ "of_the_same_order": 51,
+ "told_the_flip_both": 41,
+ "pairs_lost_by_the_best_second_decoder": 209
+}

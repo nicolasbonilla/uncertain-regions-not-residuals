@@ -1,0 +1,142 @@
+{
+ "by_distance": {
+  "fast_d19": {
+   "pairs": 26,
+   "missing": 0,
+   "same_residual": 26,
+   "opposite": 26,
+   "wrong_on_the_named_one": 26,
+   "all_three": 26,
+   "left_as_announced": 26,
+   "same_flip": 6,
+   "too_many_events_off_the_path": 0,
+   "smallest_abs_logit": 0.06795425225561419,
+   "kinds": {
+    "halves": [
+     2,
+     2
+    ],
+    "lightest": [
+     12,
+     12
+    ],
+    "random residual": [
+     12,
+     12
+    ]
+   },
+   "smallest_twins_announced": 6
+  },
+  "fast_d21": {
+   "pairs": 26,
+   "missing": 0,
+   "same_residual": 26,
+   "opposite": 26,
+   "wrong_on_the_named_one": 26,
+   "all_three": 26,
+   "left_as_announced": 26,
+   "same_flip": 7,
+   "too_many_events_off_the_path": 0,
+   "smallest_abs_logit": 0.06795425225561419,
+   "kinds": {
+    "halves": [
+     2,
+     2
+    ],
+    "lightest": [
+     12,
+     12
+    ],
+    "random residual": [
+     12,
+     12
+    ]
+   },
+   "smallest_twins_announced": 7
+  },
+  "fast_d25": {
+   "pairs": 26,
+   "missing": 0,
+   "same_residual": 26,
+   "opposite": 26,
+   "wrong_on_the_named_one": 26,
+   "all_three": 26,
+   "left_as_announced": 26,
+   "same_flip": 11,
+   "too_many_events_off_the_path": 0,
+   "smallest_abs_logit": 0.09242140789449017,
+   "kinds": {
+    "halves": [
+     2,
+     2
+    ],
+    "lightest": [
+     12,
+     12
+    ],
+    "random residual": [
+     12,
+     12
+    ]
+   },
+   "smallest_twins_announced": 8
+  },
+  "fast_d31": {
+   "pairs": 26,
+   "missing": 0,
+   "same_residual": 26,
+   "opposite": 26,
+   "wrong_on_the_named_one": 26,
+   "all_three": 26,
+   "left_as_announced": 26,
+   "same_flip": 8,
+   "too_many_events_off_the_path": 0,
+   "smallest_abs_logit": 0.06795425225561419,
+   "kinds": {
+    "halves": [
+     2,
+     2
+    ],
+    "lightest": [
+     12,
+     12
+    ],
+    "random residual": [
+     12,
+     12
+    ]
+   },
+   "smallest_twins_announced": 9
+  },
+  "fast_d41": {
+   "pairs": 26,
+   "missing": 0,
+   "same_residual": 26,
+   "opposite": 26,
+   "wrong_on_the_named_one": 26,
+   "all_three": 26,
+   "left_as_announced": 26,
+   "same_flip": 6,
+   "too_many_events_off_the_path": 0,
+   "smallest_abs_logit": 0.09242140789449017,
+   "kinds": {
+    "halves": [
+     2,
+     2
+    ],
+    "lightest": [
+     12,
+     12
+    ],
+    "random residual": [
+     12,
+     12
+    ]
+   },
+   "smallest_twins_announced": 12
+  }
+ },
+ "pairs": 130,
+ "as_announced": 130,
+ "against": []
+}

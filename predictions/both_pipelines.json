@@ -1,0 +1,1787 @@
+{
+"d": 41,
+"items": [
+{
+"F": "00000000000000000000110110010110101010110",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 17,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000000110110010110101011001",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 18,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000000110110010110101011010",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 18,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000000110110011010101011001",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 18,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000000110110011010101011010",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 19,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00110110010110101011100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 18,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00110110010110101101100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 17,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00110110010111001011100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 16,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00110110010111001101100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 17,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00110110011010101011100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 20,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00110110011010101101100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 19,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00110110011011001011100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 18,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00110110011011001101100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 19,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00110110011100101101100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 19,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00110110011101001101100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 18,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00110110100111001011100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 18,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00110110100111001101100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 19,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00110110101011001101100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 19,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00111001011010101011100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 16,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00111001011010101101100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 16,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00111001011011001011100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 15,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00111001011011001101100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 16,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00111001011100101101100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 16,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00111001011101001101100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 15,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00111001101010101101100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 17,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00111001101011001101100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 17,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00111001101100101101100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 17,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00111001101101001101100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 16,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00111010011011001011100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 18,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00111010011011001101100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 19,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00111010011100101101100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 19,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00111010011101001101100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 18,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00111010101011001101100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 18,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "01011001101010101101100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 17,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "01011001101011001101100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 17,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "01011001101100101101100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 17,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "01011001101101001101100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 16,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "01011010101011001101100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 18,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "10011010101011001101100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the fast pipeline",
+"pred": {
+"accurate": {
+"string": 16,
+"wrong": false
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000000110110110001011101001",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 14,
+"wrong": false
+}
+}
+},
+{
+"F": "00000000000000000000110110110001101101010",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 16,
+"wrong": false
+}
+}
+},
+{
+"F": "00000000000000000000110110110010101011100",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 17,
+"wrong": false
+}
+}
+},
+{
+"F": "00000000000000000000110110110100011011010",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 17,
+"wrong": false
+}
+}
+},
+{
+"F": "00000000000000000000110110110100101011100",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 16,
+"wrong": false
+}
+}
+},
+{
+"F": "00000000000000000000110111000101101101001",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 14,
+"wrong": false
+}
+}
+},
+{
+"F": "00000000000000000000110111001010011100110",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 15,
+"wrong": false
+}
+}
+},
+{
+"F": "00000000000000000000110111001010101101010",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 17,
+"wrong": false
+}
+}
+},
+{
+"F": "00000000000000000000110111010010101101010",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 15,
+"wrong": false
+}
+}
+},
+{
+"F": "00000000000000000000111010101001101011010",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 16,
+"wrong": false
+}
+}
+},
+{
+"F": "00000000000000000000111010101001101101001",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 14,
+"wrong": false
+}
+}
+},
+{
+"F": "00000000000000000000111010110010101101010",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 15,
+"wrong": false
+}
+}
+},
+{
+"F": "00000000000000000000111011010001101101001",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 14,
+"wrong": false
+}
+}
+},
+{
+"F": "00000000000000000001010110110001011101001",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 13,
+"wrong": false
+}
+}
+},
+{
+"F": "00000000000000000001010110110001101101010",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 15,
+"wrong": false
+}
+}
+},
+{
+"F": "00000000000000000001010110110010101011100",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 16,
+"wrong": false
+}
+}
+},
+{
+"F": "00000000000000000001010110110100011011010",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 16,
+"wrong": false
+}
+}
+},
+{
+"F": "00000000000000000001010110110100101011100",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 15,
+"wrong": false
+}
+}
+},
+{
+"F": "00000000000000000001010111001010011101001",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 13,
+"wrong": false
+}
+}
+},
+{
+"F": "00000000000000000001010111010001101101001",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 13,
+"wrong": false
+}
+}
+},
+{
+"F": "00000000000000000001011011001010101101010",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 16,
+"wrong": false
+}
+}
+},
+{
+"F": "00000000000000000001011011010010101101010",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 15,
+"wrong": false
+}
+}
+},
+{
+"F": "00101101100100110111100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 13,
+"wrong": false
+}
+}
+},
+{
+"F": "00101101100101010111100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 15,
+"wrong": false
+}
+}
+},
+{
+"F": "00101101100110010111010000000000000000000",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 15,
+"wrong": false
+}
+}
+},
+{
+"F": "00101101100110100111100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 15,
+"wrong": false
+}
+}
+},
+{
+"F": "00101101101000110111100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 14,
+"wrong": false
+}
+}
+},
+{
+"F": "00101101101001010111100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 14,
+"wrong": false
+}
+}
+},
+{
+"F": "00101101101010011011100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 15,
+"wrong": false
+}
+}
+},
+{
+"F": "00101101101100010111100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 14,
+"wrong": false
+}
+}
+},
+{
+"F": "00101101110001011011100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 14,
+"wrong": false
+}
+}
+},
+{
+"F": "00101110011001011011100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 16,
+"wrong": false
+}
+}
+},
+{
+"F": "00101110100011011011100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 14,
+"wrong": false
+}
+}
+},
+{
+"F": "00101110101001011011100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 14,
+"wrong": false
+}
+}
+},
+{
+"F": "00110110011010011011100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 18,
+"wrong": false
+}
+}
+},
+{
+"F": "00110110100101011011100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 17,
+"wrong": false
+}
+}
+},
+{
+"F": "00110110110100011011100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 17,
+"wrong": false
+}
+}
+},
+{
+"F": "01001101100110011011100000000000000000000",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 15,
+"wrong": false
+}
+}
+},
+{
+"F": "01001101101000110111010000000000000000000",
+"faults": 12,
+"kind": "least failing set of the accurate pipeline",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 13,
+"wrong": false
+}
+}
+},
+{
+"F": "00000000000000000000110110110010110101011",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000000110110110010111001011",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000000110110110011010101011",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000000110110110100111001011",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000000110111001011010101101",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000000110111001011011010011",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000000110111010011011010011",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000000111010101011010111010",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000000111010101011100111010",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000000111010101100110111010",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000000111010101100111011010",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000000111011001011010110110",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000000111011001011100110110",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000001011011001011010110101",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000001011011001011100110101",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000001101101001101100110101",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 22,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000001101101001101101011001",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 22,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000001101101001110011001110",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000001101101001110100111001",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 22,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000001101101010101101011100",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000001101101011001101010101",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 22,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000001101101100101101011010",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 22,
+"wrong": true
+},
+"fast": {
+"string": 22,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000001101101101001101011010",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 22,
+"wrong": true
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000001101110010101101011010",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 22,
+"wrong": true
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000001101110011001101010110",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 22,
+"wrong": true
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000001110011010101011010101",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 22,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000001110011010101100111010",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 22,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000001110011010110011011001",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 22,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000001110011011001011011010",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 22,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000001110011011010011011010",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 22,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000001110101010101101010101",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 22,
+"wrong": true
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000001110101010110011011100",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000001110101011001101010110",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 22,
+"wrong": true
+},
+"fast": {
+"string": 22,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000001110101011011001011100",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 22,
+"wrong": true
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000001110110010110101010110",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 21,
+"wrong": true
+},
+"fast": {
+"string": 22,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000001110110011011001011100",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 22,
+"wrong": true
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000001111001101010101011010",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 22,
+"wrong": true
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000010101110010110101011001",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 22,
+"wrong": true
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000010110110010110101011010",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 22,
+"wrong": true
+},
+"fast": {
+"string": 22,
+"wrong": true
+}
+}
+},
+{
+"F": "00000000000000000010111010011011001011100",
+"faults": 13,
+"kind": "defeats both by the tables",
+"pred": {
+"accurate": {
+"string": 22,
+"wrong": true
+},
+"fast": {
+"string": 21,
+"wrong": true
+}
+}
+}
+],
+"least_lists_complete": true,
+"least_number": {
+"accurate": 12,
+"fast": 12
+},
+"least_sets_defeating_both": 0,
+"rule": "released use (tau = 2): wrong iff the string left weighs more than half the path (real weights; equal to the count rule, asserted); string from the tables alone (law_r.Tables.predict)",
+"sets_found_defeating_both": {
+"13": 329
+},
+"smallest_number_found_defeating_both": 13,
+"written_before": "any run of these sets on either pipeline"
+}

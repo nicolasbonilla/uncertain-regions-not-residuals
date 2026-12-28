@@ -1,0 +1,22 @@
+\begin{table*}[t]
+\caption{\label{tab:front5}The doubts in front of five strong decoders, on the runs of Table~\ref{tab:doubts}. A run with a round in doubt is passed on as a whole. The threshold $G=15$ was chosen on a part of these runs, among four; its test on other runs is in the text. \emph{Alone}: errors of the strong decoder on all runs. \emph{Runs}: runs passed on, in \%. \emph{Ratio}: errors of the pair in units of those of the strong decoder alone, with 95\,\% intervals. \emph{Matching first}: the same ratio with plain matching in the place of the network, if it passes on as many runs as the network does with $G=10$, those in which its two answers are closest.}
+\begin{ruledtabular}
+\begin{tabular}{llrrrrrr}
+& & & \multicolumn{2}{c}{$G=10$} & \multicolumn{2}{c}{$G=15$} & matching \\
+network & \multicolumn{1}{l}{strong decoder} & alone & runs & ratio & runs & ratio & first \\
+\colrule
+Fast & \multicolumn{1}{l}{correlated matching, public library} & 32\,830 & 15.4 & 0.967 [0.961, 0.972] & 27.1 & 0.968 [0.964, 0.971] & 1.077 \\
+ & \multicolumn{1}{l}{correlated matching, deposited} & 31\,470 & 15.4 & 0.976 [0.970, 0.982] & 27.1 & 0.970 [0.966, 0.975] & 1.092 \\
+ & \multicolumn{1}{l}{correlated matching, ours} & 30\,972 & 15.4 & 0.983 [0.977, 0.989] & 27.1 & 0.974 [0.970, 0.978] & 1.096 \\
+ & \multicolumn{1}{l}{Harmony, an ensemble} & 27\,965 & 15.4 & 1.031 [1.025, 1.037] & 27.1 & 0.998 [0.994, 1.002] & 1.151 \\
+ & \multicolumn{1}{l}{Libra, an ensemble$^{a}$} & 9427 & 22.6 & 1.060 [1.050, 1.070] & 37.9 & 1.007 [1.001, 1.013] & 1.161 \\
+\colrule
+Accurate & \multicolumn{1}{l}{correlated matching, public library} & 32\,830 & 10.2 & 0.922 [0.915, 0.928] & 18.1 & 0.933 [0.928, 0.938] & 1.158 \\
+ & \multicolumn{1}{l}{correlated matching, deposited} & 31\,470 & 10.2 & 0.937 [0.931, 0.944] & 18.1 & 0.941 [0.936, 0.947] & 1.185 \\
+ & \multicolumn{1}{l}{correlated matching, ours} & 30\,972 & 10.2 & 0.944 [0.938, 0.951] & 18.1 & 0.947 [0.942, 0.952] & 1.194 \\
+ & \multicolumn{1}{l}{Harmony, an ensemble} & 27\,965 & 10.2 & 1.005 [0.998, 1.011] & 18.1 & 0.989 [0.984, 0.994] & 1.275 \\
+ & \multicolumn{1}{l}{Libra, an ensemble$^{a}$} & 9427 & 15.0 & 1.036 [1.025, 1.047] & 25.7 & 1.004 [0.996, 1.011] & 1.328 \\
+\end{tabular}
+\end{ruledtabular}
+$^{a}$ Deposited for $d=7$ with 10, 30 and 50 cycles only, 240\,000 runs.
+\end{table*}

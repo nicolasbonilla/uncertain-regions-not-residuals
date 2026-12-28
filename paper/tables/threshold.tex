@@ -1,0 +1,15 @@
+\begin{table}[tbp]
+\caption{\label{stab:threshold}The same pairs if Fast lists a correction only above a threshold of its output (a logit; 0 is the released choice, 2 a probability of 0.88, 5 of 0.993). Probability of the wrong pairs relative to matching alone. A star marks entries with many ties, which are not counted (up to 2481 pairs).}
+\begin{ruledtabular}
+\begin{tabular}{lrrrrrr}
+trust $\tau$ & $-2$ & $-1$ & 0 & 1 & 2 & 5 \\
+\colrule
+2 (pipeline) & 27.34 & 5.09 & 1.46 & 1.69 & 0.85 & 0.85 \\
+3/2 & 17.70 & 3.13 & 1.50 & 1.73 & 0.86 & 0.85 \\
+1 & 0.15$^*$ & 0.70$^*$ & 1.51$^*$ & 1.92 & 1.18 & 0.85 \\
+1/2 & 12.74 & 5.88 & 2.99 & 2.46 & 1.67 & 0.90 \\
+1/4 & 11.98 & 6.90 & 4.04 & 2.56 & 1.95 & 1.00 \\
+1/10 & 4.96 & 3.65 & 2.79 & 1.96 & 1.72 & 1.00 \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}

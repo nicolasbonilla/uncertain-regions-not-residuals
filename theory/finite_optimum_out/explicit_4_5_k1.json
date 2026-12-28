@@ -1,0 +1,86 @@
+{
+ "9": {
+  "plain matching": 5,
+  "do nothing": 4,
+  "shift": 4,
+  "do nothing, careful at the ends": 5,
+  "shift, careful at the ends": 5
+ },
+ "11": {
+  "plain matching": 6,
+  "do nothing": 5,
+  "shift": 4,
+  "do nothing, careful at the ends": 6,
+  "shift, careful at the ends": 4
+ },
+ "13": {
+  "plain matching": 7,
+  "do nothing": 6,
+  "shift": 4,
+  "do nothing, careful at the ends": 7,
+  "shift, careful at the ends": 4
+ },
+ "15": {
+  "plain matching": 8,
+  "do nothing": 7,
+  "shift": 4,
+  "do nothing, careful at the ends": 8,
+  "shift, careful at the ends": 5
+ },
+ "17": {
+  "plain matching": 9,
+  "do nothing": 8,
+  "shift": 5,
+  "do nothing, careful at the ends": 9,
+  "shift, careful at the ends": 5
+ },
+ "19": {
+  "plain matching": 10,
+  "do nothing": 9,
+  "shift": 6,
+  "do nothing, careful at the ends": 9,
+  "shift, careful at the ends": 6
+ },
+ "21": {
+  "plain matching": 11,
+  "do nothing": 9,
+  "shift": 7,
+  "do nothing, careful at the ends": 10,
+  "shift, careful at the ends": 7
+ },
+ "25": {
+  "plain matching": 13,
+  "do nothing": 11,
+  "shift": 8,
+  "do nothing, careful at the ends": 12,
+  "shift, careful at the ends": 8
+ },
+ "31": {
+  "plain matching": 16,
+  "do nothing": 14,
+  "shift": 11,
+  "do nothing, careful at the ends": 14,
+  "shift, careful at the ends": 11
+ },
+ "41": {
+  "plain matching": 21,
+  "do nothing": 18,
+  "shift": 15,
+  "do nothing, careful at the ends": 19,
+  "shift, careful at the ends": 16
+ },
+ "61": {
+  "plain matching": 31,
+  "do nothing": 26,
+  "shift": 24,
+  "do nothing, careful at the ends": 27,
+  "shift, careful at the ends": 25
+ },
+ "101": {
+  "plain matching": 51,
+  "do nothing": 43,
+  "shift": 42,
+  "do nothing, careful at the ends": 44,
+  "shift, careful at the ends": 43
+ }
+}

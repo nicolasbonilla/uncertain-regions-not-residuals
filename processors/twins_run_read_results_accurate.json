@@ -1,0 +1,162 @@
+{
+ "by_distance": {
+  "accurate_d27": {
+   "pairs": 26,
+   "missing": 0,
+   "same_residual": 26,
+   "opposite": 26,
+   "wrong_on_the_named_one": 26,
+   "all_three": 26,
+   "left_as_announced": 26,
+   "same_flip": 12,
+   "too_many_events_off_the_path": 0,
+   "smallest_abs_logit": 0.020721990549958054,
+   "kinds": {
+    "halves": [
+     2,
+     2
+    ],
+    "lightest": [
+     12,
+     12
+    ],
+    "random residual": [
+     12,
+     12
+    ]
+   },
+   "smallest_twins_announced": 9
+  },
+  "accurate_d29": {
+   "pairs": 26,
+   "missing": 0,
+   "same_residual": 26,
+   "opposite": 26,
+   "wrong_on_the_named_one": 26,
+   "all_three": 26,
+   "left_as_announced": 26,
+   "same_flip": 10,
+   "too_many_events_off_the_path": 0,
+   "smallest_abs_logit": 0.019602345249186272,
+   "kinds": {
+    "halves": [
+     2,
+     2
+    ],
+    "lightest": [
+     12,
+     12
+    ],
+    "random residual": [
+     12,
+     12
+    ]
+   },
+   "smallest_twins_announced": 9
+  },
+  "accurate_d31": {
+   "pairs": 26,
+   "missing": 0,
+   "same_residual": 26,
+   "opposite": 26,
+   "wrong_on_the_named_one": 26,
+   "all_three": 26,
+   "left_as_announced": 26,
+   "same_flip": 10,
+   "too_many_events_off_the_path": 0,
+   "smallest_abs_logit": 0.008545949547258486,
+   "kinds": {
+    "halves": [
+     2,
+     2
+    ],
+    "lightest": [
+     12,
+     12
+    ],
+    "random residual": [
+     12,
+     12
+    ]
+   },
+   "smallest_twins_announced": 10
+  },
+  "accurate_d33": {
+   "pairs": 26,
+   "missing": 0,
+   "same_residual": 25,
+   "opposite": 26,
+   "wrong_on_the_named_one": 26,
+   "all_three": 25,
+   "left_as_announced": 25,
+   "same_flip": 9,
+   "too_many_events_off_the_path": 0,
+   "smallest_abs_logit": 0.0026278001580631316,
+   "kinds": {
+    "halves": [
+     2,
+     2
+    ],
+    "lightest": [
+     12,
+     12
+    ],
+    "random residual": [
+     11,
+     12
+    ]
+   },
+   "smallest_twins_announced": 10
+  },
+  "accurate_d41": {
+   "pairs": 26,
+   "missing": 0,
+   "same_residual": 26,
+   "opposite": 26,
+   "wrong_on_the_named_one": 26,
+   "all_three": 26,
+   "left_as_announced": 26,
+   "same_flip": 5,
+   "too_many_events_off_the_path": 0,
+   "smallest_abs_logit": 0.006713397595489331,
+   "kinds": {
+    "halves": [
+     2,
+     2
+    ],
+    "lightest": [
+     12,
+     12
+    ],
+    "random residual": [
+     12,
+     12
+    ]
+   },
+   "smallest_twins_announced": 12
+  }
+ },
+ "pairs": 130,
+ "as_announced": 129,
+ "against": [
+  {
+   "model": "accurate",
+   "d": 33,
+   "pair": {
+    "kind": "random residual",
+    "F": "001101011010000111000010111100101",
+    "G": "011100001110101010011110000001101",
+    "left_F": "001111110000000000000001111111110",
+    "left_G": "110000001111111111111110000000001",
+    "corner_decisions_on_the_path": true,
+    "wrong_with_matching": "G",
+    "weight_left_F_minus_half": -4.921547
+   },
+   "same": false,
+   "opposite": true,
+   "wrong": [
+    "G"
+   ]
+  }
+ ]
+}

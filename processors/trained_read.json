@@ -1,0 +1,4489 @@
+{
+ "rows": [
+  {
+   "model": "google_d7_q6_7_wide",
+   "place": "d7_at_q6_7",
+   "T": 13,
+   "which": "test",
+   "kind": "own",
+   "d": 7,
+   "record": "willow",
+   "shots": 5000,
+   "wanted": 5000,
+   "errors": 96,
+   "published": [
+    96,
+    5000
+   ],
+   "matching": 96,
+   "rule": {
+    "errors": 81,
+    "repairs": 20,
+    "spoils": 5,
+    "kept": 0.995
+   },
+   "no_margin": {
+    "errors": 93,
+    "repairs": 3,
+    "spoils": 0,
+    "kept": 0.9994
+   }
+  },
+  {
+   "model": "google_d7_q6_7_wide",
+   "place": "d7_at_q6_7",
+   "T": 10,
+   "which": "test",
+   "kind": "own",
+   "d": 7,
+   "record": "willow",
+   "shots": 5000,
+   "wanted": 5000,
+   "errors": 66,
+   "published": [
+    66,
+    5000
+   ],
+   "matching": 77,
+   "rule": {
+    "errors": 60,
+    "repairs": 7,
+    "spoils": 1,
+    "kept": 0.9984
+   },
+   "no_margin": {
+    "errors": 66,
+    "repairs": 0,
+    "spoils": 0,
+    "kept": 1.0
+   }
+  },
+  {
+   "model": "google_d7_q6_7_wide",
+   "place": "d7_at_q6_7",
+   "T": 30,
+   "which": "test",
+   "kind": "own",
+   "d": 7,
+   "record": "willow",
+   "shots": 5000,
+   "wanted": 5000,
+   "errors": 246,
+   "published": [
+    246,
+    5000
+   ],
+   "matching": 277,
+   "rule": {
+    "errors": 218,
+    "repairs": 44,
+    "spoils": 16,
+    "kept": 0.988
+   },
+   "no_margin": {
+    "errors": 246,
+    "repairs": 2,
+    "spoils": 2,
+    "kept": 0.9992
+   }
+  },
+  {
+   "model": "google_d7_q6_7_wide",
+   "place": "d7_at_q6_7",
+   "T": 50,
+   "which": "test",
+   "kind": "own",
+   "d": 7,
+   "record": "willow",
+   "shots": 5000,
+   "wanted": 5000,
+   "errors": 399,
+   "published": [
+    398,
+    5000
+   ],
+   "matching": 408,
+   "rule": {
+    "errors": 365,
+    "repairs": 54,
+    "spoils": 20,
+    "kept": 0.9852
+   },
+   "no_margin": {
+    "errors": 398,
+    "repairs": 3,
+    "spoils": 2,
+    "kept": 0.999
+   }
+  },
+  {
+   "model": "google_d7_q6_7_wide",
+   "place": "d7_at_q6_7",
+   "T": 70,
+   "which": "test",
+   "kind": "own",
+   "d": 7,
+   "record": "willow",
+   "shots": 5000,
+   "wanted": 5000,
+   "errors": 516,
+   "published": [
+    516,
+    5000
+   ],
+   "matching": 549,
+   "rule": {
+    "errors": 481,
+    "repairs": 66,
+    "spoils": 31,
+    "kept": 0.9806
+   },
+   "no_margin": {
+    "errors": 518,
+    "repairs": 1,
+    "spoils": 3,
+    "kept": 0.9992
+   }
+  },
+  {
+   "model": "google_d7_q6_7",
+   "place": "d7_at_q6_7",
+   "T": 13,
+   "which": "test",
+   "kind": "own",
+   "d": 7,
+   "record": "willow",
+   "shots": 5000,
+   "wanted": 5000,
+   "errors": 127,
+   "published": [
+    127,
+    5000
+   ],
+   "matching": 96,
+   "rule": {
+    "errors": 90,
+    "repairs": 40,
+    "spoils": 3,
+    "kept": 0.9914
+   },
+   "no_margin": {
+    "errors": 121,
+    "repairs": 6,
+    "spoils": 0,
+    "kept": 0.9988
+   }
+  },
+  {
+   "model": "google_d7_q6_7",
+   "place": "d7_at_q6_7",
+   "T": 10,
+   "which": "test",
+   "kind": "own",
+   "d": 7,
+   "record": "willow",
+   "shots": 5000,
+   "wanted": 5000,
+   "errors": 80,
+   "published": [
+    80,
+    5000
+   ],
+   "matching": 77,
+   "rule": {
+    "errors": 65,
+    "repairs": 18,
+    "spoils": 3,
+    "kept": 0.9958
+   },
+   "no_margin": {
+    "errors": 79,
+    "repairs": 1,
+    "spoils": 0,
+    "kept": 0.9998
+   }
+  },
+  {
+   "model": "google_d7_q6_7",
+   "place": "d7_at_q6_7",
+   "T": 30,
+   "which": "test",
+   "kind": "own",
+   "d": 7,
+   "record": "willow",
+   "shots": 5000,
+   "wanted": 5000,
+   "errors": 280,
+   "published": [
+    280,
+    5000
+   ],
+   "matching": 277,
+   "rule": {
+    "errors": 235,
+    "repairs": 69,
+    "spoils": 24,
+    "kept": 0.9814
+   },
+   "no_margin": {
+    "errors": 275,
+    "repairs": 6,
+    "spoils": 1,
+    "kept": 0.9986
+   }
+  },
+  {
+   "model": "google_d7_q6_7",
+   "place": "d7_at_q6_7",
+   "T": 50,
+   "which": "test",
+   "kind": "own",
+   "d": 7,
+   "record": "willow",
+   "shots": 5000,
+   "wanted": 5000,
+   "errors": 428,
+   "published": [
+    428,
+    5000
+   ],
+   "matching": 408,
+   "rule": {
+    "errors": 365,
+    "repairs": 88,
+    "spoils": 25,
+    "kept": 0.9774
+   },
+   "no_margin": {
+    "errors": 423,
+    "repairs": 9,
+    "spoils": 4,
+    "kept": 0.9974
+   }
+  },
+  {
+   "model": "google_d7_q6_7",
+   "place": "d7_at_q6_7",
+   "T": 70,
+   "which": "test",
+   "kind": "own",
+   "d": 7,
+   "record": "willow",
+   "shots": 5000,
+   "wanted": 5000,
+   "errors": 621,
+   "published": [
+    621,
+    5000
+   ],
+   "matching": 549,
+   "rule": {
+    "errors": 523,
+    "repairs": 127,
+    "spoils": 29,
+    "kept": 0.9688
+   },
+   "no_margin": {
+    "errors": 621,
+    "repairs": 3,
+    "spoils": 3,
+    "kept": 0.9988
+   }
+  },
+  {
+   "model": "google_d5_q4_7",
+   "place": "d5_at_q4_7",
+   "T": 13,
+   "which": "test",
+   "kind": "own",
+   "d": 5,
+   "record": "willow",
+   "shots": 5002,
+   "wanted": 5002,
+   "errors": 149,
+   "published": [
+    149,
+    5002
+   ],
+   "matching": 158,
+   "rule": {
+    "errors": 142,
+    "repairs": 13,
+    "spoils": 6,
+    "kept": 0.9962015193922431
+   },
+   "no_margin": {
+    "errors": 145,
+    "repairs": 6,
+    "spoils": 2,
+    "kept": 0.9984006397441023
+   }
+  },
+  {
+   "model": "google_d5_q4_7",
+   "place": "d5_at_q4_7",
+   "T": 10,
+   "which": "test",
+   "kind": "own",
+   "d": 5,
+   "record": "willow",
+   "shots": 5002,
+   "wanted": 5002,
+   "errors": 126,
+   "published": [
+    126,
+    5002
+   ],
+   "matching": 147,
+   "rule": {
+    "errors": 124,
+    "repairs": 8,
+    "spoils": 6,
+    "kept": 0.9972011195521792
+   },
+   "no_margin": {
+    "errors": 123,
+    "repairs": 5,
+    "spoils": 2,
+    "kept": 0.9986005597760895
+   }
+  },
+  {
+   "model": "google_d5_q4_7",
+   "place": "d5_at_q4_7",
+   "T": 30,
+   "which": "test",
+   "kind": "own",
+   "d": 5,
+   "record": "willow",
+   "shots": 5000,
+   "wanted": 5000,
+   "errors": 380,
+   "published": [
+    380,
+    5000
+   ],
+   "matching": 444,
+   "rule": {
+    "errors": 372,
+    "repairs": 24,
+    "spoils": 16,
+    "kept": 0.992
+   },
+   "no_margin": {
+    "errors": 383,
+    "repairs": 3,
+    "spoils": 6,
+    "kept": 0.9982
+   }
+  },
+  {
+   "model": "google_d5_q4_7",
+   "place": "d5_at_q4_7",
+   "T": 50,
+   "which": "test",
+   "kind": "own",
+   "d": 5,
+   "record": "willow",
+   "shots": 5000,
+   "wanted": 5000,
+   "errors": 518,
+   "published": [
+    518,
+    5000
+   ],
+   "matching": 620,
+   "rule": {
+    "errors": 509,
+    "repairs": 30,
+    "spoils": 21,
+    "kept": 0.9898
+   },
+   "no_margin": {
+    "errors": 513,
+    "repairs": 11,
+    "spoils": 6,
+    "kept": 0.9966
+   }
+  },
+  {
+   "model": "google_d5_q6_5",
+   "place": "d5_at_q6_5",
+   "T": 13,
+   "which": "test",
+   "kind": "own",
+   "d": 5,
+   "record": "willow",
+   "shots": 5002,
+   "wanted": 5002,
+   "errors": 168,
+   "published": [
+    168,
+    5002
+   ],
+   "matching": 169,
+   "rule": {
+    "errors": 160,
+    "repairs": 16,
+    "spoils": 8,
+    "kept": 0.995201919232307
+   },
+   "no_margin": {
+    "errors": 163,
+    "repairs": 8,
+    "spoils": 3,
+    "kept": 0.9978008796481408
+   }
+  },
+  {
+   "model": "google_d5_q6_5",
+   "place": "d5_at_q6_5",
+   "T": 10,
+   "which": "test",
+   "kind": "own",
+   "d": 5,
+   "record": "willow",
+   "shots": 5002,
+   "wanted": 5002,
+   "errors": 128,
+   "published": [
+    128,
+    5002
+   ],
+   "matching": 141,
+   "rule": {
+    "errors": 119,
+    "repairs": 14,
+    "spoils": 5,
+    "kept": 0.9962015193922431
+   },
+   "no_margin": {
+    "errors": 127,
+    "repairs": 2,
+    "spoils": 1,
+    "kept": 0.9994002399040384
+   }
+  },
+  {
+   "model": "google_d5_q6_5",
+   "place": "d5_at_q6_5",
+   "T": 30,
+   "which": "test",
+   "kind": "own",
+   "d": 5,
+   "record": "willow",
+   "shots": 5000,
+   "wanted": 5000,
+   "errors": 459,
+   "published": [
+    459,
+    5000
+   ],
+   "matching": 524,
+   "rule": {
+    "errors": 465,
+    "repairs": 21,
+    "spoils": 27,
+    "kept": 0.9904
+   },
+   "no_margin": {
+    "errors": 462,
+    "repairs": 9,
+    "spoils": 12,
+    "kept": 0.9958
+   }
+  },
+  {
+   "model": "google_d5_q6_5",
+   "place": "d5_at_q6_5",
+   "T": 50,
+   "which": "test",
+   "kind": "own",
+   "d": 5,
+   "record": "willow",
+   "shots": 5000,
+   "wanted": 5000,
+   "errors": 542,
+   "published": [
+    541,
+    5000
+   ],
+   "matching": 603,
+   "rule": {
+    "errors": 539,
+    "repairs": 21,
+    "spoils": 18,
+    "kept": 0.9922
+   },
+   "no_margin": {
+    "errors": 541,
+    "repairs": 5,
+    "spoils": 4,
+    "kept": 0.9982
+   }
+  },
+  {
+   "model": "google_d5_q6_9",
+   "place": "d5_at_q6_9",
+   "T": 13,
+   "which": "test",
+   "kind": "own",
+   "d": 5,
+   "record": "willow",
+   "shots": 5000,
+   "wanted": 5000,
+   "errors": 226,
+   "published": [
+    226,
+    5000
+   ],
+   "matching": 243,
+   "rule": {
+    "errors": 212,
+    "repairs": 21,
+    "spoils": 7,
+    "kept": 0.9944
+   },
+   "no_margin": {
+    "errors": 221,
+    "repairs": 7,
+    "spoils": 2,
+    "kept": 0.9982
+   }
+  },
+  {
+   "model": "google_d5_q6_9",
+   "place": "d5_at_q6_9",
+   "T": 10,
+   "which": "test",
+   "kind": "own",
+   "d": 5,
+   "record": "willow",
+   "shots": 5000,
+   "wanted": 5000,
+   "errors": 162,
+   "published": [
+    162,
+    5000
+   ],
+   "matching": 177,
+   "rule": {
+    "errors": 156,
+    "repairs": 13,
+    "spoils": 7,
+    "kept": 0.996
+   },
+   "no_margin": {
+    "errors": 165,
+    "repairs": 1,
+    "spoils": 4,
+    "kept": 0.999
+   }
+  },
+  {
+   "model": "google_d5_q6_9",
+   "place": "d5_at_q6_9",
+   "T": 30,
+   "which": "test",
+   "kind": "own",
+   "d": 5,
+   "record": "willow",
+   "shots": 5000,
+   "wanted": 5000,
+   "errors": 657,
+   "published": [
+    658,
+    5000
+   ],
+   "matching": 734,
+   "rule": {
+    "errors": 645,
+    "repairs": 30,
+    "spoils": 18,
+    "kept": 0.9904
+   },
+   "no_margin": {
+    "errors": 657,
+    "repairs": 8,
+    "spoils": 8,
+    "kept": 0.9968
+   }
+  },
+  {
+   "model": "google_d5_q6_9",
+   "place": "d5_at_q6_9",
+   "T": 50,
+   "which": "test",
+   "kind": "own",
+   "d": 5,
+   "record": "willow",
+   "shots": 5000,
+   "wanted": 5000,
+   "errors": 846,
+   "published": [
+    847,
+    5000
+   ],
+   "matching": 886,
+   "rule": {
+    "errors": 837,
+    "repairs": 38,
+    "spoils": 29,
+    "kept": 0.9866
+   },
+   "no_margin": {
+    "errors": 851,
+    "repairs": 9,
+    "spoils": 14,
+    "kept": 0.9954
+   }
+  },
+  {
+   "model": "google_d5_q8_7",
+   "place": "d5_at_q8_7",
+   "T": 13,
+   "which": "test",
+   "kind": "own",
+   "d": 5,
+   "record": "willow",
+   "shots": 5001,
+   "wanted": 5001,
+   "errors": 183,
+   "published": [
+    182,
+    5001
+   ],
+   "matching": 211,
+   "rule": {
+    "errors": 181,
+    "repairs": 12,
+    "spoils": 10,
+    "kept": 0.9956008798240352
+   },
+   "no_margin": {
+    "errors": 182,
+    "repairs": 4,
+    "spoils": 3,
+    "kept": 0.9986002799440112
+   }
+  },
+  {
+   "model": "google_d5_q8_7",
+   "place": "d5_at_q8_7",
+   "T": 10,
+   "which": "test",
+   "kind": "own",
+   "d": 5,
+   "record": "willow",
+   "shots": 5002,
+   "wanted": 5002,
+   "errors": 187,
+   "published": [
+    187,
+    5002
+   ],
+   "matching": 197,
+   "rule": {
+    "errors": 186,
+    "repairs": 17,
+    "spoils": 16,
+    "kept": 0.9934026389444223
+   },
+   "no_margin": {
+    "errors": 187,
+    "repairs": 4,
+    "spoils": 4,
+    "kept": 0.9984006397441023
+   }
+  },
+  {
+   "model": "google_d5_q8_7",
+   "place": "d5_at_q8_7",
+   "T": 30,
+   "which": "test",
+   "kind": "own",
+   "d": 5,
+   "record": "willow",
+   "shots": 5000,
+   "wanted": 5000,
+   "errors": 534,
+   "published": [
+    533,
+    5000
+   ],
+   "matching": 596,
+   "rule": {
+    "errors": 533,
+    "repairs": 30,
+    "spoils": 29,
+    "kept": 0.9882
+   },
+   "no_margin": {
+    "errors": 535,
+    "repairs": 10,
+    "spoils": 11,
+    "kept": 0.9958
+   }
+  },
+  {
+   "model": "google_d5_q8_7",
+   "place": "d5_at_q8_7",
+   "T": 50,
+   "which": "test",
+   "kind": "own",
+   "d": 5,
+   "record": "willow",
+   "shots": 5000,
+   "wanted": 5000,
+   "errors": 690,
+   "published": [
+    690,
+    5000
+   ],
+   "matching": 758,
+   "rule": {
+    "errors": 670,
+    "repairs": 38,
+    "spoils": 18,
+    "kept": 0.9888
+   },
+   "no_margin": {
+    "errors": 687,
+    "repairs": 8,
+    "spoils": 5,
+    "kept": 0.9974
+   }
+  },
+  {
+   "model": "google_d3_q6_7",
+   "place": "d3_at_q6_7",
+   "T": 13,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "willow",
+   "shots": 5002,
+   "wanted": 5002,
+   "errors": 476,
+   "published": [
+    476,
+    5002
+   ],
+   "matching": 516,
+   "rule": {
+    "errors": 481,
+    "repairs": 27,
+    "spoils": 32,
+    "kept": 0.9882047181127549
+   },
+   "no_margin": {
+    "errors": 482,
+    "repairs": 24,
+    "spoils": 30,
+    "kept": 0.989204318272691
+   }
+  },
+  {
+   "model": "google_d3_q6_7",
+   "place": "d3_at_q6_7",
+   "T": 10,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "willow",
+   "shots": 5002,
+   "wanted": 5002,
+   "errors": 336,
+   "published": [
+    336,
+    5002
+   ],
+   "matching": 352,
+   "rule": {
+    "errors": 338,
+    "repairs": 26,
+    "spoils": 28,
+    "kept": 0.989204318272691
+   },
+   "no_margin": {
+    "errors": 339,
+    "repairs": 24,
+    "spoils": 27,
+    "kept": 0.9898040783686526
+   }
+  },
+  {
+   "model": "google_d3_q6_7",
+   "place": "d3_at_q6_7",
+   "T": 30,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "willow",
+   "shots": 5002,
+   "wanted": 5002,
+   "errors": 988,
+   "published": [
+    988,
+    5002
+   ],
+   "matching": 1101,
+   "rule": {
+    "errors": 1005,
+    "repairs": 27,
+    "spoils": 44,
+    "kept": 0.9858056777289085
+   },
+   "no_margin": {
+    "errors": 1007,
+    "repairs": 22,
+    "spoils": 41,
+    "kept": 0.987405037984806
+   }
+  },
+  {
+   "model": "google_d3_q10_7",
+   "place": "d3_at_q10_7",
+   "T": 13,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "willow",
+   "shots": 5002,
+   "wanted": 5002,
+   "errors": 324,
+   "published": [
+    324,
+    5002
+   ],
+   "matching": 347,
+   "rule": {
+    "errors": 328,
+    "repairs": 14,
+    "spoils": 18,
+    "kept": 0.9936025589764095
+   },
+   "no_margin": {
+    "errors": 328,
+    "repairs": 11,
+    "spoils": 15,
+    "kept": 0.9948020791683326
+   }
+  },
+  {
+   "model": "google_d3_q10_7",
+   "place": "d3_at_q10_7",
+   "T": 10,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "willow",
+   "shots": 5002,
+   "wanted": 5002,
+   "errors": 240,
+   "published": [
+    240,
+    5002
+   ],
+   "matching": 267,
+   "rule": {
+    "errors": 234,
+    "repairs": 15,
+    "spoils": 9,
+    "kept": 0.995201919232307
+   },
+   "no_margin": {
+    "errors": 236,
+    "repairs": 13,
+    "spoils": 9,
+    "kept": 0.9956017592962815
+   }
+  },
+  {
+   "model": "google_d3_q10_7",
+   "place": "d3_at_q10_7",
+   "T": 30,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "willow",
+   "shots": 5002,
+   "wanted": 5002,
+   "errors": 702,
+   "published": [
+    702,
+    5002
+   ],
+   "matching": 750,
+   "rule": {
+    "errors": 697,
+    "repairs": 32,
+    "spoils": 27,
+    "kept": 0.9882047181127549
+   },
+   "no_margin": {
+    "errors": 697,
+    "repairs": 29,
+    "spoils": 24,
+    "kept": 0.9894042383046782
+   }
+  },
+  {
+   "model": "google_d3_q2_7",
+   "place": "d3_at_q2_7",
+   "T": 13,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "willow",
+   "shots": 5002,
+   "wanted": 5002,
+   "errors": 311,
+   "published": [
+    311,
+    5002
+   ],
+   "matching": 326,
+   "rule": {
+    "errors": 315,
+    "repairs": 18,
+    "spoils": 22,
+    "kept": 0.9920031987205118
+   },
+   "no_margin": {
+    "errors": 315,
+    "repairs": 18,
+    "spoils": 22,
+    "kept": 0.9920031987205118
+   }
+  },
+  {
+   "model": "google_d3_q2_7",
+   "place": "d3_at_q2_7",
+   "T": 10,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "willow",
+   "shots": 5002,
+   "wanted": 5002,
+   "errors": 241,
+   "published": [
+    241,
+    5002
+   ],
+   "matching": 263,
+   "rule": {
+    "errors": 242,
+    "repairs": 13,
+    "spoils": 14,
+    "kept": 0.9946021591363454
+   },
+   "no_margin": {
+    "errors": 241,
+    "repairs": 13,
+    "spoils": 13,
+    "kept": 0.9948020791683326
+   }
+  },
+  {
+   "model": "google_d3_q2_7",
+   "place": "d3_at_q2_7",
+   "T": 30,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "willow",
+   "shots": 5002,
+   "wanted": 5002,
+   "errors": 676,
+   "published": [
+    676,
+    5002
+   ],
+   "matching": 769,
+   "rule": {
+    "errors": 696,
+    "repairs": 24,
+    "spoils": 44,
+    "kept": 0.98640543782487
+   },
+   "no_margin": {
+    "errors": 698,
+    "repairs": 22,
+    "spoils": 44,
+    "kept": 0.9868052778888444
+   }
+  },
+  {
+   "model": "google_d3_q4_5",
+   "place": "d3_at_q4_5",
+   "T": 13,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "willow",
+   "shots": 5002,
+   "wanted": 5002,
+   "errors": 290,
+   "published": [
+    290,
+    5002
+   ],
+   "matching": 334,
+   "rule": {
+    "errors": 306,
+    "repairs": 5,
+    "spoils": 21,
+    "kept": 0.9948020791683326
+   },
+   "no_margin": {
+    "errors": 302,
+    "repairs": 5,
+    "spoils": 17,
+    "kept": 0.9956017592962815
+   }
+  },
+  {
+   "model": "google_d3_q4_5",
+   "place": "d3_at_q4_5",
+   "T": 10,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "willow",
+   "shots": 5002,
+   "wanted": 5002,
+   "errors": 233,
+   "published": [
+    233,
+    5002
+   ],
+   "matching": 263,
+   "rule": {
+    "errors": 237,
+    "repairs": 9,
+    "spoils": 13,
+    "kept": 0.9956017592962815
+   },
+   "no_margin": {
+    "errors": 237,
+    "repairs": 9,
+    "spoils": 13,
+    "kept": 0.9956017592962815
+   }
+  },
+  {
+   "model": "google_d3_q4_5",
+   "place": "d3_at_q4_5",
+   "T": 30,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "willow",
+   "shots": 5001,
+   "wanted": 5001,
+   "errors": 685,
+   "published": [
+    685,
+    5001
+   ],
+   "matching": 752,
+   "rule": {
+    "errors": 690,
+    "repairs": 15,
+    "spoils": 20,
+    "kept": 0.993001399720056
+   },
+   "no_margin": {
+    "errors": 690,
+    "repairs": 13,
+    "spoils": 18,
+    "kept": 0.9938012397520496
+   }
+  },
+  {
+   "model": "google_d3_q4_9",
+   "place": "d3_at_q4_9",
+   "T": 13,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "willow",
+   "shots": 5000,
+   "wanted": 5000,
+   "errors": 353,
+   "published": [
+    353,
+    5000
+   ],
+   "matching": 417,
+   "rule": {
+    "errors": 368,
+    "repairs": 11,
+    "spoils": 26,
+    "kept": 0.9926
+   },
+   "no_margin": {
+    "errors": 367,
+    "repairs": 11,
+    "spoils": 25,
+    "kept": 0.9928
+   }
+  },
+  {
+   "model": "google_d3_q4_9",
+   "place": "d3_at_q4_9",
+   "T": 10,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "willow",
+   "shots": 5002,
+   "wanted": 5002,
+   "errors": 289,
+   "published": [
+    289,
+    5002
+   ],
+   "matching": 325,
+   "rule": {
+    "errors": 299,
+    "repairs": 11,
+    "spoils": 21,
+    "kept": 0.9936025589764095
+   },
+   "no_margin": {
+    "errors": 298,
+    "repairs": 10,
+    "spoils": 19,
+    "kept": 0.994202319072371
+   }
+  },
+  {
+   "model": "google_d3_q4_9",
+   "place": "d3_at_q4_9",
+   "T": 30,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "willow",
+   "shots": 5002,
+   "wanted": 5002,
+   "errors": 701,
+   "published": [
+    701,
+    5002
+   ],
+   "matching": 758,
+   "rule": {
+    "errors": 700,
+    "repairs": 32,
+    "spoils": 31,
+    "kept": 0.987405037984806
+   },
+   "no_margin": {
+    "errors": 699,
+    "repairs": 31,
+    "spoils": 29,
+    "kept": 0.9880047980807677
+   }
+  },
+  {
+   "model": "google_d3_q6_11",
+   "place": "d3_at_q6_11",
+   "T": 13,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "willow",
+   "shots": 5002,
+   "wanted": 5002,
+   "errors": 388,
+   "published": [
+    388,
+    5002
+   ],
+   "matching": 416,
+   "rule": {
+    "errors": 392,
+    "repairs": 22,
+    "spoils": 26,
+    "kept": 0.9904038384646141
+   },
+   "no_margin": {
+    "errors": 389,
+    "repairs": 22,
+    "spoils": 23,
+    "kept": 0.9910035985605757
+   }
+  },
+  {
+   "model": "google_d3_q6_11",
+   "place": "d3_at_q6_11",
+   "T": 10,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "willow",
+   "shots": 5002,
+   "wanted": 5002,
+   "errors": 270,
+   "published": [
+    270,
+    5002
+   ],
+   "matching": 309,
+   "rule": {
+    "errors": 279,
+    "repairs": 28,
+    "spoils": 37,
+    "kept": 0.9870051979208316
+   },
+   "no_margin": {
+    "errors": 282,
+    "repairs": 25,
+    "spoils": 37,
+    "kept": 0.9876049580167933
+   }
+  },
+  {
+   "model": "google_d3_q6_11",
+   "place": "d3_at_q6_11",
+   "T": 30,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "willow",
+   "shots": 5000,
+   "wanted": 5000,
+   "errors": 856,
+   "published": [
+    856,
+    5000
+   ],
+   "matching": 963,
+   "rule": {
+    "errors": 877,
+    "repairs": 33,
+    "spoils": 54,
+    "kept": 0.9826
+   },
+   "no_margin": {
+    "errors": 875,
+    "repairs": 32,
+    "spoils": 51,
+    "kept": 0.9834
+   }
+  },
+  {
+   "model": "google_d3_q6_3",
+   "place": "d3_at_q6_3",
+   "T": 13,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "willow",
+   "shots": 5002,
+   "wanted": 5002,
+   "errors": 312,
+   "published": [
+    312,
+    5002
+   ],
+   "matching": 337,
+   "rule": {
+    "errors": 318,
+    "repairs": 20,
+    "spoils": 26,
+    "kept": 0.9908036785285885
+   },
+   "no_margin": {
+    "errors": 317,
+    "repairs": 18,
+    "spoils": 23,
+    "kept": 0.9918032786885246
+   }
+  },
+  {
+   "model": "google_d3_q6_3",
+   "place": "d3_at_q6_3",
+   "T": 10,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "willow",
+   "shots": 5002,
+   "wanted": 5002,
+   "errors": 229,
+   "published": [
+    229,
+    5002
+   ],
+   "matching": 249,
+   "rule": {
+    "errors": 233,
+    "repairs": 17,
+    "spoils": 21,
+    "kept": 0.9924030387844862
+   },
+   "no_margin": {
+    "errors": 234,
+    "repairs": 15,
+    "spoils": 20,
+    "kept": 0.9930027988804478
+   }
+  },
+  {
+   "model": "google_d3_q6_3",
+   "place": "d3_at_q6_3",
+   "T": 30,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "willow",
+   "shots": 5000,
+   "wanted": 5000,
+   "errors": 759,
+   "published": [
+    759,
+    5000
+   ],
+   "matching": 1012,
+   "rule": {
+    "errors": 815,
+    "repairs": 24,
+    "spoils": 80,
+    "kept": 0.9792
+   },
+   "no_margin": {
+    "errors": 815,
+    "repairs": 24,
+    "spoils": 80,
+    "kept": 0.9792
+   }
+  },
+  {
+   "model": "google_d3_q8_5",
+   "place": "d3_at_q8_5",
+   "T": 13,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "willow",
+   "shots": 5002,
+   "wanted": 5002,
+   "errors": 297,
+   "published": [
+    297,
+    5002
+   ],
+   "matching": 325,
+   "rule": {
+    "errors": 300,
+    "repairs": 18,
+    "spoils": 21,
+    "kept": 0.992203118752499
+   },
+   "no_margin": {
+    "errors": 301,
+    "repairs": 16,
+    "spoils": 20,
+    "kept": 0.9928028788484606
+   }
+  },
+  {
+   "model": "google_d3_q8_5",
+   "place": "d3_at_q8_5",
+   "T": 10,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "willow",
+   "shots": 5002,
+   "wanted": 5002,
+   "errors": 216,
+   "published": [
+    216,
+    5002
+   ],
+   "matching": 233,
+   "rule": {
+    "errors": 226,
+    "repairs": 11,
+    "spoils": 21,
+    "kept": 0.9936025589764095
+   },
+   "no_margin": {
+    "errors": 222,
+    "repairs": 10,
+    "spoils": 16,
+    "kept": 0.9948020791683326
+   }
+  },
+  {
+   "model": "google_d3_q8_5",
+   "place": "d3_at_q8_5",
+   "T": 30,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "willow",
+   "shots": 5002,
+   "wanted": 5002,
+   "errors": 1085,
+   "published": [
+    1085,
+    5002
+   ],
+   "matching": 1295,
+   "rule": {
+    "errors": 1137,
+    "repairs": 51,
+    "spoils": 103,
+    "kept": 0.9692123150739704
+   },
+   "no_margin": {
+    "errors": 1132,
+    "repairs": 47,
+    "spoils": 94,
+    "kept": 0.9718112754898041
+   }
+  },
+  {
+   "model": "google_d3_q8_9",
+   "place": "d3_at_q8_9",
+   "T": 13,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "willow",
+   "shots": 5002,
+   "wanted": 5002,
+   "errors": 501,
+   "published": [
+    501,
+    5002
+   ],
+   "matching": 520,
+   "rule": {
+    "errors": 501,
+    "repairs": 32,
+    "spoils": 32,
+    "kept": 0.9872051179528188
+   },
+   "no_margin": {
+    "errors": 506,
+    "repairs": 26,
+    "spoils": 31,
+    "kept": 0.9886045581767293
+   }
+  },
+  {
+   "model": "google_d3_q8_9",
+   "place": "d3_at_q8_9",
+   "T": 10,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "willow",
+   "shots": 5002,
+   "wanted": 5002,
+   "errors": 395,
+   "published": [
+    395,
+    5002
+   ],
+   "matching": 444,
+   "rule": {
+    "errors": 399,
+    "repairs": 23,
+    "spoils": 27,
+    "kept": 0.9900039984006398
+   },
+   "no_margin": {
+    "errors": 398,
+    "repairs": 22,
+    "spoils": 25,
+    "kept": 0.9906037584966013
+   }
+  },
+  {
+   "model": "google_d3_q8_9",
+   "place": "d3_at_q8_9",
+   "T": 30,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "willow",
+   "shots": 5002,
+   "wanted": 5002,
+   "errors": 997,
+   "published": [
+    997,
+    5002
+   ],
+   "matching": 1129,
+   "rule": {
+    "errors": 1022,
+    "repairs": 25,
+    "spoils": 50,
+    "kept": 0.9850059976009596
+   },
+   "no_margin": {
+    "errors": 1021,
+    "repairs": 22,
+    "spoils": 46,
+    "kept": 0.98640543782487
+   }
+  },
+  {
+   "model": "ibm_memory_d5_q85",
+   "place": "memory_d5_q85",
+   "T": 5,
+   "which": "test",
+   "kind": "own",
+   "d": 5,
+   "record": "ibm",
+   "shots": 10000,
+   "wanted": 10000,
+   "errors": 904,
+   "published": [
+    904,
+    10000
+   ],
+   "matching": 1042,
+   "rule": {
+    "errors": 907,
+    "repairs": 25,
+    "spoils": 28,
+    "kept": 0.9947
+   },
+   "no_margin": {
+    "errors": 909,
+    "repairs": 5,
+    "spoils": 10,
+    "kept": 0.9985
+   }
+  },
+  {
+   "model": "ibm_memory_d5_q85",
+   "place": "memory_d5_q85",
+   "T": 10,
+   "which": "test",
+   "kind": "own",
+   "d": 5,
+   "record": "ibm",
+   "shots": 10000,
+   "wanted": 10000,
+   "errors": 1932,
+   "published": [
+    1931,
+    10000
+   ],
+   "matching": 2168,
+   "rule": {
+    "errors": 1925,
+    "repairs": 63,
+    "spoils": 56,
+    "kept": 0.9881
+   },
+   "no_margin": {
+    "errors": 1940,
+    "repairs": 19,
+    "spoils": 27,
+    "kept": 0.9954
+   }
+  },
+  {
+   "model": "ibm_memory_d5_q85",
+   "place": "memory_d5_q85",
+   "T": 20,
+   "which": "test",
+   "kind": "own",
+   "d": 5,
+   "record": "ibm",
+   "shots": 10000,
+   "wanted": 10000,
+   "errors": 3224,
+   "published": [
+    3221,
+    10000
+   ],
+   "matching": 3545,
+   "rule": {
+    "errors": 3205,
+    "repairs": 75,
+    "spoils": 56,
+    "kept": 0.9869
+   },
+   "no_margin": {
+    "errors": 3228,
+    "repairs": 25,
+    "spoils": 29,
+    "kept": 0.9946
+   }
+  },
+  {
+   "model": "ibm_memory_d5_q85",
+   "place": "memory_d5_q85",
+   "T": 30,
+   "which": "test",
+   "kind": "own",
+   "d": 5,
+   "record": "ibm",
+   "shots": 10000,
+   "wanted": 10000,
+   "errors": 4111,
+   "published": [
+    4109,
+    10000
+   ],
+   "matching": 4312,
+   "rule": {
+    "errors": 4107,
+    "repairs": 41,
+    "spoils": 37,
+    "kept": 0.9922
+   },
+   "no_margin": {
+    "errors": 4121,
+    "repairs": 16,
+    "spoils": 26,
+    "kept": 0.9958
+   }
+  },
+  {
+   "model": "ibm_memory_d5_q85",
+   "place": "memory_d5_q85",
+   "T": 50,
+   "which": "test",
+   "kind": "own",
+   "d": 5,
+   "record": "ibm",
+   "shots": 10000,
+   "wanted": 10000,
+   "errors": 4846,
+   "published": [
+    4847,
+    10000
+   ],
+   "matching": 4966,
+   "rule": {
+    "errors": 4847,
+    "repairs": 7,
+    "spoils": 8,
+    "kept": 0.9985
+   },
+   "no_margin": {
+    "errors": 4846,
+    "repairs": 7,
+    "spoils": 7,
+    "kept": 0.9986
+   }
+  },
+  {
+   "model": "ibm_memory_d3_q36",
+   "place": "memory_d3_q36",
+   "T": 5,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "ibm",
+   "shots": 10002,
+   "wanted": 10002,
+   "errors": 1002,
+   "published": [
+    1001,
+    10002
+   ],
+   "matching": 1178,
+   "rule": {
+    "errors": 1026,
+    "repairs": 64,
+    "spoils": 88,
+    "kept": 0.9848030393921215
+   },
+   "no_margin": {
+    "errors": 1026,
+    "repairs": 44,
+    "spoils": 68,
+    "kept": 0.9888022395520896
+   }
+  },
+  {
+   "model": "ibm_memory_d3_q36",
+   "place": "memory_d3_q36",
+   "T": 10,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "ibm",
+   "shots": 10001,
+   "wanted": 10001,
+   "errors": 1654,
+   "published": [
+    1654,
+    10001
+   ],
+   "matching": 1970,
+   "rule": {
+    "errors": 1706,
+    "repairs": 118,
+    "spoils": 170,
+    "kept": 0.9712028797120288
+   },
+   "no_margin": {
+    "errors": 1703,
+    "repairs": 83,
+    "spoils": 132,
+    "kept": 0.9785021497850215
+   }
+  },
+  {
+   "model": "ibm_memory_d3_q36",
+   "place": "memory_d3_q36",
+   "T": 20,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "ibm",
+   "shots": 10000,
+   "wanted": 10000,
+   "errors": 2319,
+   "published": [
+    2319,
+    10000
+   ],
+   "matching": 2833,
+   "rule": {
+    "errors": 2361,
+    "repairs": 130,
+    "spoils": 172,
+    "kept": 0.9698
+   },
+   "no_margin": {
+    "errors": 2354,
+    "repairs": 93,
+    "spoils": 128,
+    "kept": 0.9779
+   }
+  },
+  {
+   "model": "ibm_memory_d3_q36",
+   "place": "memory_d3_q36",
+   "T": 30,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "ibm",
+   "shots": 10000,
+   "wanted": 10000,
+   "errors": 2796,
+   "published": [
+    2797,
+    10000
+   ],
+   "matching": 3383,
+   "rule": {
+    "errors": 2832,
+    "repairs": 111,
+    "spoils": 147,
+    "kept": 0.9742
+   },
+   "no_margin": {
+    "errors": 2833,
+    "repairs": 76,
+    "spoils": 113,
+    "kept": 0.9811
+   }
+  },
+  {
+   "model": "ibm_memory_d3_q36",
+   "place": "memory_d3_q36",
+   "T": 50,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "ibm",
+   "shots": 10000,
+   "wanted": 10000,
+   "errors": 3620,
+   "published": [
+    3616,
+    10000
+   ],
+   "matching": 4173,
+   "rule": {
+    "errors": 3671,
+    "repairs": 87,
+    "spoils": 138,
+    "kept": 0.9775
+   },
+   "no_margin": {
+    "errors": 3669,
+    "repairs": 66,
+    "spoils": 115,
+    "kept": 0.9819
+   }
+  },
+  {
+   "model": "ibm_memory_d3_q85",
+   "place": "memory_d3_q85",
+   "T": 5,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "ibm",
+   "shots": 10002,
+   "wanted": 10002,
+   "errors": 704,
+   "published": [
+    704,
+    10002
+   ],
+   "matching": 833,
+   "rule": {
+    "errors": 752,
+    "repairs": 49,
+    "spoils": 97,
+    "kept": 0.9854029194161168
+   },
+   "no_margin": {
+    "errors": 739,
+    "repairs": 41,
+    "spoils": 76,
+    "kept": 0.9883023395320936
+   }
+  },
+  {
+   "model": "ibm_memory_d3_q85",
+   "place": "memory_d3_q85",
+   "T": 10,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "ibm",
+   "shots": 10002,
+   "wanted": 10002,
+   "errors": 1207,
+   "published": [
+    1208,
+    10002
+   ],
+   "matching": 1509,
+   "rule": {
+    "errors": 1253,
+    "repairs": 84,
+    "spoils": 130,
+    "kept": 0.9786042791441711
+   },
+   "no_margin": {
+    "errors": 1251,
+    "repairs": 56,
+    "spoils": 100,
+    "kept": 0.9844031193761248
+   }
+  },
+  {
+   "model": "ibm_memory_d3_q85",
+   "place": "memory_d3_q85",
+   "T": 20,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "ibm",
+   "shots": 10002,
+   "wanted": 10002,
+   "errors": 2063,
+   "published": [
+    2064,
+    10002
+   ],
+   "matching": 2492,
+   "rule": {
+    "errors": 2164,
+    "repairs": 110,
+    "spoils": 211,
+    "kept": 0.9679064187162567
+   },
+   "no_margin": {
+    "errors": 2128,
+    "repairs": 92,
+    "spoils": 157,
+    "kept": 0.9751049790041991
+   }
+  },
+  {
+   "model": "ibm_memory_d3_q85",
+   "place": "memory_d3_q85",
+   "T": 30,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "ibm",
+   "shots": 10002,
+   "wanted": 10002,
+   "errors": 2719,
+   "published": [
+    2718,
+    10002
+   ],
+   "matching": 3249,
+   "rule": {
+    "errors": 2771,
+    "repairs": 138,
+    "spoils": 190,
+    "kept": 0.9672065586882623
+   },
+   "no_margin": {
+    "errors": 2760,
+    "repairs": 93,
+    "spoils": 134,
+    "kept": 0.9773045390921815
+   }
+  },
+  {
+   "model": "ibm_memory_d3_q85",
+   "place": "memory_d3_q85",
+   "T": 50,
+   "which": "test",
+   "kind": "own",
+   "d": 3,
+   "record": "ibm",
+   "shots": 10000,
+   "wanted": 10000,
+   "errors": 3597,
+   "published": [
+    3595,
+    10000
+   ],
+   "matching": 4243,
+   "rule": {
+    "errors": 3635,
+    "repairs": 129,
+    "spoils": 167,
+    "kept": 0.9704
+   },
+   "no_margin": {
+    "errors": 3624,
+    "repairs": 96,
+    "spoils": 123,
+    "kept": 0.9781
+   }
+  },
+  {
+   "model": "memory_d7",
+   "place": "d7_at_q6_7",
+   "T": 13,
+   "which": "first",
+   "kind": "simulation",
+   "d": 7,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 9800,
+   "matching": 403,
+   "rule": {
+    "errors": 650,
+    "repairs": 9198,
+    "spoils": 48,
+    "kept": 0.5377
+   },
+   "no_margin": {
+    "errors": 5082,
+    "repairs": 4723,
+    "spoils": 5,
+    "kept": 0.7636
+   }
+  },
+  {
+   "model": "memory_d5",
+   "place": "d5_at_q4_7",
+   "T": 13,
+   "which": "first",
+   "kind": "simulation",
+   "d": 5,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 9614,
+   "matching": 703,
+   "rule": {
+    "errors": 1161,
+    "repairs": 8544,
+    "spoils": 91,
+    "kept": 0.56825
+   },
+   "no_margin": {
+    "errors": 4086,
+    "repairs": 5553,
+    "spoils": 25,
+    "kept": 0.7211
+   }
+  },
+  {
+   "model": "memory_d5",
+   "place": "d5_at_q6_5",
+   "T": 13,
+   "which": "first",
+   "kind": "simulation",
+   "d": 5,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 9710,
+   "matching": 699,
+   "rule": {
+    "errors": 1175,
+    "repairs": 8623,
+    "spoils": 88,
+    "kept": 0.56445
+   },
+   "no_margin": {
+    "errors": 4315,
+    "repairs": 5427,
+    "spoils": 32,
+    "kept": 0.72705
+   }
+  },
+  {
+   "model": "memory_d5",
+   "place": "d5_at_q6_9",
+   "T": 13,
+   "which": "first",
+   "kind": "simulation",
+   "d": 5,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 9861,
+   "matching": 938,
+   "rule": {
+    "errors": 1593,
+    "repairs": 8377,
+    "spoils": 109,
+    "kept": 0.5757
+   },
+   "no_margin": {
+    "errors": 5084,
+    "repairs": 4820,
+    "spoils": 43,
+    "kept": 0.75685
+   }
+  },
+  {
+   "model": "memory_d5",
+   "place": "d5_at_q8_7",
+   "T": 13,
+   "which": "first",
+   "kind": "simulation",
+   "d": 5,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 9717,
+   "matching": 866,
+   "rule": {
+    "errors": 1382,
+    "repairs": 8444,
+    "spoils": 109,
+    "kept": 0.57235
+   },
+   "no_margin": {
+    "errors": 4733,
+    "repairs": 5024,
+    "spoils": 40,
+    "kept": 0.7468
+   }
+  },
+  {
+   "model": "memory_d3",
+   "place": "d3_at_q6_7",
+   "T": 13,
+   "which": "first",
+   "kind": "simulation",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 8479,
+   "matching": 1941,
+   "rule": {
+    "errors": 2681,
+    "repairs": 6126,
+    "spoils": 328,
+    "kept": 0.6773
+   },
+   "no_margin": {
+    "errors": 4028,
+    "repairs": 4682,
+    "spoils": 231,
+    "kept": 0.75435
+   }
+  },
+  {
+   "model": "memory_d3",
+   "place": "d3_at_q10_7",
+   "T": 13,
+   "which": "first",
+   "kind": "simulation",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 8266,
+   "matching": 1416,
+   "rule": {
+    "errors": 2148,
+    "repairs": 6411,
+    "spoils": 293,
+    "kept": 0.6648
+   },
+   "no_margin": {
+    "errors": 3423,
+    "repairs": 5050,
+    "spoils": 207,
+    "kept": 0.73715
+   }
+  },
+  {
+   "model": "memory_d3",
+   "place": "d3_at_q2_7",
+   "T": 13,
+   "which": "first",
+   "kind": "simulation",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 7428,
+   "matching": 1380,
+   "rule": {
+    "errors": 1920,
+    "repairs": 5791,
+    "spoils": 283,
+    "kept": 0.6963
+   },
+   "no_margin": {
+    "errors": 3181,
+    "repairs": 4458,
+    "spoils": 211,
+    "kept": 0.76655
+   }
+  },
+  {
+   "model": "memory_d3",
+   "place": "d3_at_q4_5",
+   "T": 13,
+   "which": "first",
+   "kind": "simulation",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 8216,
+   "matching": 1411,
+   "rule": {
+    "errors": 2080,
+    "repairs": 6383,
+    "spoils": 247,
+    "kept": 0.6685
+   },
+   "no_margin": {
+    "errors": 3244,
+    "repairs": 5169,
+    "spoils": 197,
+    "kept": 0.7317
+   }
+  },
+  {
+   "model": "memory_d3",
+   "place": "d3_at_q4_9",
+   "T": 13,
+   "which": "first",
+   "kind": "simulation",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 8781,
+   "matching": 1566,
+   "rule": {
+    "errors": 2126,
+    "repairs": 6976,
+    "spoils": 321,
+    "kept": 0.63515
+   },
+   "no_margin": {
+    "errors": 3753,
+    "repairs": 5253,
+    "spoils": 225,
+    "kept": 0.7261
+   }
+  },
+  {
+   "model": "memory_d3",
+   "place": "d3_at_q6_11",
+   "T": 13,
+   "which": "first",
+   "kind": "simulation",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 8101,
+   "matching": 1670,
+   "rule": {
+    "errors": 2454,
+    "repairs": 5936,
+    "spoils": 289,
+    "kept": 0.68875
+   },
+   "no_margin": {
+    "errors": 3752,
+    "repairs": 4568,
+    "spoils": 219,
+    "kept": 0.76065
+   }
+  },
+  {
+   "model": "memory_d3",
+   "place": "d3_at_q6_3",
+   "T": 13,
+   "which": "first",
+   "kind": "simulation",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 8600,
+   "matching": 1345,
+   "rule": {
+    "errors": 2254,
+    "repairs": 6560,
+    "spoils": 214,
+    "kept": 0.6613
+   },
+   "no_margin": {
+    "errors": 3477,
+    "repairs": 5291,
+    "spoils": 168,
+    "kept": 0.72705
+   }
+  },
+  {
+   "model": "memory_d3",
+   "place": "d3_at_q8_5",
+   "T": 13,
+   "which": "first",
+   "kind": "simulation",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 7989,
+   "matching": 1347,
+   "rule": {
+    "errors": 1932,
+    "repairs": 6318,
+    "spoils": 261,
+    "kept": 0.67105
+   },
+   "no_margin": {
+    "errors": 3176,
+    "repairs": 5014,
+    "spoils": 201,
+    "kept": 0.73925
+   }
+  },
+  {
+   "model": "memory_d3",
+   "place": "d3_at_q8_9",
+   "T": 13,
+   "which": "first",
+   "kind": "simulation",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 8899,
+   "matching": 2202,
+   "rule": {
+    "errors": 3417,
+    "repairs": 5888,
+    "spoils": 406,
+    "kept": 0.6853
+   },
+   "no_margin": {
+    "errors": 4996,
+    "repairs": 4200,
+    "spoils": 297,
+    "kept": 0.77515
+   }
+  },
+  {
+   "model": "google_si1000_d3",
+   "place": "d3_at_q6_7",
+   "T": 13,
+   "which": "first",
+   "kind": "simulation",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 1907,
+   "matching": 1941,
+   "rule": {
+    "errors": 1888,
+    "repairs": 95,
+    "spoils": 76,
+    "kept": 0.99145
+   },
+   "no_margin": {
+    "errors": 1902,
+    "repairs": 77,
+    "spoils": 72,
+    "kept": 0.99255
+   }
+  },
+  {
+   "model": "google_si1000_d3",
+   "place": "d3_at_q10_7",
+   "T": 13,
+   "which": "first",
+   "kind": "simulation",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 1532,
+   "matching": 1416,
+   "rule": {
+    "errors": 1490,
+    "repairs": 118,
+    "spoils": 76,
+    "kept": 0.9903
+   },
+   "no_margin": {
+    "errors": 1495,
+    "repairs": 112,
+    "spoils": 75,
+    "kept": 0.99065
+   }
+  },
+  {
+   "model": "google_si1000_d3",
+   "place": "d3_at_q2_7",
+   "T": 13,
+   "which": "first",
+   "kind": "simulation",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 1398,
+   "matching": 1380,
+   "rule": {
+    "errors": 1397,
+    "repairs": 97,
+    "spoils": 96,
+    "kept": 0.99035
+   },
+   "no_margin": {
+    "errors": 1407,
+    "repairs": 84,
+    "spoils": 93,
+    "kept": 0.99115
+   }
+  },
+  {
+   "model": "google_si1000_d3",
+   "place": "d3_at_q4_5",
+   "T": 13,
+   "which": "first",
+   "kind": "simulation",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 1449,
+   "matching": 1411,
+   "rule": {
+    "errors": 1426,
+    "repairs": 66,
+    "spoils": 43,
+    "kept": 0.99455
+   },
+   "no_margin": {
+    "errors": 1436,
+    "repairs": 53,
+    "spoils": 40,
+    "kept": 0.99535
+   }
+  },
+  {
+   "model": "google_si1000_d3",
+   "place": "d3_at_q4_9",
+   "T": 13,
+   "which": "first",
+   "kind": "simulation",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 1543,
+   "matching": 1566,
+   "rule": {
+    "errors": 1539,
+    "repairs": 45,
+    "spoils": 41,
+    "kept": 0.9957
+   },
+   "no_margin": {
+    "errors": 1539,
+    "repairs": 42,
+    "spoils": 38,
+    "kept": 0.996
+   }
+  },
+  {
+   "model": "google_si1000_d3",
+   "place": "d3_at_q6_11",
+   "T": 13,
+   "which": "first",
+   "kind": "simulation",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 1650,
+   "matching": 1670,
+   "rule": {
+    "errors": 1656,
+    "repairs": 83,
+    "spoils": 89,
+    "kept": 0.9914
+   },
+   "no_margin": {
+    "errors": 1656,
+    "repairs": 81,
+    "spoils": 87,
+    "kept": 0.9916
+   }
+  },
+  {
+   "model": "google_si1000_d3",
+   "place": "d3_at_q6_3",
+   "T": 13,
+   "which": "first",
+   "kind": "simulation",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 1334,
+   "matching": 1345,
+   "rule": {
+    "errors": 1335,
+    "repairs": 74,
+    "spoils": 75,
+    "kept": 0.99255
+   },
+   "no_margin": {
+    "errors": 1337,
+    "repairs": 72,
+    "spoils": 75,
+    "kept": 0.99265
+   }
+  },
+  {
+   "model": "google_si1000_d3",
+   "place": "d3_at_q8_5",
+   "T": 13,
+   "which": "first",
+   "kind": "simulation",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 1272,
+   "matching": 1347,
+   "rule": {
+    "errors": 1315,
+    "repairs": 41,
+    "spoils": 84,
+    "kept": 0.99375
+   },
+   "no_margin": {
+    "errors": 1311,
+    "repairs": 36,
+    "spoils": 75,
+    "kept": 0.99445
+   }
+  },
+  {
+   "model": "google_si1000_d3",
+   "place": "d3_at_q8_9",
+   "T": 13,
+   "which": "first",
+   "kind": "simulation",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 2170,
+   "matching": 2202,
+   "rule": {
+    "errors": 2164,
+    "repairs": 132,
+    "spoils": 126,
+    "kept": 0.9871
+   },
+   "no_margin": {
+    "errors": 2184,
+    "repairs": 108,
+    "spoils": 122,
+    "kept": 0.9885
+   }
+  },
+  {
+   "model": "google_d5_q4_7",
+   "place": "d5_at_q6_5",
+   "T": 13,
+   "which": "first",
+   "kind": "moved",
+   "d": 5,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 712,
+   "matching": 699,
+   "rule": {
+    "errors": 656,
+    "repairs": 80,
+    "spoils": 24,
+    "kept": 0.9948
+   },
+   "no_margin": {
+    "errors": 700,
+    "repairs": 24,
+    "spoils": 12,
+    "kept": 0.9982
+   }
+  },
+  {
+   "model": "google_d5_q4_7",
+   "place": "d5_at_q6_9",
+   "T": 13,
+   "which": "first",
+   "kind": "moved",
+   "d": 5,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 1042,
+   "matching": 938,
+   "rule": {
+    "errors": 921,
+    "repairs": 155,
+    "spoils": 34,
+    "kept": 0.99055
+   },
+   "no_margin": {
+    "errors": 1017,
+    "repairs": 40,
+    "spoils": 15,
+    "kept": 0.99725
+   }
+  },
+  {
+   "model": "google_d5_q4_7",
+   "place": "d5_at_q8_7",
+   "T": 13,
+   "which": "first",
+   "kind": "moved",
+   "d": 5,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 894,
+   "matching": 866,
+   "rule": {
+    "errors": 816,
+    "repairs": 124,
+    "spoils": 46,
+    "kept": 0.9915
+   },
+   "no_margin": {
+    "errors": 890,
+    "repairs": 29,
+    "spoils": 25,
+    "kept": 0.9973
+   }
+  },
+  {
+   "model": "google_d5_q6_5",
+   "place": "d5_at_q4_7",
+   "T": 13,
+   "which": "first",
+   "kind": "moved",
+   "d": 5,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 719,
+   "matching": 703,
+   "rule": {
+    "errors": 669,
+    "repairs": 82,
+    "spoils": 32,
+    "kept": 0.9943
+   },
+   "no_margin": {
+    "errors": 712,
+    "repairs": 23,
+    "spoils": 16,
+    "kept": 0.99805
+   }
+  },
+  {
+   "model": "google_d5_q6_5",
+   "place": "d5_at_q6_9",
+   "T": 13,
+   "which": "first",
+   "kind": "moved",
+   "d": 5,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 1038,
+   "matching": 938,
+   "rule": {
+    "errors": 915,
+    "repairs": 159,
+    "spoils": 36,
+    "kept": 0.99025
+   },
+   "no_margin": {
+    "errors": 1023,
+    "repairs": 30,
+    "spoils": 15,
+    "kept": 0.99775
+   }
+  },
+  {
+   "model": "google_d5_q6_5",
+   "place": "d5_at_q8_7",
+   "T": 13,
+   "which": "first",
+   "kind": "moved",
+   "d": 5,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 913,
+   "matching": 866,
+   "rule": {
+    "errors": 847,
+    "repairs": 113,
+    "spoils": 47,
+    "kept": 0.992
+   },
+   "no_margin": {
+    "errors": 914,
+    "repairs": 27,
+    "spoils": 28,
+    "kept": 0.99725
+   }
+  },
+  {
+   "model": "google_d5_q6_9",
+   "place": "d5_at_q4_7",
+   "T": 13,
+   "which": "first",
+   "kind": "moved",
+   "d": 5,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 735,
+   "matching": 703,
+   "rule": {
+    "errors": 678,
+    "repairs": 87,
+    "spoils": 30,
+    "kept": 0.99415
+   },
+   "no_margin": {
+    "errors": 727,
+    "repairs": 21,
+    "spoils": 13,
+    "kept": 0.9983
+   }
+  },
+  {
+   "model": "google_d5_q6_9",
+   "place": "d5_at_q6_5",
+   "T": 13,
+   "which": "first",
+   "kind": "moved",
+   "d": 5,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 741,
+   "matching": 699,
+   "rule": {
+    "errors": 669,
+    "repairs": 99,
+    "spoils": 27,
+    "kept": 0.9937
+   },
+   "no_margin": {
+    "errors": 724,
+    "repairs": 29,
+    "spoils": 12,
+    "kept": 0.99795
+   }
+  },
+  {
+   "model": "google_d5_q6_9",
+   "place": "d5_at_q8_7",
+   "T": 13,
+   "which": "first",
+   "kind": "moved",
+   "d": 5,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 885,
+   "matching": 866,
+   "rule": {
+    "errors": 819,
+    "repairs": 112,
+    "spoils": 46,
+    "kept": 0.9921
+   },
+   "no_margin": {
+    "errors": 888,
+    "repairs": 25,
+    "spoils": 28,
+    "kept": 0.99735
+   }
+  },
+  {
+   "model": "google_d5_q8_7",
+   "place": "d5_at_q4_7",
+   "T": 13,
+   "which": "first",
+   "kind": "moved",
+   "d": 5,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 732,
+   "matching": 703,
+   "rule": {
+    "errors": 680,
+    "repairs": 87,
+    "spoils": 35,
+    "kept": 0.9939
+   },
+   "no_margin": {
+    "errors": 724,
+    "repairs": 23,
+    "spoils": 15,
+    "kept": 0.9981
+   }
+  },
+  {
+   "model": "google_d5_q8_7",
+   "place": "d5_at_q6_5",
+   "T": 13,
+   "which": "first",
+   "kind": "moved",
+   "d": 5,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 735,
+   "matching": 699,
+   "rule": {
+    "errors": 684,
+    "repairs": 75,
+    "spoils": 24,
+    "kept": 0.99505
+   },
+   "no_margin": {
+    "errors": 726,
+    "repairs": 19,
+    "spoils": 10,
+    "kept": 0.99855
+   }
+  },
+  {
+   "model": "google_d5_q8_7",
+   "place": "d5_at_q6_9",
+   "T": 13,
+   "which": "first",
+   "kind": "moved",
+   "d": 5,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 1082,
+   "matching": 938,
+   "rule": {
+    "errors": 952,
+    "repairs": 163,
+    "spoils": 33,
+    "kept": 0.9902
+   },
+   "no_margin": {
+    "errors": 1065,
+    "repairs": 32,
+    "spoils": 15,
+    "kept": 0.99765
+   }
+  },
+  {
+   "model": "google_d3_q2_7",
+   "place": "d3_at_q4_5",
+   "T": 13,
+   "which": "first",
+   "kind": "moved",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 1398,
+   "matching": 1411,
+   "rule": {
+    "errors": 1390,
+    "repairs": 86,
+    "spoils": 78,
+    "kept": 0.9918
+   },
+   "no_margin": {
+    "errors": 1390,
+    "repairs": 80,
+    "spoils": 72,
+    "kept": 0.9924
+   }
+  },
+  {
+   "model": "google_d3_q2_7",
+   "place": "d3_at_q6_3",
+   "T": 13,
+   "which": "first",
+   "kind": "moved",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 1434,
+   "matching": 1345,
+   "rule": {
+    "errors": 1372,
+    "repairs": 164,
+    "spoils": 102,
+    "kept": 0.9867
+   },
+   "no_margin": {
+    "errors": 1377,
+    "repairs": 152,
+    "spoils": 95,
+    "kept": 0.98765
+   }
+  },
+  {
+   "model": "google_d3_q4_5",
+   "place": "d3_at_q6_3",
+   "T": 13,
+   "which": "first",
+   "kind": "moved",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 1354,
+   "matching": 1345,
+   "rule": {
+    "errors": 1334,
+    "repairs": 111,
+    "spoils": 91,
+    "kept": 0.9899
+   },
+   "no_margin": {
+    "errors": 1340,
+    "repairs": 103,
+    "spoils": 89,
+    "kept": 0.9904
+   }
+  },
+  {
+   "model": "google_d3_q4_5",
+   "place": "d3_at_q8_5",
+   "T": 13,
+   "which": "first",
+   "kind": "moved",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 1282,
+   "matching": 1347,
+   "rule": {
+    "errors": 1305,
+    "repairs": 78,
+    "spoils": 101,
+    "kept": 0.99105
+   },
+   "no_margin": {
+    "errors": 1301,
+    "repairs": 73,
+    "spoils": 92,
+    "kept": 0.99175
+   }
+  },
+  {
+   "model": "google_d3_q6_3",
+   "place": "d3_at_q8_5",
+   "T": 13,
+   "which": "first",
+   "kind": "moved",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 1296,
+   "matching": 1347,
+   "rule": {
+    "errors": 1329,
+    "repairs": 79,
+    "spoils": 112,
+    "kept": 0.99045
+   },
+   "no_margin": {
+    "errors": 1322,
+    "repairs": 73,
+    "spoils": 99,
+    "kept": 0.9914
+   }
+  },
+  {
+   "model": "google_d3_q6_3",
+   "place": "d3_at_q10_7",
+   "T": 13,
+   "which": "first",
+   "kind": "moved",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 1522,
+   "matching": 1416,
+   "rule": {
+    "errors": 1464,
+    "repairs": 156,
+    "spoils": 98,
+    "kept": 0.9873
+   },
+   "no_margin": {
+    "errors": 1478,
+    "repairs": 132,
+    "spoils": 88,
+    "kept": 0.989
+   }
+  },
+  {
+   "model": "google_d3_q8_5",
+   "place": "d3_at_q10_7",
+   "T": 13,
+   "which": "first",
+   "kind": "moved",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 1661,
+   "matching": 1416,
+   "rule": {
+    "errors": 1594,
+    "repairs": 160,
+    "spoils": 93,
+    "kept": 0.98735
+   },
+   "no_margin": {
+    "errors": 1624,
+    "repairs": 122,
+    "spoils": 85,
+    "kept": 0.98965
+   }
+  },
+  {
+   "model": "google_d3_q8_5",
+   "place": "d3_at_q8_9",
+   "T": 13,
+   "which": "first",
+   "kind": "moved",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 2244,
+   "matching": 2202,
+   "rule": {
+    "errors": 2203,
+    "repairs": 206,
+    "spoils": 165,
+    "kept": 0.98145
+   },
+   "no_margin": {
+    "errors": 2228,
+    "repairs": 174,
+    "spoils": 158,
+    "kept": 0.9834
+   }
+  },
+  {
+   "model": "google_d3_q10_7",
+   "place": "d3_at_q8_9",
+   "T": 13,
+   "which": "first",
+   "kind": "moved",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 2319,
+   "matching": 2202,
+   "rule": {
+    "errors": 2245,
+    "repairs": 282,
+    "spoils": 208,
+    "kept": 0.9755
+   },
+   "no_margin": {
+    "errors": 2269,
+    "repairs": 252,
+    "spoils": 202,
+    "kept": 0.9773
+   }
+  },
+  {
+   "model": "google_d3_q10_7",
+   "place": "d3_at_q6_11",
+   "T": 13,
+   "which": "first",
+   "kind": "moved",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 1676,
+   "matching": 1670,
+   "rule": {
+    "errors": 1679,
+    "repairs": 103,
+    "spoils": 106,
+    "kept": 0.98955
+   },
+   "no_margin": {
+    "errors": 1674,
+    "repairs": 99,
+    "spoils": 97,
+    "kept": 0.9902
+   }
+  },
+  {
+   "model": "google_d3_q8_9",
+   "place": "d3_at_q6_11",
+   "T": 13,
+   "which": "first",
+   "kind": "moved",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 1805,
+   "matching": 1670,
+   "rule": {
+    "errors": 1778,
+    "repairs": 147,
+    "spoils": 120,
+    "kept": 0.98665
+   },
+   "no_margin": {
+    "errors": 1784,
+    "repairs": 135,
+    "spoils": 114,
+    "kept": 0.98755
+   }
+  },
+  {
+   "model": "google_d3_q8_9",
+   "place": "d3_at_q4_9",
+   "T": 13,
+   "which": "first",
+   "kind": "moved",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 1523,
+   "matching": 1566,
+   "rule": {
+    "errors": 1526,
+    "repairs": 88,
+    "spoils": 91,
+    "kept": 0.99105
+   },
+   "no_margin": {
+    "errors": 1531,
+    "repairs": 73,
+    "spoils": 81,
+    "kept": 0.9923
+   }
+  },
+  {
+   "model": "google_d3_q6_11",
+   "place": "d3_at_q4_9",
+   "T": 13,
+   "which": "first",
+   "kind": "moved",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 1567,
+   "matching": 1566,
+   "rule": {
+    "errors": 1547,
+    "repairs": 119,
+    "spoils": 99,
+    "kept": 0.9891
+   },
+   "no_margin": {
+    "errors": 1549,
+    "repairs": 108,
+    "spoils": 90,
+    "kept": 0.9901
+   }
+  },
+  {
+   "model": "google_d3_q6_11",
+   "place": "d3_at_q2_7",
+   "T": 13,
+   "which": "first",
+   "kind": "moved",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 1430,
+   "matching": 1380,
+   "rule": {
+    "errors": 1405,
+    "repairs": 124,
+    "spoils": 99,
+    "kept": 0.98885
+   },
+   "no_margin": {
+    "errors": 1416,
+    "repairs": 109,
+    "spoils": 95,
+    "kept": 0.9898
+   }
+  },
+  {
+   "model": "google_d3_q4_9",
+   "place": "d3_at_q2_7",
+   "T": 13,
+   "which": "first",
+   "kind": "moved",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 1404,
+   "matching": 1380,
+   "rule": {
+    "errors": 1392,
+    "repairs": 111,
+    "spoils": 99,
+    "kept": 0.9895
+   },
+   "no_margin": {
+    "errors": 1408,
+    "repairs": 93,
+    "spoils": 97,
+    "kept": 0.9905
+   }
+  },
+  {
+   "model": "google_d3_q4_9",
+   "place": "d3_at_q4_5",
+   "T": 13,
+   "which": "first",
+   "kind": "moved",
+   "d": 3,
+   "record": "willow",
+   "shots": 20000,
+   "wanted": 20000,
+   "errors": 1410,
+   "matching": 1411,
+   "rule": {
+    "errors": 1398,
+    "repairs": 82,
+    "spoils": 70,
+    "kept": 0.9924
+   },
+   "no_margin": {
+    "errors": 1403,
+    "repairs": 74,
+    "spoils": 67,
+    "kept": 0.99295
+   }
+  },
+  {
+   "model": "ibm_memory_d3_q36",
+   "place": "memory_d3_q85",
+   "T": 5,
+   "which": "first",
+   "kind": "moved",
+   "d": 3,
+   "record": "ibm",
+   "shots": 50000,
+   "wanted": 50000,
+   "errors": 2910,
+   "matching": 3146,
+   "rule": {
+    "errors": 2957,
+    "repairs": 253,
+    "spoils": 300,
+    "kept": 0.98894
+   },
+   "no_margin": {
+    "errors": 2966,
+    "repairs": 186,
+    "spoils": 242,
+    "kept": 0.99144
+   }
+  },
+  {
+   "model": "ibm_memory_d3_q36",
+   "place": "memory_d3_q85",
+   "T": 10,
+   "which": "first",
+   "kind": "moved",
+   "d": 3,
+   "record": "ibm",
+   "shots": 50000,
+   "wanted": 50000,
+   "errors": 6646,
+   "matching": 7455,
+   "rule": {
+    "errors": 6771,
+    "repairs": 557,
+    "spoils": 682,
+    "kept": 0.97522
+   },
+   "no_margin": {
+    "errors": 6813,
+    "repairs": 388,
+    "spoils": 555,
+    "kept": 0.98114
+   }
+  },
+  {
+   "model": "ibm_memory_d3_q36",
+   "place": "memory_d3_q85",
+   "T": 20,
+   "which": "first",
+   "kind": "moved",
+   "d": 3,
+   "record": "ibm",
+   "shots": 50000,
+   "wanted": 50000,
+   "errors": 11260,
+   "matching": 12520,
+   "rule": {
+    "errors": 11447,
+    "repairs": 751,
+    "spoils": 938,
+    "kept": 0.96622
+   },
+   "no_margin": {
+    "errors": 11440,
+    "repairs": 563,
+    "spoils": 743,
+    "kept": 0.97388
+   }
+  },
+  {
+   "model": "ibm_memory_d3_q36",
+   "place": "memory_d3_q85",
+   "T": 30,
+   "which": "first",
+   "kind": "moved",
+   "d": 3,
+   "record": "ibm",
+   "shots": 50000,
+   "wanted": 50000,
+   "errors": 14467,
+   "matching": 16238,
+   "rule": {
+    "errors": 14612,
+    "repairs": 837,
+    "spoils": 982,
+    "kept": 0.96362
+   },
+   "no_margin": {
+    "errors": 14615,
+    "repairs": 612,
+    "spoils": 760,
+    "kept": 0.97256
+   }
+  },
+  {
+   "model": "ibm_memory_d3_q85",
+   "place": "memory_d3_q36",
+   "T": 5,
+   "which": "first",
+   "kind": "moved",
+   "d": 3,
+   "record": "ibm",
+   "shots": 50000,
+   "wanted": 50000,
+   "errors": 4782,
+   "matching": 4920,
+   "rule": {
+    "errors": 4615,
+    "repairs": 606,
+    "spoils": 439,
+    "kept": 0.9791
+   },
+   "no_margin": {
+    "errors": 4703,
+    "repairs": 400,
+    "spoils": 321,
+    "kept": 0.98558
+   }
+  },
+  {
+   "model": "ibm_memory_d3_q85",
+   "place": "memory_d3_q36",
+   "T": 10,
+   "which": "first",
+   "kind": "moved",
+   "d": 3,
+   "record": "ibm",
+   "shots": 50000,
+   "wanted": 50000,
+   "errors": 9645,
+   "matching": 9883,
+   "rule": {
+    "errors": 9348,
+    "repairs": 1216,
+    "spoils": 919,
+    "kept": 0.9573
+   },
+   "no_margin": {
+    "errors": 9528,
+    "repairs": 790,
+    "spoils": 673,
+    "kept": 0.97074
+   }
+  },
+  {
+   "model": "ibm_memory_d3_q85",
+   "place": "memory_d3_q36",
+   "T": 20,
+   "which": "first",
+   "kind": "moved",
+   "d": 3,
+   "record": "ibm",
+   "shots": 50000,
+   "wanted": 50000,
+   "errors": 12752,
+   "matching": 14016,
+   "rule": {
+    "errors": 12663,
+    "repairs": 1019,
+    "spoils": 930,
+    "kept": 0.96102
+   },
+   "no_margin": {
+    "errors": 12782,
+    "repairs": 635,
+    "spoils": 665,
+    "kept": 0.974
+   }
+  },
+  {
+   "model": "ibm_memory_d3_q85",
+   "place": "memory_d3_q36",
+   "T": 30,
+   "which": "first",
+   "kind": "moved",
+   "d": 3,
+   "record": "ibm",
+   "shots": 50000,
+   "wanted": 50000,
+   "errors": 15443,
+   "matching": 16916,
+   "rule": {
+    "errors": 15340,
+    "repairs": 945,
+    "spoils": 842,
+    "kept": 0.96426
+   },
+   "no_margin": {
+    "errors": 15462,
+    "repairs": 586,
+    "spoils": 605,
+    "kept": 0.97618
+   }
+  }
+ ],
+ "controls_failed": [],
+ "missing": [],
+ "scores": {
+  "V1 their published counts on their held-out shots come out exactly": {
+   "holds": false,
+   "numbers": "51 of 68 the same; [('google_d7_q6_7_wide', 50, 399, 5000, [398, 5000]), ('google_d5_q6_5', 50, 542, 5000, [541, 5000]), ('google_d5_q6_9', 30, 657, 5000, [658, 5000]), ('google_d5_q6_9', 50, 846, 5000, [847, 5000]), ('google_d5_q8_7', 13, 183, 5001, [182, 5001]), ('google_d5_q8_7', 30, 534, 5000, [533, 5000]), ('ibm_memory_d5_q85', 10, 1932, 10000, [1931, 10000]), ('ibm_memory_d5_q85', 20, 3224, 10000, [3221, 10000])]"
+  },
+  "V2 the rule costs networks trained on the device at most 1 % (d = 5, 7) and 1.5 % (d = 3)": {
+   "holds": false,
+   "numbers": "{3: 1.0217, 5: 0.9824, 7: 0.8685, 'ibm d=3': 1.0226, 'ibm d=5': 0.9983}"
+  },
+  "AGAINST V2: more than 2 % at d = 5 or 7 (HOLDS = the case against is met)": {
+   "holds": false,
+   "numbers": "{3: 1.0217, 5: 0.9824, 7: 0.8685}"
+  },
+  "V3 a network used on another patch errs 5 to 30 % more than the own one, and the rule wins back less than a quarter": {
+   "holds": false,
+   "numbers": "{3: [1.0955, 0.1649], 5: [1.1743, 0.6073]}"
+  },
+  "V4 networks trained on simulations: 0.9 to 1.8 times matching with the weights of the shot; with the rule at most 1.15": {
+   "holds": false,
+   "numbers": "{'memory_d3 d=3': [5.236, 1.4716], 'google_si1000_d3 d=3': [0.9984, 0.9952], 'memory_d5 d=5': [12.1341, 1.6566], 'memory_d7 d=7': [24.3176, 1.6129]}"
+  },
+  "V5 moved networks at d = 5 do not err more with the rule than without": {
+   "holds": true,
+   "numbers": "[0.9099, 0.9018, 0.9179]"
+  }
+ },
+ "pools": {
+  "willow, own, d=3, all rounds": {
+   "runs": 27,
+   "shots": 135047,
+   "errors": 13150,
+   "matching": 14772,
+   "rule": {
+    "errors": 13435,
+    "ratio": [
+     1.0216730038022814,
+     1.015995413835545,
+     1.027350593769018
+    ],
+    "kept": 0.9892555924974268
+   },
+   "no_margin": {
+    "errors": 13428,
+    "ratio": [
+     1.0211406844106463,
+     1.0156723779159582,
+     1.0266089909053344
+    ],
+    "kept": 0.990033099587551
+   }
+  },
+  "willow, own, d=3, 10 rounds": {
+   "runs": 9,
+   "shots": 45018,
+   "errors": 2449,
+   "matching": 2705,
+   "rule": {
+    "errors": 2487,
+    "ratio": [
+     1.0155165373621886,
+     1.000672689055801,
+     1.0303603856685761
+    ],
+    "kept": 0.9923586121107113
+   },
+   "no_margin": {
+    "errors": 2487,
+    "ratio": [
+     1.0155165373621886,
+     1.001199858763905,
+     1.0298332159604722
+    ],
+    "kept": 0.9928917321960105
+   }
+  },
+  "willow, own, d=3, 13 rounds": {
+   "runs": 9,
+   "shots": 45016,
+   "errors": 3252,
+   "matching": 3538,
+   "rule": {
+    "errors": 3309,
+    "ratio": [
+     1.0175276752767528,
+     1.00560993509556,
+     1.0294454154579455
+    ],
+    "kept": 0.9913141993957704
+   },
+   "no_margin": {
+    "errors": 3307,
+    "ratio": [
+     1.0169126691266912,
+     1.0055248740743312,
+     1.0283004641790512
+    ],
+    "kept": 0.9920694864048338
+   }
+  },
+  "willow, own, d=3, 30 rounds": {
+   "runs": 9,
+   "shots": 45013,
+   "errors": 7449,
+   "matching": 8529,
+   "rule": {
+    "errors": 7639,
+    "ratio": [
+     1.025506779433481,
+     1.0184660993974737,
+     1.0325474594694881
+    ],
+    "kept": 0.984093484104592
+   },
+   "no_margin": {
+    "errors": 7634,
+    "ratio": [
+     1.0248355483957579,
+     1.0180298741773393,
+     1.0316412226141765
+    ],
+    "kept": 0.9851376269077822
+   }
+  },
+  "willow, own, d=5, all rounds": {
+   "runs": 16,
+   "shots": 80011,
+   "errors": 5955,
+   "matching": 6608,
+   "rule": {
+    "errors": 5850,
+    "ratio": [
+     0.982367758186398,
+     0.9743934437542946,
+     0.9903420726185014
+    ],
+    "kept": 0.9926635087675445
+   },
+   "no_margin": {
+    "errors": 5942,
+    "ratio": [
+     0.9978169605373636,
+     0.9933161046365898,
+     1.0023178164381372
+    ],
+    "kept": 0.9976628213620627
+   }
+  },
+  "willow, own, d=5, 10 rounds": {
+   "runs": 4,
+   "shots": 20006,
+   "errors": 603,
+   "matching": 662,
+   "rule": {
+    "errors": 585,
+    "ratio": [
+     0.9701492537313433,
+     0.9400061488371948,
+     1.000292358625492
+    ],
+    "kept": 0.9957012896131161
+   },
+   "no_margin": {
+    "errors": 602,
+    "ratio": [
+     0.9983416252072969,
+     0.9827531844350035,
+     1.0139300659795902
+    ],
+    "kept": 0.998850344896531
+   }
+  },
+  "willow, own, d=5, 13 rounds": {
+   "runs": 4,
+   "shots": 20005,
+   "errors": 726,
+   "matching": 781,
+   "rule": {
+    "errors": 695,
+    "ratio": [
+     0.9573002754820936,
+     0.9312650750805148,
+     0.9833354758836724
+    ],
+    "kept": 0.9953511622094476
+   },
+   "no_margin": {
+    "errors": 711,
+    "ratio": [
+     0.9793388429752066,
+     0.9633670573348825,
+     0.9953106286155307
+    ],
+    "kept": 0.9982504373906523
+   }
+  },
+  "willow, own, d=5, 30 rounds": {
+   "runs": 4,
+   "shots": 20000,
+   "errors": 2030,
+   "matching": 2298,
+   "rule": {
+    "errors": 2015,
+    "ratio": [
+     0.9926108374384236,
+     0.9791281229134053,
+     1.006093551963442
+    ],
+    "kept": 0.99025
+   },
+   "no_margin": {
+    "errors": 2037,
+    "ratio": [
+     1.0034482758620689,
+     0.9955451766340541,
+     1.0113513750900835
+    ],
+    "kept": 0.99665
+   }
+  },
+  "willow, own, d=5, 50 rounds": {
+   "runs": 4,
+   "shots": 20000,
+   "errors": 2596,
+   "matching": 2867,
+   "rule": {
+    "errors": 2555,
+    "ratio": [
+     0.984206471494607,
+     0.9731874968189985,
+     0.9952254461702156
+    ],
+    "kept": 0.98935
+   },
+   "no_margin": {
+    "errors": 2592,
+    "ratio": [
+     0.9984591679506933,
+     0.9925142313431959,
+     1.0044041045581906
+    ],
+    "kept": 0.9969
+   }
+  },
+  "willow, own, d=7, all rounds": {
+   "runs": 10,
+   "shots": 50000,
+   "errors": 2859,
+   "matching": 2814,
+   "rule": {
+    "errors": 2483,
+    "ratio": [
+     0.8684854844351172,
+     0.8504774438253482,
+     0.8864935250448862
+    ],
+    "kept": 0.9862
+   },
+   "no_margin": {
+    "errors": 2840,
+    "ratio": [
+     0.9933543196922001,
+     0.988555438964673,
+     0.9981532004197272
+    ],
+    "kept": 0.99902
+   }
+  },
+  "willow, own, d=7, 10 rounds": {
+   "runs": 2,
+   "shots": 10000,
+   "errors": 146,
+   "matching": 154,
+   "rule": {
+    "errors": 125,
+    "ratio": [
+     0.8561643835616438,
+     0.7838703902603861,
+     0.9284583768629016
+    ],
+    "kept": 0.9971
+   },
+   "no_margin": {
+    "errors": 145,
+    "ratio": [
+     0.9931506849315068,
+     0.9797260273972602,
+     1.0065753424657533
+    ],
+    "kept": 0.9999
+   }
+  },
+  "willow, own, d=7, 13 rounds": {
+   "runs": 2,
+   "shots": 10000,
+   "errors": 223,
+   "matching": 192,
+   "rule": {
+    "errors": 171,
+    "ratio": [
+     0.7668161434977578,
+     0.6943382329487837,
+     0.839294054046732
+    ],
+    "kept": 0.9932
+   },
+   "no_margin": {
+    "errors": 214,
+    "ratio": [
+     0.9596412556053812,
+     0.9332735426008969,
+     0.9860089686098654
+    ],
+    "kept": 0.9991
+   }
+  },
+  "willow, own, d=7, 30 rounds": {
+   "runs": 2,
+   "shots": 10000,
+   "errors": 526,
+   "matching": 554,
+   "rule": {
+    "errors": 453,
+    "ratio": [
+     0.8612167300380228,
+     0.815125739394236,
+     0.9073077206818095
+    ],
+    "kept": 0.9847
+   },
+   "no_margin": {
+    "errors": 521,
+    "ratio": [
+     0.9904942965779467,
+     0.9781357707431624,
+     1.002852822412731
+    ],
+    "kept": 0.9989
+   }
+  },
+  "willow, own, d=7, 50 rounds": {
+   "runs": 2,
+   "shots": 10000,
+   "errors": 827,
+   "matching": 816,
+   "rule": {
+    "errors": 730,
+    "ratio": [
+     0.8827085852478839,
+     0.8502991573287695,
+     0.9151180131669983
+    ],
+    "kept": 0.9813
+   },
+   "no_margin": {
+    "errors": 821,
+    "ratio": [
+     0.992744860943168,
+     0.9826897512131151,
+     1.002799970673221
+    ],
+    "kept": 0.9982
+   }
+  },
+  "willow, own, d=7, 70 rounds": {
+   "runs": 2,
+   "shots": 10000,
+   "errors": 1137,
+   "matching": 1098,
+   "rule": {
+    "errors": 1004,
+    "ratio": [
+     0.8830255057167986,
+     0.8556062370339927,
+     0.9104447743996045
+    ],
+    "kept": 0.9747
+   },
+   "no_margin": {
+    "errors": 1139,
+    "ratio": [
+     1.0017590149516271,
+     0.9963077711399032,
+     1.007210258763351
+    ],
+    "kept": 0.999
+   }
+  },
+  "willow, moved, d=3, all rounds": {
+   "runs": 16,
+   "shots": 320000,
+   "errors": 25325,
+   "matching": 24674,
+   "rule": {
+    "errors": 24961,
+    "ratio": [
+     0.9856268509378084,
+     0.9808384271250407,
+     0.9904152747505762
+    ],
+    "kept": 0.9880375
+   },
+   "no_margin": {
+    "errors": 25094,
+    "ratio": [
+     0.9908785784797631,
+     0.986317589646217,
+     0.9954395673133093
+    ],
+    "kept": 0.989146875
+   }
+  },
+  "willow, moved, d=3, 13 rounds": {
+   "runs": 16,
+   "shots": 320000,
+   "errors": 25325,
+   "matching": 24674,
+   "rule": {
+    "errors": 24961,
+    "ratio": [
+     0.9856268509378084,
+     0.9808384271250407,
+     0.9904152747505762
+    ],
+    "kept": 0.9880375
+   },
+   "no_margin": {
+    "errors": 25094,
+    "ratio": [
+     0.9908785784797631,
+     0.986317589646217,
+     0.9954395673133093
+    ],
+    "kept": 0.989146875
+   }
+  },
+  "willow, moved, d=5, all rounds": {
+   "runs": 12,
+   "shots": 240000,
+   "errors": 10228,
+   "matching": 9618,
+   "rule": {
+    "errors": 9306,
+    "ratio": [
+     0.9098552991787251,
+     0.9018388069416954,
+     0.9178717914157548
+    ],
+    "kept": 0.9927083333333333
+   },
+   "no_margin": {
+    "errors": 10110,
+    "ratio": [
+     0.9884630426280798,
+     0.9840680492599312,
+     0.9928580359962285
+    ],
+    "kept": 0.9978083333333333
+   }
+  },
+  "willow, moved, d=5, 13 rounds": {
+   "runs": 12,
+   "shots": 240000,
+   "errors": 10228,
+   "matching": 9618,
+   "rule": {
+    "errors": 9306,
+    "ratio": [
+     0.9098552991787251,
+     0.9018388069416954,
+     0.9178717914157548
+    ],
+    "kept": 0.9927083333333333
+   },
+   "no_margin": {
+    "errors": 10110,
+    "ratio": [
+     0.9884630426280798,
+     0.9840680492599312,
+     0.9928580359962285
+    ],
+    "kept": 0.9978083333333333
+   }
+  },
+  "willow, simulation, d=3, all rounds": {
+   "runs": 18,
+   "shots": 360000,
+   "errors": 89014,
+   "matching": 28556,
+   "rule": {
+    "errors": 35222,
+    "ratio": [
+     0.39569056552901793,
+     0.3902751427598021,
+     0.4011059882982338
+    ],
+    "kept": 0.8319777777777778
+   },
+   "no_margin": {
+    "errors": 47297,
+    "ratio": [
+     0.5313433841867571,
+     0.526570640341763,
+     0.5361161280317511
+    ],
+    "kept": 0.8694916666666667
+   }
+  },
+  "willow, simulation, d=3, 13 rounds": {
+   "runs": 18,
+   "shots": 360000,
+   "errors": 89014,
+   "matching": 28556,
+   "rule": {
+    "errors": 35222,
+    "ratio": [
+     0.39569056552901793,
+     0.3902751427598021,
+     0.4011059882982338
+    ],
+    "kept": 0.8319777777777778
+   },
+   "no_margin": {
+    "errors": 47297,
+    "ratio": [
+     0.5313433841867571,
+     0.526570640341763,
+     0.5361161280317511
+    ],
+    "kept": 0.8694916666666667
+   }
+  },
+  "willow, simulation, d=5, all rounds": {
+   "runs": 4,
+   "shots": 80000,
+   "errors": 38902,
+   "matching": 3206,
+   "rule": {
+    "errors": 5311,
+    "ratio": [
+     0.13652254382808082,
+     0.12717992444364562,
+     0.14586516321251602
+    ],
+    "kept": 0.5701875
+   },
+   "no_margin": {
+    "errors": 18218,
+    "ratio": [
+     0.46830497146676264,
+     0.4610100399807584,
+     0.4755999029527669
+    ],
+    "kept": 0.73795
+   }
+  },
+  "willow, simulation, d=5, 13 rounds": {
+   "runs": 4,
+   "shots": 80000,
+   "errors": 38902,
+   "matching": 3206,
+   "rule": {
+    "errors": 5311,
+    "ratio": [
+     0.13652254382808082,
+     0.12717992444364562,
+     0.14586516321251602
+    ],
+    "kept": 0.5701875
+   },
+   "no_margin": {
+    "errors": 18218,
+    "ratio": [
+     0.46830497146676264,
+     0.4610100399807584,
+     0.4755999029527669
+    ],
+    "kept": 0.73795
+   }
+  },
+  "willow, simulation, d=7, all rounds": {
+   "runs": 1,
+   "shots": 20000,
+   "errors": 9800,
+   "matching": 403,
+   "rule": {
+    "errors": 650,
+    "ratio": [
+     0.0663265306122449,
+     0.04709530600225191,
+     0.0855577552222379
+    ],
+    "kept": 0.5377
+   },
+   "no_margin": {
+    "errors": 5082,
+    "ratio": [
+     0.5185714285714286,
+     0.5048193378212917,
+     0.5323235193215654
+    ],
+    "kept": 0.7636
+   }
+  },
+  "willow, simulation, d=7, 13 rounds": {
+   "runs": 1,
+   "shots": 20000,
+   "errors": 9800,
+   "matching": 403,
+   "rule": {
+    "errors": 650,
+    "ratio": [
+     0.0663265306122449,
+     0.04709530600225191,
+     0.0855577552222379
+    ],
+    "kept": 0.5377
+   },
+   "no_margin": {
+    "errors": 5082,
+    "ratio": [
+     0.5185714285714286,
+     0.5048193378212917,
+     0.5323235193215654
+    ],
+    "kept": 0.7636
+   }
+  },
+  "ibm, own, d=3, all rounds": {
+   "runs": 10,
+   "shots": 100011,
+   "errors": 21681,
+   "matching": 25863,
+   "rule": {
+    "errors": 22171,
+    "ratio": [
+     1.0226004335593377,
+     1.0180533072042213,
+     1.0271475599144542
+    ],
+    "kept": 0.9747027826939036
+   },
+   "no_margin": {
+    "errors": 22087,
+    "ratio": [
+     1.018726073520594,
+     1.0148000978302483,
+     1.0226520492109399
+    ],
+    "kept": 0.9811420743718191
+   }
+  },
+  "ibm, own, d=3, 5 rounds": {
+   "runs": 2,
+   "shots": 20004,
+   "errors": 1706,
+   "matching": 2011,
+   "rule": {
+    "errors": 1778,
+    "ratio": [
+     1.0422039859320047,
+     1.0223711336792505,
+     1.062036838184759
+    ],
+    "kept": 0.9851029794041192
+   },
+   "no_margin": {
+    "errors": 1765,
+    "ratio": [
+     1.0345838218053927,
+     1.0171980175481674,
+     1.051969626062618
+    ],
+    "kept": 0.9885522895420916
+   }
+  },
+  "ibm, own, d=3, 10 rounds": {
+   "runs": 2,
+   "shots": 20003,
+   "errors": 2861,
+   "matching": 3479,
+   "rule": {
+    "errors": 2959,
+    "ratio": [
+     1.0342537574274728,
+     1.018904404493282,
+     1.0496031103616636
+    ],
+    "kept": 0.9749037644353347
+   },
+   "no_margin": {
+    "errors": 2954,
+    "ratio": [
+     1.0325061167423977,
+     1.0193106374843948,
+     1.0457015960004006
+    ],
+    "kept": 0.9814527820826876
+   }
+  },
+  "ibm, own, d=3, 20 rounds": {
+   "runs": 2,
+   "shots": 20002,
+   "errors": 4382,
+   "matching": 5325,
+   "rule": {
+    "errors": 4525,
+    "ratio": [
+     1.0326335006846188,
+     1.0214692977682684,
+     1.0437977036009691
+    ],
+    "kept": 0.9688531146885312
+   },
+   "no_margin": {
+    "errors": 4482,
+    "ratio": [
+     1.0228206298493838,
+     1.0131237363209014,
+     1.0325175233778663
+    ],
+    "kept": 0.9765023497650235
+   }
+  },
+  "ibm, own, d=3, 30 rounds": {
+   "runs": 2,
+   "shots": 20002,
+   "errors": 5515,
+   "matching": 6632,
+   "rule": {
+    "errors": 5603,
+    "ratio": [
+     1.0159564823209428,
+     1.0073532953268018,
+     1.0245596693150838
+    ],
+    "kept": 0.9707029297070293
+   },
+   "no_margin": {
+    "errors": 5593,
+    "ratio": [
+     1.014143245693563,
+     1.0068945942000784,
+     1.0213918971870477
+    ],
+    "kept": 0.9792020797920208
+   }
+  },
+  "ibm, own, d=3, 50 rounds": {
+   "runs": 2,
+   "shots": 20000,
+   "errors": 7217,
+   "matching": 8416,
+   "rule": {
+    "errors": 7306,
+    "ratio": [
+     1.012331993903284,
+     1.0061330425571273,
+     1.0185309452494407
+    ],
+    "kept": 0.97395
+   },
+   "no_margin": {
+    "errors": 7293,
+    "ratio": [
+     1.010530691423029,
+     1.005099071636414,
+     1.0159623112096439
+    ],
+    "kept": 0.98
+   }
+  },
+  "ibm, own, d=5, all rounds": {
+   "runs": 5,
+   "shots": 50000,
+   "errors": 15017,
+   "matching": 16033,
+   "rule": {
+    "errors": 14991,
+    "ratio": [
+     0.9982686288872611,
+     0.9956713386472278,
+     1.0008659191272944
+    ],
+    "kept": 0.99208
+   },
+   "no_margin": {
+    "errors": 15044,
+    "ratio": [
+     1.0017979623093827,
+     1.000091208244788,
+     1.0035047163739774
+    ],
+    "kept": 0.99658
+   }
+  },
+  "ibm, own, d=5, 5 rounds": {
+   "runs": 1,
+   "shots": 10000,
+   "errors": 904,
+   "matching": 1042,
+   "rule": {
+    "errors": 907,
+    "ratio": [
+     1.0033185840707965,
+     0.9875342750188166,
+     1.0191028931227764
+    ],
+    "kept": 0.9947
+   },
+   "no_margin": {
+    "errors": 909,
+    "ratio": [
+     1.0055309734513274,
+     0.9971337971697272,
+     1.0139281497329276
+    ],
+    "kept": 0.9985
+   }
+  },
+  "ibm, own, d=5, 10 rounds": {
+   "runs": 1,
+   "shots": 10000,
+   "errors": 1932,
+   "matching": 2168,
+   "rule": {
+    "errors": 1925,
+    "ratio": [
+     0.9963768115942029,
+     0.9853100022025435,
+     1.0074436209858624
+    ],
+    "kept": 0.9881
+   },
+   "no_margin": {
+    "errors": 1940,
+    "ratio": [
+     1.0041407867494825,
+     0.9972601621289207,
+     1.0110214113700444
+    ],
+    "kept": 0.9954
+   }
+  },
+  "ibm, own, d=5, 20 rounds": {
+   "runs": 1,
+   "shots": 10000,
+   "errors": 3224,
+   "matching": 3545,
+   "rule": {
+    "errors": 3205,
+    "ratio": [
+     0.9941066997518611,
+     0.9871485033006114,
+     1.0010648962031108
+    ],
+    "kept": 0.9869
+   },
+   "no_margin": {
+    "errors": 3228,
+    "ratio": [
+     1.001240694789082,
+     0.9967732631242044,
+     1.0057081264539596
+    ],
+    "kept": 0.9946
+   }
+  },
+  "ibm, own, d=5, 30 rounds": {
+   "runs": 1,
+   "shots": 10000,
+   "errors": 4111,
+   "matching": 4312,
+   "rule": {
+    "errors": 4107,
+    "ratio": [
+     0.9990270007297495,
+     0.9948162852595469,
+     1.003237716199952
+    ],
+    "kept": 0.9922
+   },
+   "no_margin": {
+    "errors": 4121,
+    "ratio": [
+     1.0024324981756263,
+     0.9993426777502117,
+     1.005522318601041
+    ],
+    "kept": 0.9958
+   }
+  },
+  "ibm, own, d=5, 50 rounds": {
+   "runs": 1,
+   "shots": 10000,
+   "errors": 4846,
+   "matching": 4966,
+   "rule": {
+    "errors": 4847,
+    "ratio": [
+     1.0002063557573255,
+     0.9986398994307538,
+     1.0017728120838973
+    ],
+    "kept": 0.9985
+   },
+   "no_margin": {
+    "errors": 4846,
+    "ratio": [
+     1.0,
+     0.9984866594143464,
+     1.0015133405856536
+    ],
+    "kept": 0.9986
+   }
+  },
+  "ibm, moved, d=3, all rounds": {
+   "runs": 8,
+   "shots": 400000,
+   "errors": 77905,
+   "matching": 85094,
+   "rule": {
+    "errors": 77753,
+    "ratio": [
+     0.9980489057185034,
+     0.9952681985819539,
+     1.0008296128550527
+    ],
+    "kept": 0.96946
+   },
+   "no_margin": {
+    "errors": 78309,
+    "ratio": [
+     1.0051858032218728,
+     1.0028359076228208,
+     1.0075356988209248
+    ],
+    "kept": 0.97819
+   }
+  },
+  "ibm, moved, d=3, 5 rounds": {
+   "runs": 2,
+   "shots": 100000,
+   "errors": 7692,
+   "matching": 8066,
+   "rule": {
+    "errors": 7572,
+    "ratio": [
+     0.984399375975039,
+     0.9742133405254911,
+     0.9945854114245869
+    ],
+    "kept": 0.98402
+   },
+   "no_margin": {
+    "errors": 7669,
+    "ratio": [
+     0.9970098803952158,
+     0.9883726041437625,
+     1.0056471566466691
+    ],
+    "kept": 0.98851
+   }
+  },
+  "ibm, moved, d=3, 10 rounds": {
+   "runs": 2,
+   "shots": 100000,
+   "errors": 16291,
+   "matching": 17338,
+   "rule": {
+    "errors": 16119,
+    "ratio": [
+     0.9894420232029956,
+     0.9824535731302789,
+     0.9964304732757122
+    ],
+    "kept": 0.96626
+   },
+   "no_margin": {
+    "errors": 16341,
+    "ratio": [
+     1.0030691793014548,
+     0.9971677645330246,
+     1.008970594069885
+    ],
+    "kept": 0.97594
+   }
+  },
+  "ibm, moved, d=3, 20 rounds": {
+   "runs": 2,
+   "shots": 100000,
+   "errors": 24012,
+   "matching": 26536,
+   "rule": {
+    "errors": 24110,
+    "ratio": [
+     1.0040812926869898,
+     0.9991579611284356,
+     1.009004624245544
+    ],
+    "kept": 0.96362
+   },
+   "no_margin": {
+    "errors": 24222,
+    "ratio": [
+     1.0087456271864068,
+     1.0045787092994376,
+     1.012912545073376
+    ],
+    "kept": 0.97394
+   }
+  },
+  "ibm, moved, d=3, 30 rounds": {
+   "runs": 2,
+   "shots": 100000,
+   "errors": 29910,
+   "matching": 33154,
+   "rule": {
+    "errors": 29952,
+    "ratio": [
+     1.0014042126379137,
+     0.9974691421196703,
+     1.005339283156157
+    ],
+    "kept": 0.96394
+   },
+   "no_margin": {
+    "errors": 30077,
+    "ratio": [
+     1.005583416917419,
+     1.0022658937726057,
+     1.0089009400622322
+    ],
+    "kept": 0.97437
+   }
+  }
+ }
+}

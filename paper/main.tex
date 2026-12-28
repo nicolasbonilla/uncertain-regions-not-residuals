@@ -1,0 +1,349 @@
+\documentclass[aps,prapplied,reprint,superscriptaddress,amsmath,amssymb,nofootinbib,longbibliography,floatfix]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx,booktabs,xcolor,amsthm}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+\usepackage[colorlinks=true,allcolors=blue!55!black]{hyperref}
+\hypersetup{pdftitle={Neural pre-decoders for quantum error correction should forward uncertain regions, not residuals},pdfauthor={Nicol\'as Bonilla Vargas},pdfkeywords={quantum error correction, neural pre-decoder, residual syndrome, uncertain regions, surface code, real-time decoding, matching decoder, superconducting processor}}
+\definecolor{commit}{HTML}{EB6834}
+\definecolor{advice}{HTML}{2A78D6}
+\definecolor{check}{HTML}{1BAF7A}
+\definecolor{other}{HTML}{7A1FA2}
+\definecolor{ink2}{HTML}{666666}
+\definecolor{event}{HTML}{191919}
+\newcommand{\val}[2]{#2}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\syn}{\sigma}
+\newcommand{\obs}{\lambda}
+\newcommand{\Proof}{\emph{Proof.} }
+\newcommand{\SM}{the Supplemental Material}
+\newcommand{\smdef}[2]{\expandafter\gdef\csname sm@#1\endcsname{#2}}
+\input{tables/sm_numbers}
+\newcommand{\smref}[1]{\ifcsname sm@#1\endcsname\csname sm@#1\endcsname\else\textbf{??}\fi}
+\newcommand{\cell}[2]{\parbox[t]{#1}{\raggedright #2\strut}}
+
+\begin{document}
+\title{Neural pre-decoders for quantum error correction\\ should forward uncertain regions, not residuals}
+\author{Nicol\'as Bonilla Vargas}
+\affiliation{Universidad Nacional de Colombia, Bogot\'a, Colombia}
+\affiliation{SRH University, Munich, Germany}
+\affiliation{Daita AI, Munich, Germany}
+
+\begin{abstract}
+Real-time decoders for quantum error correction often work in two stages: a small neural network clears the easy errors and forwards what is left over, the residual syndrome, to a more accurate decoder. We show that the leftovers are the wrong thing to pass on. The network should forward its uncertain regions instead, the few rounds in which its answer is in doubt, with all their detection events. We put two released networks, without retraining, in front of a correlated matching decoder on \val{cl.fast.runs}{740\,000} recorded surface-code runs of a superconducting processor, at distances 5 and 7. With the residual syndrome forwarded they make \val{cl.fast.left.more\%}{34} and \val{cl.accurate.left.more\%}{11}\,\% more logical errors than this decoder alone. With the uncertain regions forwarded they make \val{cl.fast.check.less\%}{4} and \val{cl.accurate.check.less\%}{8}\,\% fewer, and the decoder sees only \val{cl.fast.check.share\%}{17} and \val{cl.accurate.check.share\%}{12}\,\% of the events. In larger codes the loss cannot be avoided, however the network is trained and whatever decoder follows: a first stage that clears every isolated fault but sees less than half of the code distance $d$ leaves the same residual syndrome for two correctable sets of faults that need opposite answers. Two numbers per round, calculated after the network has run, find the uncertain regions. A last check between neighboring detectors guarantees that every set of fewer than $d/2$ faults that the second decoder corrects stays corrected. In simulations the pair matches the second decoder at distances 13 and 17. So a pre-decoder need not grow with the code. It has to be right where it is sure.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+
+A quantum computer that corrects its errors has to decode while it runs. A superconducting processor delivers a new round of checks about every microsecond, and a decoder that falls behind stops the computation~\cite{google2025quantum,barber2025realtime,caune2026demonstrating}. One way to keep up is to split the work: a fast first stage clears the easy errors, and a slower and more accurate decoder treats the rest~\cite{delfosse2020hierarchical,smith2023local,chamberland2023techniques,alavisamani2024promatch,knapen2026pinball}. The first stage can be a small neural network. Such networks have been released with open weights~\cite{chamberland2026fast,nvidia2026isingfast,nvidia2026isingaccurate}, and several groups train their own~\cite{gao2026quantispect,miao2026qadapt}. Their corrections are final, and the detection events that these leave unexplained, the residual syndrome, are passed on.
+
+\begin{figure}[t]
+\includegraphics{figures/fig_outcome}
+\caption{\label{fig:outcome}What a neural pre-decoder passes on decides whether it helps. Logical errors of two released networks with a strong decoder behind them, compared with this decoder alone, on \val{cl.fast.runs}{740\,000} runs of a superconducting processor with surface codes of distance 5 and 7. \emph{Leftovers}: the residual syndrome. \emph{Doubts}: the uncertain regions, that is, the rounds in which the answer of the network is in doubt and those around them, with all their events. Thin lines are 95\,\% intervals. The strong decoder is correlated matching.}
+\end{figure}
+
+This paper shows that these \emph{leftovers} are the wrong thing to pass on. The network should pass on its \emph{doubts} instead, the regions in which its answer, whether the logical qubit was flipped or not, is uncertain: a few rounds, with all events of the patch in these rounds and in those just before and after (Figs.~\ref{fig:outcome} and~\ref{fig:run}). They can be found from outside, after the network has run. Two numbers per round tell how nearly the opposite answer would explain the leftovers, and how few faults would be enough to make the answer wrong. Only the doubtful regions are decoded again. Nothing is retrained.
+
+\begin{figure*}[t]
+\centering
+\input{figures/fig_handon}
+\caption{\label{fig:run}What a first stage can pass on. (a) One recorded run of a superconducting processor, $d=7$, 50 cycles. Every dot is a detection event, the rows are the detectors. The released network Fast clears most events and leaves eight. From these eight the strong decoder gets the wrong answer. Below, the two signs of doubt of Sec.~\ref{sec:doubt} for every round: how much heavier an explanation of the leftovers with the opposite answer would be ($\delta_t$), and how much the faults would have to weigh to make the answer wrong ($\rho_t$). Where one of them falls below its dashed line, the thresholds $G$ and $D/2$ of that section, and four rounds before and after, the strong decoder gets all events. It then answers rightly. The run was chosen among those with this outcome. (b) Why leftovers fail. A first stage sees three detectors of a logical path with seven edges between two sides of the patch (thick bars). Faults are orange, events black, the correction of the network blue. Three faults on the left and three on the right leave the same event, but it has to be joined to opposite sides. A stage that sees more does the same on a longer path (Corollary~\ref{cor:half}).}
+\end{figure*}
+
+On a real processor this turns a loss into a gain. We decoded \val{cl.fast.runs}{740\,000} recorded, public runs of surface codes of distance 5 and 7 with two released networks in front of the correlated matching of a public library. With the leftovers passed on, the smaller network makes \val{cl.fast.left.more\%}{34}\,\% and the larger one \val{cl.accurate.left.more\%}{11}\,\% more errors than this strong decoder makes alone. With the doubts passed on they make \val{cl.fast.check.less\%}{4} and \val{cl.accurate.check.less\%}{8}\,\% fewer. The strong decoder then sees \val{cl.fast.check.share\%}{17} and \val{cl.accurate.check.share\%}{12}\,\% of the events, and the steps behind the network together take \val{tb.all.min}{0.28} to \val{tb.all.max}{0.63} times as long as one correlated matching. The gain has a simple origin. In \val{cl.fast.calm\%}{85} and \val{cl.accurate.calm\%}{90}\,\% of the runs no round is in doubt, and there the networks are better than correlated matching. In the others the strong decoder is called. Even in front of an ensemble of matchings, a still better decoder, the larger network lowers the errors by \val{fa.1.less\%}{1.2}\,\%; in front of the best such ensemble it keeps them and saves work (Secs.~\ref{sec:device} and~\ref{sec:accurate}).
+
+The loss has a simple origin too. A first stage that sees only a part of the code can turn two different sets of correctable faults into the same leftovers [Fig.~\ref{fig:run}(b)]. The two sets need opposite answers, so no second decoder can be right on both, however good it is. In the surface code a first stage that clears every isolated fault and loses nothing has to see half of the code distance. No training can change this, and for the two networks the loss is certain from the distances 19 and 27 on. In the smaller codes of the processor the theorem does not force a loss, but we measure one. When both see all events, correlated matching makes \val{bl.fast.all.less\%}{36}\,\% fewer errors than plain matching. When both see what the smaller network leaves, it makes \val{bl.fast.left.less\%}{0.24}\,\% fewer. The information is not lost in the network. It is lost in what is passed on (Sec.~\ref{sec:commit}).
+
+Behind doubts the view of the network no longer limits the code. A last check, one round of comparisons between neighboring detectors, makes sure that every set of fewer than $d/2$ faults that the strong decoder corrects stays corrected, whatever the network does; $d$ is the code distance. At low noise the share of the rounds in doubt falls exponentially with the distance, however long the computation (Sec.~\ref{sec:promise}). In larger codes the zone that is decoded around a doubt has to grow with the code, and then the pair is as accurate as the strong decoder at distances 13 and 17 in simulations (Sec.~\ref{sec:larger}). As long as its leftovers are passed on, a network has to grow with the code. If its doubts are passed on, it need not. It has to be right where it is sure.
+
+What this paper adds is the reason why leftovers cannot work in large codes, two signs of doubt with a theorem on what they can miss, a last check that keeps the guarantee without decoding everything again, and the outcome for released networks on a real processor. That a fast decoder calls a slower one when it is unsure is a known idea, for whole runs~\cite{bao2026syndrome,guang2026codecoder,chongder2026latency,chen2026nishimori} and, between two matching decoders, for windows of a run~\cite{toshio2025decoder}, and the first of our two signs is known as well. Section~\ref{sec:relation} compares with earlier work.
+
+\section{Passing on doubts}
+\label{sec:doubt}
+
+\subsection{Setting}
+
+\emph{Faults, events, answers.} A quantum code repeats its checks round after round. A \emph{detector} compares outcomes that agree if nothing has gone wrong, as a rule two successive outcomes of one check, and a detection \emph{event} is a detector that finds a difference. The noise of a circuit is a list of independent mechanisms~\cite{gidney2021stim}. Mechanism $e$ occurs with probability $p_e$, triggers a set $\syn(e)$ of detectors and may flip the logical observable, $\obs(e)\in\{0,1\}$. A set $F$ of faults shows the events $\syn(F)$, and a decoder has to find the \emph{answer} $\obs(F)$, whether the logical observable was flipped; sums are modulo two. A set that shows the observed events is an \emph{explanation}. A \emph{logical set} shows no event and flips the observable. The code distance $d$ is the size of the smallest one, and we take it odd. Two explanations with different answers differ by a logical set. So an explanation with the fewest faults gives the right answer for every set of fewer than $d/2$ faults. This is the \emph{guarantee} of the code.
+
+\emph{Matching.} In the surface code the detectors of one kind, $X$ or $Z$, form a graph in space and time~\cite{dennis2002topological,fowler2012surface}. A mechanism is an edge between two detectors, or between a detector and one of two opposite sides of the patch, and a logical set contains a path from side to side. Matching returns an explanation of least weight $w$. With equal weights it has the guarantee of the code. More often the weights are those of the noise, $w_e=\ln[(1-p_e)/p_e]$. With $D$ the least weight of a path between the sides, matching is wrong only if the faults weigh at least $D/2$ on one path. \emph{Correlated} matching decodes twice: if the first pass finds a fault among the detectors of one kind, the edges that the same fault has among those of the other kind become cheaper in the second~\cite{fowler2013optimal,paler2023pipelined}. It is more accurate, and it is the \emph{strong decoder} of this paper where no other is named.
+
+\emph{First stages.} A first stage reads the events and returns a list $L$ of corrections. It is \emph{local} if every single decision depends only on the events in a fixed \emph{view}, and it corrects nothing where it sees no event. We study the two networks released by NVIDIA with Ref.~\cite{chamberland2026fast}, unchanged: Fast~\cite{nvidia2026isingfast}, whose decisions see a window nine lattice sites wide in space and in time, and Accurate~\cite{nvidia2026isingaccurate}, whose window is thirteen sites wide. They were trained for rotated surface codes under circuit noise. In the released use the corrections are \emph{committed}, that is, final, and matching explains the \emph{leftovers} $\syn(F)+\syn(L)$, the residual syndrome.
+
+\subsection{Two signs of doubt}
+
+The corrections of a first stage are right almost everywhere. The question is where they are not, and whether this can be known without decoding everything again. An answer is wrong only if the faults and the corrections together form a chain across the patch. So we look at the answer after the fact and ask two things in every round. If the opposite answer is forced here, how much heavier does the best explanation of the leftovers become? And how much would the faults have to weigh here to make the answer wrong?
+
+Let the network list $L$, let $R$ be a lightest explanation of what is left, and let $A=L+R$ be the whole correction. Fix one of the two sides. The \emph{paths of round} $t$ are the paths across the patch that end on it in round $t$. The answers to the two questions are
+\begin{equation}\label{eq:signs}
+\begin{aligned}
+\delta_t&=\min_{P}\,\bigl[w(P\setminus R)-w(P\cap R)\bigr],\\
+\rho_t&=\min_{P}\,w(P\setminus A),
+\end{aligned}
+\end{equation}
+both over the paths $P$ of round $t$. For the first, exchange $R$ along $P$: the result explains the leftovers with the opposite answer and is heavier by the bracket. The least $\delta_t$ of a run is the gap between the two answers, a known measure of confidence~\cite{bombin2024fault,gidney2023yoked,smith2024mitigating,meister2024efficient}, here for the leftovers; $\delta_t$ gives it a place in time. For the second, faults that make the answer wrong along $P$ fill all of $P$ outside $A$, so they weigh at least $\rho_t$. We call $\rho_t$ the \emph{margin} that the correction leaves in round $t$.
+
+A round is \emph{in doubt} if $\delta_t<G$ or $\rho_t<D/2$, with a threshold $G$ that is chosen once. Figure~\ref{fig:run}(a) shows the two numbers for a recorded run. They stay high for tens of rounds and dip together at the place where the first stage has gone wrong.
+
+\subsection{The rule}
+
+\begin{enumerate}
+\item The network commits its corrections, and matching explains what is left.
+\item If no round is in doubt, go to step 4.
+\item Otherwise the rounds in doubt are marked, together with $z$ rounds before and after each of them, its \emph{zone}. The corrections that touch a marked round are taken back, and the strong decoder explains what is then left: all events of the marked rounds, and elsewhere the leftovers.
+\item The final correction is checked by counting faults. If its margin, now with all weights in Eq.~(\ref{eq:signs}) equal to one, is at least $d/2$ in every round, fewer than $d/2$ faults cannot have made the answer wrong, and it stands. If not, the strong decoder gets the whole run.
+\end{enumerate}
+
+In front of correlated matching we take $G=D/2$ and $z=(d-1)/2$, but at least four rounds, for reasons given in Secs.~\ref{sec:threshold} and~\ref{sec:codes}. The runs of the processor were decoded with $z=4$ and a threshold fixed earlier, $G=10$. This is \val{db.w.fast.d5.c13.G/D}{0.55}\,$D$ at $d=5$, where $D$ is \val{db.w.fast.d5.c13.D}{18.3}, and \val{db.w.fast.d7.c13.G/D}{0.37}\,$D$ at $d=7$, where $D$ is \val{db.w.fast.d7.c13.D}{27.2}. The difference hardly matters: with $G=15$ at $d=7$, again $0.55\,D$, steps 1 to 3 give \val{cl.fast.nearhalf.ratio}{0.961} (Fast) and \val{cl.accurate.nearhalf.ratio}{0.918} (Accurate) times the errors of the strong decoder, instead of \val{cl.fast.ratio}{0.965} and \val{cl.accurate.ratio}{0.917}. In a long computation the check is made round by round, and where it fails only the zone is widened (Sec.~\ref{sec:promise}).
+
+Nothing is retrained, nothing is asked of the network but its corrections, and nothing of the strong decoder but to explain events. Steps 1 to 3 save work and errors. Step 4 gives the guarantee. Table~\ref{tab:uses} in Sec.~\ref{sec:promise} compares the rule with everything else that could be passed on.
+
+\section{On a superconducting processor}
+\label{sec:device}
+
+\input{tables/doubts}
+
+\begin{figure*}[t]
+\includegraphics{figures/fig_doubts}
+\caption{\label{fig:doubts}Leftovers against doubts on a superconducting processor. (a), (b) Errors relative to the strong decoder on all events, against the share of the events that the strong decoder sees; \val{cl.fast.runs}{740\,000} runs. Orange: the leftovers alone, and with all events within zero to four steps of them in the decoding graph. Green: the rounds around a doubt for thresholds $G=6$, 10 and 15, before the last check; the large dot is the rule that was fixed in advance. Gray: every run that has leftovers, or that fails the last check, as a whole. Bars are 95\,\% intervals. (c) Share of the events that the strong decoder sees at $d=7$, against the number of cycles; solid lines and full symbols: Fast, dashed lines and open symbols: Accurate. Light green: whole runs, but only those with a round in doubt.}
+\end{figure*}
+
+\subsection{A loss becomes a gain}
+
+With their doubts passed on, both released networks make fewer errors than the strong decoder alone, in every group of recorded runs (Table~\ref{tab:doubts} and Fig.~\ref{fig:doubts}). Over all runs the pairs make \val{cl.fast.check.ratio}{0.960} [\val{cl.fast.check.lo}{0.955}, \val{cl.fast.check.hi}{0.966}] (Fast) and \val{cl.accurate.check.ratio}{0.919} [\val{cl.accurate.check.lo}{0.913}, \val{cl.accurate.check.hi}{0.925}] (Accurate) times its errors, and it sees \val{cl.fast.check.share\%}{16.8} and \val{cl.accurate.check.share\%}{11.9}\,\% of the events. With the leftovers passed on, the same networks make \val{cl.fast.left.ratio}{1.34} and \val{cl.accurate.left.ratio}{1.11} times its errors.
+
+The data are public memory experiments of a processor of Google~\cite{google2025quantum}, deposited with their events and error models~\cite{google2025belowdata}. We use the four patches of distance 5 with 13 cycles and the patch of distance 7 with 10, 13, 30 and 50 cycles, in both logical bases, \val{cl.fast.runs}{740\,000} runs in all; $c$ cycles give $c+1$ rounds of detectors. The strong decoder is the correlated matching of PyMatching~\cite{higgott2025sparse} with the error model that the authors of the data fitted to the device~\cite{sivak2024optimization}. Neither network was trained on the device. Both can be used as they are, because the decoding graph of the device is, edge by edge and up to a rotation or a reflection of the patch, the one on which they were trained.
+
+Steps 1 to 3 of the rule, with $G=10$ and $z=4$, were fixed before the test (Appendix~\ref{app:stats}). On the two thirds of the runs that were reserved for it the pair with Fast makes \val{redev.test.errors}{20\,824} errors and the strong decoder \val{redev.test.strong}{21\,621} ($p=9\times10^{-23}$). Accurate took the test on \val{fa.2.runs}{500\,000} runs that it had not decoded before, \val{fa.table.runs}{440\,000} of those of Table~\ref{tab:doubts} and \val{fa.more.runs}{60\,000} more with 50 cycles, with \val{fa.2.errors}{23\,911} errors against \val{fa.2.alone}{26\,036} ($p=2\times10^{-106}$).
+
+\subsection{Where the gain comes from}
+\label{sec:threshold}
+
+\begin{figure*}[t]
+\includegraphics{figures/fig_cross}
+\caption{\label{fig:cross}Where the network is better, and where it should ask. (a), (b) The runs are sorted by their least $\delta_t$ in units of $D$. In each class the errors of Fast, with matching behind it, are divided by those of a strong decoder that sees all events of the same runs. Calling the strong decoder pays where the line is above one. (a) Processor, $d=7$ with 10, 30 and 50 cycles, \val{cr.fast7.runs}{240\,000} runs, against correlated matching and against two ensembles of matchings, Harmony~\cite{shutty2024efficient} and Libra~\cite{jones2024improved} (Sec.~\ref{sec:accurate}). (b) Simulated circuit noise of 0.5\,\% (Appendix~\ref{app:methods}), $d$ rounds, against correlated matching. (c) Errors of a first stage and correlated matching together, in units of those of correlated matching alone, against the share of the runs that are passed on as a whole; the first point of each line is the first stage alone. Green: runs with a round in doubt, for thresholds $G$ from 0 to 18. Gray: plain matching as the first stage, and the runs in which its two answers are closest. The runs are those of Table~\ref{tab:doubts}. Bars in (a) and (b) are 95\,\% intervals.}
+\end{figure*}
+
+\emph{The network is better where it is sure.} In \val{cl.fast.calm\%}{85} (Fast) and \val{cl.accurate.calm\%}{90}\,\% (Accurate) of the runs no round is in doubt. In these the network, with matching behind it, makes \val{cl.fast.calm.less\%}{8} and \val{cl.accurate.calm.less\%}{14}\,\% fewer errors than correlated matching on all events. This is nearly the whole gain. In the other runs the strong decoder is called, and the pair and the strong decoder are almost equally good, with ratios of \val{cl.fast.hot.ratio}{0.998} and \val{cl.accurate.hot.ratio}{0.991}. Few calls are enough, because the errors gather where there is doubt: the \val{sg.fast.runs.any.runs.part\%}{15}\,\% of the runs with a round in doubt hold \val{sg.fast.runs.any.released.part\%}{70}\,\% of all the errors that Fast makes with its leftovers passed on.
+
+\emph{It is the network, not the signs alone.} Doubts can be read behind any first stage. To test this we put plain matching in the place of the network and passed on the runs in which the weights of its two answers differ least [Fig.~\ref{fig:cross}(c)]. This pair has to pass on \val{cr.fast.first.library.g5.handed\%}{40}\,\% of the runs to be as good as the strong decoder, and it never becomes better by more than \val{cr.fast.first.library.least.less\%}{0.1}\,\%. With Fast in front \val{cr.fast.rule.library.g4.handed\%}{10}\,\% are enough, and with the \val{fd.fast.library.g10.handed\%}{15}\,\% of our rule the errors are \val{fd.fast.library.g10.less\%}{3}\,\% lower. Where plain matching is sure of its answer, it is as good as correlated matching and no better. Where the network is sure, it is better: it has seen the detectors of both kinds.
+
+\emph{How much doubt is too much?} Sort the runs by their least $\delta_t$ and compare the errors in each class [Fig.~\ref{fig:cross}(a)]. Close to zero, the network with matching behind it errs more than twice as often as a strong decoder that sees all events. As $\delta_t$ grows the ratio falls steadily, and it passes one. The threshold belongs there. For correlated matching this point lies near half of $D$, with both networks on the processor and in \val{cr.sim.runs}{2\,852\,864} simulated runs at $d=9$ to 21 (Table~\smref{stab:cross} of \SM~\cite{suppmat}). The larger the code, the steeper the line [Fig.~\ref{fig:cross}(b)]. So the threshold has to follow the distance. Table~\ref{tab:doubts} uses $G=10$, fixed before these lines were drawn.
+
+\subsection{What each part does, and what it costs}
+
+\begin{table}[t]
+\caption{\label{tab:parts}The rule taken apart, on the \val{cl.fast.runs}{740\,000} runs of Table~\ref{tab:doubts}. \emph{Share}: events that correlated matching sees, in \%. \emph{Ratio}: errors in units of those of correlated matching on all events; the 95\,\% intervals are $\pm0.012$ or narrower (Table~\smref{stab:rules} of \SM\ gives them, and all other rules that were tried).}
+\begin{ruledtabular}
+\begin{tabular}{lrrrr}
+& \multicolumn{2}{c}{Fast} & \multicolumn{2}{c}{Accurate} \\
+passed on & share & ratio & share & ratio \\
+\colrule
+leftovers & \val{cl.fast.left.share\%}{5.0} & \val{cl.fast.left.ratio}{1.336} & \val{cl.accurate.left.share\%}{3.3} & \val{cl.accurate.left.ratio}{1.108} \\
+\quad all events within 3 steps & \val{cl.fast.box3.share\%}{44.2} & \val{cl.fast.box3.ratio}{0.997} & \val{cl.accurate.box3.share\%}{32.1} & \val{cl.accurate.box3.ratio}{0.959} \\
+\quad with the last check & \val{ca.fast.share\%}{21.3} & \val{ca.fast.ratio}{1.018} & \val{ca.accurate.share\%}{15.5} & \val{ca.accurate.ratio}{0.946} \\
+doubts, first sign only & \val{sg.fast.delta.share\%}{11.0} & \val{sg.fast.delta.ratio}{0.976} & \val{sg.accurate.delta.share\%}{6.7} & \val{sg.accurate.delta.ratio}{0.916} \\
+\quad both signs & \val{cl.fast.share\%}{12.7} & \val{cl.fast.ratio}{0.965} & \val{cl.accurate.share\%}{8.2} & \val{cl.accurate.ratio}{0.917} \\
+\quad with the last check & \val{cl.fast.check.share\%}{16.8} & \val{cl.fast.check.ratio}{0.960} & \val{cl.accurate.check.share\%}{11.9} & \val{cl.accurate.check.ratio}{0.919} \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\emph{What each part does.} Table~\ref{tab:parts} takes the rule apart. On average the first sign does most of the work. The margin and the last check are there for the guarantee of Sec.~\ref{sec:promise}. The last check can also be used without the signs: pass on the leftovers, and the whole run where the check fails. The guarantee is then the same, and with the larger network even this pair is better than the strong decoder alone. Passing on the doubts lowers both numbers further, the errors and the share of the events.
+
+\emph{Length.} The saving survives in long computations, because only the rounds around a doubt are decoded again. At $d=7$ and with Fast they hold \val{lc.d7.c10.before.share\%}{9}\,\% of the events after 10 cycles, \val{lc.d7.c50.before.share\%}{14.5}\,\% after 50 and \val{cln.fast.d7.c250.share\%}{17}\,\% after 250 [Fig.~\ref{fig:doubts}(c)]. A first stage that passes on every run in which something is left settles only \val{cl.fast.d7.c50.any.runs.kept\%}{1.2}\,\% of the runs after 50 cycles. The accuracy survives as well: on \val{db.test.PL1.shots}{297\,000} runs with 30 to 250 cycles, a test fixed in advance, the pair makes \val{db.test.PL1}{0.965} [\val{db.test.PL1.lo}{0.960}, \val{db.test.PL1.hi}{0.970}] times the errors of the strong decoder (Table~\smref{stab:longruns} of \SM).
+
+\emph{Time.} The steps behind the network are the matching of the leftovers, the two signs, the second call of correlated matching and the last check. Together they take \val{tb.all.min}{0.28} to \val{tb.all.max}{0.63} times as long as one correlated matching of all events, on one processor core, measured on two machines for $d=7$ to 21. The two signs alone take \val{tb.signs.min}{0.11} to \val{tb.signs.max}{0.24} times as long: they follow from short searches over the few events that are left and the corrections nearby (Sec.~\smref{ssec:doubts} of \SM). Not counted are the network, the table of distances between the detectors, which is made once, the bookkeeping of our program, and the repeated matching of the runs that fail the last check, \val{cl.fast.d7.c10.check.fail\%}{1} to \val{cl.fast.d7.c50.check.fail\%}{7}\,\% of the runs with 10 to 50 cycles at $d=7$. So whether the whole rule is faster than correlated matching alone, one of the fastest decoders, depends on the chip that runs the network. For Fast its makers report 2.4\,$\mu$s per round at $d=13$ on a graphics processor~\cite{chamberland2026fast}, where correlated matching takes \val{tm.sim.d13.round}{30}\,$\mu$s on our core. With a slower strong decoder the rule saves almost in proportion to the calls.
+
+\section{Why leftovers fail}
+\label{sec:commit}
+
+\subsection{One has to see half of the code}
+
+\begin{theorem}\label{thm:erase}
+Let $P$ be a logical set of any code, split into disjoint parts $A$, $B$ and $E$. Suppose that (a) no view contains both an event of $E$ and an event of $B$, and (b) the first stage clears $E$ when $E$ is alone: the corrections that it lists have the events and the answer of $E$. Then it leaves the same events on $A$ as on $B$, and the two sets need opposite answers from the second decoder.
+\end{theorem}
+
+\Proof $P$ shows no event, so the events of $A$ are those of $E$ together with those of $B$. By (a) no decision sees some of both. On $A$ the first stage therefore does what it does on $E$ alone and what it does on $B$ alone. By (b) the first part removes the events of $E$ and answers for $E$. What is left is what it leaves on $B$, and the answers still needed differ by $\obs(A)+\obs(B)+\obs(E)=\obs(P)=1$. \hfill$\square$
+
+Condition (b) is what a first stage is for, and condition (a) is what \emph{local} means. Nothing else is used. The step may be a network, a table or a rule written by hand; its decisions may differ from place to place; the second decoder may be anything. We call $A$ and $B$ \emph{twins}; Fig.~\ref{fig:run}(b) shows a pair. If each has fewer than $d/2$ faults, matching with equal weights corrects both, and with the first stage one of them is lost.
+
+On a shortest logical path of the surface code, $d$ edges long, take for $E$ a single fault. Let the detectors of the path in any one view lie within $W$ consecutive ones. Then the events of $E$ and $B$ can be kept apart as soon as $d$ is large enough:
+
+\begin{corollary}\label{cor:half}
+A first stage that commits and clears an isolated fault at the end of a shortest path has twins of $(d-1)/2$ faults each if $d\ge2W+1$. If it clears isolated faults only away from the ends of the path, such twins exist at the latest from $d\ge4W+1$ on. So a first stage that clears every isolated fault, also next to the sides, and loses nothing has to see $W\ge(d+1)/2$ detectors of the path. One that never clears the faults next to the sides has to see at least about $d/4$.
+\end{corollary}
+
+The two released networks clear isolated faults next to the sides, too, on all paths that we examined. With their views of 9 and 13 sites the loss is certain from $d=19$ and 27 on; if they left these faults alone, it would be from $d=37$ and 53 on at the latest. From there on training can choose which correctable sets are lost, not whether some are. And a useful first stage clears more than single faults, which costs more. If a first stage with a view of $W=9$ has to clear all groups of three faults, then on long paths at most about seven tenths of $d/2$ faults can be guaranteed, whatever decoder follows (Theorems~\smref{thm:price} and~\smref{thm:attained} of \SM). In other codes twins arise in the same way, but how much has to be seen there is another question.
+
+\emph{The network does not see its own mistake.} A network can attach a confidence to every correction and hold back the unsure ones. But the confidence comes from the same view. On the set $A$ the network sees, around $E$, exactly the events of an isolated fault, and it is as sure as it is there. A sign of doubt has to look at more than the view. Recorded runs agree. If the networks pass on the runs of which they are least sure, as many as our rule passes on, the pairs make \val{own.lost.own.ratio}{1.15} (Fast) and \val{owa.lost.own.ratio}{1.02} (Accurate) times the errors of the strong decoder, where the rule gives \val{own.doubts.ratio}{0.97} and \val{owa.doubts.ratio}{0.92}. At $d=5$ the confidence of Accurate is worth something (\val{owa.d5.c13.lost.own.ratio}{0.95}), at $d=7$ it is not (Sec.~\smref{ssec:doubts} of \SM).
+
+\subsection{Two released networks}
+\label{sec:released}
+
+What a network does on the faults of one path depends only on the faults in its view. We chose a straight shortest path through the patch in one round and read the decision of each network for every pattern of faults in view: \val{tab.fast}{1024} patterns for Fast, \val{tab.accurate}{16\,384} for Accurate, and the patterns cut by the ends of the path. From such a table follow, for \emph{every} distance and without running the network again, the answer of the pipeline to any set of faults on the path and the fewest faults that defeat it (Sec.~\smref{ssec:tables} of \SM).
+
+Figure~\ref{fig:laws} shows the result. Matching alone needs $(d+1)/2$ faults on the path to fail. The Fast pipeline fails with \val{law.fast.d17.t2}{6} faults at $d=17$ and with \val{law.fast.d41.t2}{12} at $d=41$. When the distance grows by 26, the number of faults that defeats it grows by seven, and for matching by thirteen. Accurate sees more, but it also clears larger groups: here the numbers are five and ten for every 20 units of distance. So on long paths the two pipelines fail with \val{kept.fast}{0.54} and \val{kept.accurate}{0.50} of the number of faults that matching needs. Better training would help little: even an ideal step with the same view, which follows the smaller explanation wherever there is one, reaches only \val{kept.fast.floor}{0.60} and \val{kept.accurate.floor}{0.57}. In the whole circuit it can only be worse, because off the path smaller failing sets can exist; at $d=9$ sets of three faults are known for Fast~\cite{bonilla2026certifiedtests}.
+
+\begin{figure}[t]
+\includegraphics{figures/fig_laws}
+\caption{\label{fig:laws}Fewest faults on a straight logical path that defeat matching on all events, and the two released networks with matching behind them if only the leftovers are passed on. The lines follow from a finite table of the decisions of each network; where there is a dot, the real network was run on the predicted sets. For Accurate the table is not yet valid between $d=17$ and 27, where its view meets both ends of the path. With the last check of Sec.~\ref{sec:promise}, no set of fewer than $d/2$ faults is lost that matching on all events corrects.}
+\end{figure}
+
+We wrote the predictions down before running the networks. Of \val{twins}{260} pairs of twins at distances 19 to 41, chosen from the tables alone, \val{twins.ok}{259} behaved as announced (the exception is explained in Sec.~\smref{ssec:blind} of \SM): the network leaves the same events on both sets, and the released pipeline is wrong on one of them. The straight path is not special. For Fast we drew shortest logical paths at random through the whole circuit and split each as in Theorem~\ref{thm:erase}, with one end fault for $E$. From $d=9$ to $d=31$ all \val{halves.ok}{10\,440} of \val{halves}{10\,440} pairs are twins, although the theorem forces this only from $d=19$ on (Table~\smref{stab:halves} of \SM).
+
+Would a better second decoder help, or another network? On the path a better decoder would not: at all \val{second.distances}{28} distances examined, up to $d=\val{second.dmax}{101}$, the best conceivable one that receives only what is left fails with as few faults as matching. Nor does it matter who trained the network. The architecture of Fast, trained twice from scratch by another group~\cite{miao2026qadapt}, gains seven faults where matching gains thirteen, as Fast does, and a first stage of another architecture~\cite{gao2026quantispect} fails on the path with \val{oth.quantispect.d7}{3} to \val{oth.quantispect.d17}{6} faults at $d=7$ to 17, where matching needs 4 to 9 (Sec.~\smref{ssec:others} of \SM). It need not even be a network. The leftovers of a rule written by hand, which clears every group of neighboring events that a single fault explains, cost \val{bh.left.min}{1.5} to \val{bh.left.max}{1.7} times the errors of correlated matching at $d=5$ to 11 in simulations. With its doubts passed on, the pair gives the answer of correlated matching in all but \val{bh.pool.other}{10} of \val{bh.pool.runs}{2\,250\,000} runs, though this rule is in doubt more often than a network (Sec.~\smref{ssec:doubts} of \SM).
+
+\subsection{Behind the leftovers the better matching gains nothing}
+\label{sec:behind}
+
+In codes as small as those of the processor the theorem does not force a loss: at $d=5$ and 7 any two events of a shortest path lie in a common view of either network. We measure one all the same (Fig.~\ref{fig:behind}). On the \val{bl.fast.shots}{740\,000} runs of Sec.~\ref{sec:device} correlated matching makes \val{bl.fast.all.less\%}{36}\,\% fewer errors than plain matching when both see all events, \val{bl.fast.all.strong}{32\,830} against \val{bl.fast.all.plain}{51\,659}. When both see what Fast leaves, they make \val{bl.fast.left.strong}{43\,869} and \val{bl.fast.left.plain}{43\,974} errors. The advantage of 36\,\% has shrunk to \val{bl.fast.left.less\%}{0.24}\,\%. Behind Accurate they make \val{bl.accurate.left.strong}{36\,375} and \val{bl.accurate.left.plain}{36\,432}. A plausible reason, not tested here, is that correlated matching gains from faults that leave traces in both kinds of detectors, and that the networks, which see both kinds, have cleared most of these before. In simulations with noise 0.5\,\% the better decoder is ahead by a factor that grows with the distance, from \val{dsp.fast.d9.p0.5.gain.all}{2.5} at $d=9$ to \val{dsp.fast.d21.p0.5.gain.all}{17} at $d=21$. On the leftovers the factor stays between \val{dsp.fast.d9.p0.5.gain.left}{1.00} and \val{dsp.fast.d21.p0.5.gain.left}{1.08}.
+
+The makers of the networks had noticed that correlated matching does worse behind them than alone, and named strings of errors longer than the view as the cause~\cite{chamberland2026fast}. Their remedy was size. A network of 43 million parameters that sees 17 sites helped correlated matching up to $d=13$, and harmed it from $d=17$ on. Theorem~\ref{thm:erase} says why size only postpones the loss.
+
+\begin{figure}[t]
+\includegraphics{figures/fig_behind}
+\caption{\label{fig:behind}Behind the leftovers correlated matching is no better than plain matching. (a) Errors of the two on \val{bl.fast.shots}{740\,000} recorded runs of a superconducting processor, once on all events and once on what the released network leaves. Solid lines and full symbols: Fast; dashed lines and open symbols: Accurate. Behind each network the two decoders meet in one point. (b) Simulated noise of 0.5\,\%: errors of plain matching divided by those of correlated matching.}
+\end{figure}
+
+A decoder that is made for leftovers could do better, but only in part. We enumerated all \val{pairs.n}{1\,422\,141} pairs of faults of the circuit with $d=5$ (five rounds, basis $Z$), weighted by their probabilities at $p=0.3\,\%$. The best conceivable second decoder that receives what the network leaves, and nothing else, would still make \val{info.fast.best2}{0.60} (Fast) and \val{info.accurate.best2}{0.54} (Accurate) of the errors of the released pipeline (Sec.~\smref{ssec:pairs} of \SM). So also in a small code more than half of the errors that the pipelines make on two faults are erased information. If it also received the list of corrections, it could avoid all of these errors.
+
+\section{What doubts can miss, and a last check}
+\label{sec:promise}
+
+An answer that no sign questions can still be wrong. A theorem says when.
+
+\begin{theorem}\label{thm:place}
+(i) If the answer of $A$ is wrong, then on some path, say of round $t$, the faults weigh at least $\rho_t$, and the mistakes of the network, that is, the faults that it missed and the corrections that it invented, weigh at least $(D+\delta_t)/2$. (ii) Let the first stage correct only within a fixed distance of an event, let the number of edges at a detector and the ratio of the weights be bounded, and let $0\le\gamma<1$. Below some strength of the noise, a round has $\delta_t<\gamma D$ or $\rho_t<D/2$ with probability at most $N_t\,q^d/(1-q)$. Here $N_t$ is the number of edges at that side in round $t$, and $q<1$ depends on the noise, on $\gamma$ and on the three bounds, but neither on the distance nor on the length of the computation.
+\end{theorem}
+
+\Proof (i) $F$ and $A$ show the same events. If the answer is wrong, $F+A$ contains a path $P$ between the sides. Each edge of $P$ is in exactly one of $F$ and $A$, so $P\setminus A\subseteq F$ weighs at least $\rho_t$. The mistakes $F'=F+L$ explain what is left, as $R$ does, and $F'+R=F+A$ contains $P$. So $F'\cap P=P\setminus R$, whose weight is $\frac12[w(P)+w(P\setminus R)-w(P\cap R)]\ge\frac12(D+\delta_t)$. (ii) If one of the numbers is small, a connected set of at least $d$ edges is filled, up to a fixed share, with faults and with corrections that faults have caused nearby. Such sets are counted in \SM\ (Proposition~\smref{prop:place}). \hfill$\square$
+
+So if no round is in doubt, a wrong answer needs two things on the same path: faults of weight $D/2$, which is what defeats matching, and mistakes of the network of weight $(D+G)/2$. Both signs are needed for this. The number $\delta_t$ is read from the leftovers; a wrong correction that leaves no event does not disturb it. The margin $\rho_t$ sees that correction, but it does not see that two explanations are nearly equally likely. Alone it would not be enough: at fixed weak noise and large distance almost every run has an explanation with a margin of $d/2$ for the right answer and another one for the wrong answer; this is proved for a cubic graph with equal weights (Theorem~\smref{thm:alone} of \SM). By part (ii) the expected share of the rounds that are marked is at most $2z+1$ times a number that, at low noise, falls exponentially with the distance, whether the computation has ten rounds or a million.
+
+The rounds that are decided again need a guarantee of their own, and the last check gives it. Deciding takes half of the code; checking takes one neighbor:
+
+\begin{theorem}\label{thm:proof}
+Let a correction explain all events, and let $\varphi(c)$ be numbers on the detectors, $\varphi=0$ on one side of the patch and $\varphi=d$ on the other, equal across every edge of the correction and at most 2 apart across any other edge. (i) Then the answer of this correction is right for every set of fewer than $d/2$ faults. (ii) Such numbers exist exactly if every path between the sides has at least $d/2$ edges outside the correction, and an explanation with the fewest faults always has them.
+\end{theorem}
+
+\Proof (i) If the answer is wrong, the faults and the correction contain a path between the sides. Along it the numbers climb from $0$ to $d$, not on edges of the correction and by at most 2 on a fault. (ii) Let $\varphi(c)$ be the distance from the first side when edges of the correction cost nothing and all others 2, cut at $d$. If a path had fewer than $d/2$ edges outside a smallest explanation, exchanging the explanation along it would make it smaller. \hfill$\square$
+
+\begin{figure}[t]
+\centering
+\input{figures/fig_proof}
+\caption{\label{fig:proof}A proof that neighbors can check, for a code of distance 5. One number per detector, 0 on the left side of the patch and 5 on the right. The numbers are equal across the correction (blue) and at most 2 apart across any other edge. Heavy circles are events.}
+\end{figure}
+
+We call such numbers a \emph{proof} of the answer (Fig.~\ref{fig:proof}). One round of comparisons between neighboring detectors, together with the test that all events are explained, decides whether the answer stands, and it does not matter whether the numbers come from the network, from the decoder or from an adversary. A detector stores three bits up to $d=13$ and four up to $d=29$ (Prop.~\smref{prop:bits} of \SM). So after step 4 a set of fewer than $d/2$ faults is answered wrongly only if the strong decoder, shown all events, answers it wrongly too. A correction found with the weights of the noise can fail the check, also when the strong decoder has seen all events. Table~\ref{tab:uses} compares what can be passed on.
+
+\begin{table}[t]
+\caption{\label{tab:uses}What a first stage can pass on. Second column: sets of fewer than $d/2$ faults that are lost although the second decoder, shown all events, would correct them. Last columns: share of the events that the second decoder sees in a long computation, and with the network Fast on a processor at $d=7$ after 50 cycles.}
+\begin{ruledtabular}
+\begin{tabular}{llll}
+Passed on & Sets lost & \multicolumn{2}{l}{Share of the events} \\
+\colrule
+leftovers & \cell{1.7cm}{some, unless half of the code is seen} & small & \val{cl.fast.d7.c50.left.share\%}{5}\,\% \\
+\cell{1.9cm}{leftovers, with the last check} & none & tends to one & \val{ca.fast.d7.c50.once\%}{32}\,\% \\
+\cell{1.9cm}{every run that has leftovers} & none$^{a}$ & tends to one & \val{cl.fast.d7.c50.any.share\%}{99}\,\% \\
+\cell{1.9cm}{every run with a round in doubt} & none$^{a}$ & tends to one & \val{cl.fast.d7.c50.whole.share\%}{42}\,\% \\
+\cell{1.9cm}{the rounds around a doubt} & none$^{a}$ & \cell{2.5cm}{the leftovers, and a part that at low noise falls exponentially with $d$} & \val{lc.d7.c50.before.share\%}{14.5}\,\% \\
+\end{tabular}
+\end{ruledtabular}
+$^{a}$ With the last check; the shares are those before it. For the rounds around a doubt it raises the share to \val{lc.d7.c50.whole.share\%}{20.1}\,\% if it is made once for the whole run and to \val{lc.d7.c50.local.share\%}{16.1}\,\% if it is made round by round. Here an event counts once. If every look of the strong decoder counts, as in Table~\ref{tab:doubts}, these are \val{cl.fast.d7.c50.check.share\%}{21.7} and \val{lc.d7.c50.local.sum\%}{18.5}\,\%.
+\end{table}
+
+\emph{Long computations.} Made once at the end, the check fails in almost every long computation, somewhere. But it says where. So it can be made round by round, and where it fails only the zone is widened and step~3 repeated. If the strong decoder is matching with the weights of the check, the guarantee and the small share then hold together, however long the computation (Theorem~\smref{thm:complete} of \SM). For correlated matching we have measurements. In the \val{lc.pool.runs}{740\,000} runs of the processor, zones of at most eight rounds on each side were enough: with one exception they restored the margin in every run in which the strong decoder leaves one when it sees all events. The errors were \val{lc.pool.local.ratio}{0.960} [\val{lc.pool.local.lo}{0.954}, \val{lc.pool.local.hi}{0.966}] times those of the strong decoder. At $d=7$ the check added \val{lc.d7.c30.local.added\%}{1.6} points to the share of the events after 30 cycles and as many after 110. Passing on whole runs added \val{lc.d7.c30.whole.added\%}{3.7} and \val{lc.d7.c110.whole.added\%}{12} points. In some runs even the strong decoder leaves no margin, at $d=7$ in \val{lc.d7.c50.never.part\%}{3.4}\,\% after 50 cycles and in \val{lc.d7.c110.never.part\%}{7.9}\,\% after 110. To keep the guarantee to the letter, such a run has to be passed on as a whole.
+
+\section{Better decoders and larger codes}
+\label{sec:larger}
+
+\subsection{In front of more accurate decoders}
+\label{sec:accurate}
+
+\input{tables/front5}
+
+The strong decoder can be anything that explains events, and there are better ones than the correlated matching of the library. The most accurate answers that are public run by run come from two ensembles of matchings: Harmony~\cite{shutty2024efficient}, many matchings with perturbed weights, and Libra~\cite{jones2024improved}, which combines the solutions of such an ensemble. Only their answers for whole runs are deposited with the data, so here every run with a round in doubt was passed on as a whole (Table~\ref{tab:front5}).
+
+The larger network improves even Harmony. We chose the threshold $G=15$ on other runs and tested it on the \val{fa.1.runs}{500\,000} runs of Sec.~\ref{sec:device} that were new to Accurate. Harmony alone makes \val{fa.1.alone}{22\,246} errors on them, and with Accurate in front of it \val{fa.1.errors}{21\,972}, a ratio of \val{fa.1.ratio}{0.988} [\val{fa.1.lo}{0.982}, \val{fa.1.hi}{0.993}] ($p=7\times10^{-6}$). Harmony is called in \val{fa.1.handed\%}{22}\,\% of the runs, which hold \val{ca.hand.all.g15.events\%}{37}\,\% of the events. The other pairs keep the errors of the ensemble and save work. The smaller network in front of Harmony gives \val{fd.fast.harmony.g15.ratio}{0.998} [\val{fd.fast.harmony.g15.lo}{0.994}, \val{fd.fast.harmony.g15.hi}{1.002}]. Accurate in front of Libra, the best of all, gives \val{fa.3.ratio}{1.001} [\val{fa.3.lo}{0.994}, \val{fa.3.hi}{1.008}] on the \val{fa.3.runs}{260\,000} new runs for which Libra is deposited, and calls it in \val{fa.3.handed\%}{29}\,\% of them.
+
+The better the strong decoder, the smaller the gain, and the higher the threshold should be: for Harmony the lines of Fig.~\ref{fig:cross}(a) cross at \val{cr.fast7.harmony}{0.72} of $D$ with Fast and at \val{cr.accurateL.harmony}{0.61} with Accurate. Beyond this point there is little left to win, because where there is no doubt one pass of the larger network is as good as the best ensemble. In the \val{cr.accurateL.far.part\%}{73}\,\% of the runs in which no $\delta_t$ of Accurate is below $0.6\,D$, correlated matching makes \val{cr.accurateL.far.library}{3221} errors, Harmony \val{cr.accurateL.far.harmony}{2667}, Libra \val{cr.accurateL.far.libra}{2467}, and Accurate with matching behind it \val{cr.accurateL.far.released}{2491}.
+
+In long computations whole runs save little: with 30 to 250 cycles Fast at $G=15$ passes on \val{fd.fastL.harmony.g15.handed\%}{61}\,\% of them. To pass on rounds instead one needs the ensembles themselves and not only their answers.
+
+\subsection{Larger codes}
+\label{sec:codes}
+
+\begin{figure}[t]
+\includegraphics{figures/fig_larger}
+\caption{\label{fig:larger}Simulated noise, Fast as the first stage, $d$ rounds. (a) Errors relative to correlated matching on all events at a noise of 0.5\,\%. (b) Share of the events that correlated matching sees if the rounds around a doubt are passed on, for four strengths of the noise; light: whole runs, 0.5\,\%. Threshold $G=D/2$, four rounds on each side. Bars are 95\,\% intervals.}
+\end{figure}
+
+With a zone that grows with the code, the pair is as accurate as the strong decoder at $d=13$ and 17. In simulated computations of $3d$ rounds at a circuit noise of 0.5\,\%, with $G=D/2$ and $(d-1)/2$ rounds on each side of a doubt, Fast and correlated matching together make \val{ls.d13.w50.ratio}{0.986} [\val{ls.d13.w50.lo}{0.963}, \val{ls.d13.w50.hi}{1.008}] and \val{ls.d17.w50.ratio}{0.981} [\val{ls.d17.w50.lo}{0.943}, \val{ls.d17.w50.hi}{1.020}] times the errors of correlated matching on all events. Correlated matching sees \val{ls.d13.w50.share\%}{22} and \val{ls.d17.w50.share\%}{26}\,\% of the events, about half of what it would see if whole runs were passed on. The leftovers do worse the larger the code is. They cost \val{dsp.fast.d9.p0.5.left}{2.0} times the errors of correlated matching at $d=9$ and \val{dsp.fast.d21.p0.5.left}{14} times at $d=21$ [Fig.~\ref{fig:larger}(a)]. What is lost here is mostly the lead of correlated matching over plain matching, which grows in the same way [Fig.~\ref{fig:behind}(b)].
+
+\emph{The zone has to grow,} because the path of a doubt extends over more rounds the larger the code is. Four rounds on each side were enough at $d=9$, but not at $d=13$ to 21, which we tested together. In two tests the errors were \val{cr.zone.rounds.ratio}{1.13} [\val{cr.zone.rounds.lo}{1.07}, \val{cr.zone.rounds.hi}{1.19}] times (with $G=0.35\,D$) and \val{db.test.PT1}{1.03} [\val{db.test.PT1.lo}{0.98}, \val{db.test.PT1.hi}{1.07}] times (with $G=D/2$) those of the strong decoder. The signs had found the right runs: passed on as a whole, these runs give \val{cr.zone.whole.ratio}{0.96} in both tests. The wider zone repairs most where the threshold is low. With $G=0.35\,D$ at $d=17$, eight rounds in place of four take the ratio from \val{ls.d17.r35.ratio}{1.22} to \val{ls.d17.w35.ratio}{0.97} ($p=2\times10^{-9}$; Sec.~\smref{ssec:doubts} of \SM).
+
+\emph{At lower noise there is less to pass on} [Fig.~\ref{fig:larger}(b)]. At 0.5\,\% the share of the events that the strong decoder sees still rises with the distance, from \val{cs0.fast.d9.p0.5.share\%}{10.5}\,\% at $d=9$ to \val{cs.fast.d21.p0.5.share\%}{14.6}\,\% at $d=21$. At 0.3 and 0.2\,\% it falls, as Theorem~\ref{thm:place} predicts for noise that is low enough: from \val{cs.fast.d9.p0.3.share\%}{2.0} to \val{cs.fast.d21.p0.3.share\%}{0.7}\,\% and from \val{cs.fast.d9.p0.2.share\%}{0.6} to \val{cs.fast.d21.p0.2.share\%}{0.03}\,\%. The last values rest on only \val{cs.fast.d21.p0.3.calls}{60} and \val{cs.fast.d21.p0.2.calls}{2} runs with a doubt among \val{cs.fast.d21.p0.3.runs}{5120}.
+
+
+\section{Relation to earlier work}
+\label{sec:relation}
+
+\emph{What local steps lose.} That a local pre-decoder can lose distance has been seen in particular schemes. A greedy rule with a finite radius fails on strings with gaps, and its smallest failing sets were computed~\cite{smith2023local}. Decoders that work in windows fail on about $d/4$ faults if they commit with too small a buffer~\cite{tan2023scalable}, on strings that are known explicitly~\cite{lin2024spatially}, and a sufficient buffer preserves the distance~\cite{skoric2023parallel,bombin2023modular,huang2023improved}. Networks have been trained for such windows~\cite{zhang2026parallel}, the buffer can follow the gap~\cite{mishima2026adaptive}, and a window without any buffer that passes on the events created by its cut still corrects about $d/4$ faults~\cite{turner2025scalable}. The makers of the released networks named strings longer than the view as the cause of their failures~\cite{chamberland2026fast}. Local scores that look calm while an error passes were found on hardware~\cite{scavino2026structural}. Theorem~\ref{thm:erase} is the converse that these examples share. It speaks of every step that commits, in any code, and of every decoder that could follow, and in the surface code it says how much has to be seen. That the released networks fail on sets of two or three faults was shown by enumeration and by search~\cite{rahman2026certified,bonilla2026certifiedtests}.
+
+\emph{When to call a better decoder.} The gap calls a slower decoder for windows of a run in decoder switching, between matching decoders and in simulation~\cite{toshio2025decoder}, and for whole runs in cascades of decoders, also on processors~\cite{shutty2024efficient,chen2026nishimori,tang2026hierarchical}. Neural first stages that pass on whole runs exist in several forms. The decision can come from the confidence of the network~\cite{chongder2026latency,guang2026codecoder} or from a simple matcher in front of it~\cite{li2026low}. It can also come from what is left over, which in simulation removes nine tenths and more of the calls and lowers the errors~\cite{bao2026syndrome}. For codes with many logical qubits similar rules choose the runs that get a deeper search~\cite{triage2026neural,disagreement2026adaptive}. Our first sign is the gap, taken round by round behind a network. We add the margin, without which corrections that leave no event go unnoticed; a theorem that says what the two together can miss; the division by rounds and a last check that stays local, without which the saving ends in long computations; and the outcome on a processor, for networks that were not made for it, with the control that the gain comes from the network.
+
+\emph{Networks that decide alone.} Networks that read all events and give the final answer are the most accurate decoders of superconducting processors~\cite{bausch2024learning,google2025quantum,senior2025scalable}. On the one of Sec.~\ref{sec:device} such a network reached 0.143\,\% errors per cycle at $d=7$, and the best ensemble of matchings 0.171\,\%~\cite{google2025quantum}. Their answers are not deposited run by run, so we could not put our doubts in front of them. Theorem~\ref{thm:erase} does not apply to them, because they commit nothing.
+
+\emph{Proofs and guards.} Proofs that neighbors can check are a subject of distributed computing~\cite{korman2010proof,goos2016locally}, and dual solutions certify decoders of classical~\cite{feldman2005using} and quantum codes~\cite{krishnamoorthy2026certified,wu2025minimum,lee2026consensus}. There a decoder certifies the answer that it has found itself. The numbers of Theorem~\ref{thm:proof} defend the answer of any decoder. A table of small fault sets has been used to restore the distance behind an arbitrary decoder up to $d=7$~\cite{rahman2026certified}. What a check of the final answer can promise at fixed noise, for the worst decoder conceivable, is the subject of Ref.~\cite{bonilla2026guaranteed}.
+
+\section{Discussion}
+\label{sec:discussion}
+
+The rule changes what one has to ask of a network. As long as its leftovers are passed on, a network has to grow with the code, because its view limits the distance. If its doubts are passed on, it need not. It has to be better than matching in the rounds in which it is sure. A larger network still gains more, because it is in doubt less often (Table~\ref{tab:doubts}), but the distance no longer depends on it. A network could also be trained for this task: it should learn to be right or to be in doubt, and it no longer has to leave little.
+
+\emph{What it means for design.} (1) Pass on the rounds in doubt, with all their events. This needs the corrections of the network and two numbers per round. In front of correlated matching the threshold belongs near half of the weighted distance, in front of a better decoder it is higher, and the zone has to grow with the code. (2) Read the doubts from outside, after the first stage. The view of the network does not contain them. (3) End with the check. One round of comparisons between neighboring detectors, on numbers that one search for shortest paths supplies, tells where the strong decoder has to look again. With it every set of fewer than $d/2$ faults that the strong decoder corrects stays corrected, whatever the network does. The check protects leftovers, too, at a higher price (Table~\ref{tab:parts}). (4) Do not expect a larger network or a better matching to save the leftovers. The first moves the limit and does not remove it, and the second has nothing left to work with.
+
+\emph{Limits.} We decoded complete records of memory experiments with one logical qubit, after the fact. In a running computation the two numbers would have to be calculated in windows, and whether the pair keeps up with a round per microsecond depends on the hardware of both stages. Our times are those of a program on one core of an ordinary processor. Codes larger than those of the processor were simulated: the zone of $(d-1)/2$ rounds was tested at $d=13$ and 17 and the threshold $D/2$ at a noise between 0.4 and 0.6\,\%, both with correlated matching as the strong decoder. The bound of Theorem~\ref{thm:place} is a statement about low noise. At the noise of the processor the share of the rounds in doubt and the gain are measured, not derived, and stronger noise leaves less to save. On a processor of 2022~\cite{google2022data}, with \val{sy.density.times}{2.0} times as many events per detector, correlated matching has to see \val{sy.rule.share.min\%}{39} to \val{sy.rule.share.max\%}{73}\,\% of the events, for \val{sy.rule.less\%}{1.7}\,\% fewer errors (Sec.~\smref{ssec:doubts} of \SM). The gain also shrinks as the strong decoder gets better (Table~\ref{tab:front5}). In front of the ensembles we tested whole runs only. One early trial with single rounds, in front of 15 matchings that vote, with the first sign alone and $G=0.35\,D$, made \val{wn.W8.costly}{1.13} [\val{wn.W8.costly.lo}{1.07}, \val{wn.W8.costly.hi}{1.20}] times their errors. The exact numbers for the two networks, finally, hold on one straight path in one round; in the whole circuit we have the theorem, random paths, and all pairs of faults at $d=5$.
+
+\emph{Outlook.} The two signs need a decoding graph. In codes without one Theorem~\ref{thm:erase} still holds, and networks that commit are being trained for them too~\cite{olle2026color}. What is missing there is how much of the code has to be seen, and a quick way to the two numbers. The signs could also be computed next to the detectors: the margin is found by messages between neighbors, and at low noise few rounds of them suffice (Theorem~\smref{thm:repair} of \SM). A network can serve in other ways than as a first stage, as an adviser to a decoder that sees all events~\cite{delfosse2014decoding,peled2026neural,wang2026smp} or as a second opinion where the two answers of matching are nearly equally likely; Secs.~\smref{ssec:low} and~\smref{ssec:opinion} of \SM\ compare them.
+
+\begin{acknowledgments}
+The author thanks the groups that made their networks, programs and data public; without them this study would not exist.
+\end{acknowledgments}
+
+\section*{Competing interests}
+The author declares no competing interests. This work is independent of the makers of the networks and of the owners of the processors studied here; they took no part in it.
+
+\section*{Data and code availability}
+The programs, the predictions with their digests, and the results from which every number, table and figure of this paper is computed are public at \url{https://github.com/nicolasbonilla/uncertain-regions-not-residuals}, with an archived copy at Zenodo, \href{https://doi.org/10.5281/zenodo.25726363}{doi:10.5281/zenodo.25726363}. The recorded runs of processors are public data of others~\cite{google2025belowdata,google2022data}. The weights of the released networks are not part of our record; they are available from their makers.
+
+\section*{AI use disclosure}
+The author conceived, directed and revised this work and takes full responsibility for its content. AI tools (Anthropic's Claude, versions Fable 5.2, Opus 5.5 and Opus 5.6) assisted with proposals, derivations, programs, simulations, analysis, figures and text; the author directed this assistance and decided which proposals to use, and the results were checked against complete enumerations on small graphs, against known counts that every run reproduces first, and with public tests that recompute the numbers.
+
+\appendix
+
+\section{Methods}
+\label{app:methods}
+
+\emph{Simulated circuits.} Memory experiments of the rotated surface code with $d$ rounds in both bases, with circuit noise of strength $p$ as in the training of the networks~\cite{chamberland2026fast}, are sampled with Stim~\cite{gidney2021stim} and matched with PyMatching~\cite{higgott2022pymatching,higgott2025sparse}. In double precision our implementation of the pipeline took the same decisions as the released program on all 50\,200 shots on which both were run in an earlier study~\cite{bonilla2026certifiedtests}; the arithmetic of the released program can change only decisions very close to the threshold. A correction of the network is accepted if its logit is not negative, as in the released program.
+
+\emph{The two signs.} They are calculated on the decoding graph of the detectors whose observable is asked for, with the weights of the noise or of the device. $\rho_t$ comes from one search for shortest paths from each side, in which the edges of the correction are free. For a round we take the least value over all paths through one of its detectors. This is never more than $\rho_t$ of Eq.~(\ref{eq:signs}), so it can only mark more rounds. $\delta_t$ takes one matching per round, in which the edges to the side in all other rounds are kept as they are in $R$. On small graphs both numbers were compared with an enumeration of all paths. A second program, which needs no matching for $\delta_t$ and marks the same rounds, was used to measure the time (Sec.~\smref{ssec:doubts} of \SM). One row of Table~\ref{tab:doubts}, Accurate at $d=7$ with 13 cycles, was decoded with a slightly wider definition of $\delta_t$, in which the other rounds keep the parity of their paths and not the paths themselves. It can only mark more rounds; on the \val{lc.exact.runs}{740\,000} runs of Fast it lowers the ratio by \val{ca.wide.change}{0.001}.
+
+\emph{What the strong decoder sees.} Shares are numbers of events passed on, divided by the number of all events of the same runs. In the runs without a round in doubt the strong decoder was given the leftovers all the same, as a control. In \val{cl.runs.compared}{4\,284\,192} recorded and simulated runs its answer never differed there from that of step 1, so these calls are not counted.
+
+\section{Predictions and statistics}
+\label{app:stats}
+
+Predictions of the tables, plans, stopping rules, comparisons and error levels were written to files, and their digests recorded, before the networks were run on the sets and shots in question; the digests were not deposited with a third party. The rule of Table~\ref{tab:doubts}, steps 1 to 3 with $G=10$ and four rounds, was named before any run of the processor had been decoded in this way, except for 2500 that served to test the program.
+
+\emph{What failed.} Four limits that bear on the claims were missed. The share of the events that the strong decoder sees grows with the length: after 30 and after 50 cycles it is \val{cl.fast.grow.50}{1.40} times that after 13, and the limit was 1.15. Zones of four rounds at $d=13$ to 21 missed their limits in two tests (Sec.~\ref{sec:codes}). For whole runs with another threshold a limit at $d=21$ was missed, with 19 errors against 15 (Sec.~\smref{ssec:doubts} of \SM). We also wrote down what we expected of the measurements that are not predictions of a theorem. Of these \val{guess.all}{268} statements \val{guess.held}{196} held, \val{guess.failed}{71} did not, and one is open; the repository lists them with every outcome.
+
+\emph{What is a description and not a test.} The following were calculated on runs that had been read before: the comparison of plain and correlated matching behind the leftovers, the split into runs with and without a doubt, the check behind the leftovers, the higher threshold at $d=7$ in Sec.~\ref{sec:doubt}, the lines of Fig.~\ref{fig:cross}, and Table~\ref{tab:front5} except for the entries of Harmony at $G=10$.
+
+\emph{Statistics.} Intervals for the ratio of two error rates on the same shots are 95\,\% intervals conditional on the numbers of shots on which the two decoders differ; tests are exact and two-sided.
+
+\bibliography{refs,refs8,refs_supp}
+\end{document}

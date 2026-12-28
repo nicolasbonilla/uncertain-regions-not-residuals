@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use this repository or its results, please cite the paper below."
+title: "Neural pre-decoders for quantum error correction should forward uncertain regions, not residuals (programs and data)"
+type: software
+authors:
+  - family-names: "Bonilla Vargas"
+    given-names: "Nicolás"
+    orcid: "https://orcid.org/0009-0006-6155-4391"
+    affiliation: "Universidad Nacional de Colombia"
+abstract: >-
+  Real-time decoders for quantum error correction often work in two stages: a small neural network clears the easy errors and forwards what is left over, the residual syndrome, to a more accurate decoder. We show that the leftovers are the wrong thing to pass on. The network should forward its uncertain regions instead, the few rounds in which its answer is in doubt, with all their detection events. We put two released networks, without retraining, in front of a correlated matching decoder on 740,000 recorded surface-code runs of a superconducting processor, at distances 5 and 7.
+  The repository holds the rule as a small program that works with any first stage and any circuit of Stim whose detectors form a graph, three examples, the programs of all runs, the stored results, and the programs from which every number, table and figure of the paper is computed.
+  The weights of the released networks are not part of it; they are available from their makers.
+doi: "10.5281/zenodo.25726363"
+repository-code: "https://github.com/nicolasbonilla/uncertain-regions-not-residuals"
+version: "1.0.0"
+date-released: "2026-12-28"
+license:
+  - "MIT"
+  - "CC-BY-4.0"
+keywords:
+  - quantum error correction
+  - neural decoder
+  - neural pre-decoder
+  - pre-decoder
+  - residual syndrome
+  - uncertainty
+  - real-time decoding
+  - surface code
+  - machine learning
+  - minimum-weight perfect matching
+  - correlated matching
+  - decoder confidence
+  - fault-tolerant quantum computation
+  - superconducting processor
+  - hierarchical decoding
+  - reproducible research
+preferred-citation:
+  type: generic
+  title: "Neural pre-decoders for quantum error correction should forward uncertain regions, not residuals"
+  authors:
+    - family-names: "Bonilla Vargas"
+      given-names: "Nicolás"
+      orcid: "https://orcid.org/0009-0006-6155-4391"
+      affiliation: "Universidad Nacional de Colombia"
+  year: 2026
+  month: 12
+  doi: "10.5281/zenodo.25726363"
+  url: "https://github.com/nicolasbonilla/uncertain-regions-not-residuals"

@@ -1,0 +1,94 @@
+{
+ "rows": {
+  "1 Fast large distances": {
+   "answers": 380,
+   "missed": 0,
+   "blind": 380,
+   "blind_missed": 0
+  },
+  "2 Accurate large distances": {
+   "answers": 447,
+   "missed": 0,
+   "blind": 447,
+   "blind_missed": 0,
+   "ties": 3
+  },
+  "3 Fast complete lists": {
+   "answers": 380294,
+   "missed": 0,
+   "blind": 380294,
+   "blind_missed": 0,
+   "ties": 2881,
+   "sets_in": 76635,
+   "sets_out": 10656
+  },
+  "4 Fast complete lists, trust 1/4 and 1/10": {
+   "answers": 38181,
+   "missed": 0,
+   "blind": 38181,
+   "blind_missed": 0,
+   "ties": 19,
+   "sets_in": 19100,
+   "sets_out": 2656
+  },
+  "5 Accurate complete lists": {
+   "answers": 358869,
+   "missed": 0,
+   "blind": 358869,
+   "blind_missed": 0,
+   "ties": 2641,
+   "sets_in": 72302,
+   "sets_out": 14989
+  },
+  "6 both released pipelines, 118 sets": {
+   "answers": 236,
+   "missed": 0,
+   "blind": 221,
+   "blind_missed": 0,
+   "not_blind": 15,
+   "not_blind_missed": 0
+  },
+  "7 the audit's certified sets": {
+   "answers": 5896,
+   "missed": 0,
+   "not_blind": 207,
+   "not_blind_missed": 0,
+   "blind": 5689,
+   "blind_missed": 0,
+   "ties": 110
+  }
+ },
+ "sum": {
+  "answers": 784303,
+  "missed": 0,
+  "blind": 784081,
+  "blind_missed": 0,
+  "ties": 5654,
+  "sets_in": 168037,
+  "sets_out": 28301,
+  "not_blind": 222,
+  "not_blind_missed": 0
+ },
+ "counted_in_two_rows": {
+  "3 Fast complete lists | 7 the audit's certified sets": {
+   "answers": 427,
+   "sets": 89
+  },
+  "5 Accurate complete lists | 7 the audit's certified sets": {
+   "answers": 92,
+   "sets": 19
+  }
+ },
+ "two_runs_disagree": 0,
+ "distinct_blind_answers": 783562,
+ "distinct_blind_missed": 0,
+ "row7_not_compared": {
+  "sets": 220,
+  "answers": 1524
+ },
+ "row7_trial_answers": {
+  "all": 56,
+  "not already set apart": 35
+ },
+ "trial_sets_given": 40
+}

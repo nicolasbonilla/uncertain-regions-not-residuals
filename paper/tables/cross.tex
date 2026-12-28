@@ -1,0 +1,24 @@
+\begin{table*}[tbp]
+\caption{\label{stab:cross}Where the errors cross. The runs are sorted by their least $\delta_t$, in units of $D$; given is the value at which the released pipeline and the strong decoder are wrong equally often, with its 95\,\% interval, from a regression on the runs in which exactly one of them is wrong. A dash as the upper end: the strong decoder may be ahead up to $\delta_t=D$. Settings with fewer than 20 errors of the strong decoder are only in the last line.}
+\begin{ruledtabular}
+\begin{tabular}{lrrrr}
+runs & number & correlated matching & Harmony & Libra \\
+\colrule
+processor, Fast, $d=7$; 10, 30, 50 cycles & 240\,000 & 0.51 [0.49, 0.54] & 0.72 [0.67, 0.81] & 0.98 [0.83, --] \\
+processor, Fast, all of Table~\ref{M-tab:doubts} & 740\,000 & 0.57 [0.55, 0.59] & 0.92 [0.85, --] & -- \\
+processor, Accurate, $d=7$; 10, 30, 50 cycles & 240\,000 & 0.43 [0.41, 0.45] & 0.61 [0.57, 0.65] & 0.79 [0.72, --] \\
+processor, Accurate, all of Table~\ref{M-tab:doubts} & 740\,000 & 0.47 [0.45, 0.49] & 0.74 [0.70, 0.79] & -- \\
+\colrule
+simulated, Fast, $d=9$, noise 0.3\,\% & 430\,080 & 0.54 [0.44, 0.70] & -- & -- \\
+simulated, Fast, $d=9$, noise 0.4\,\% & 204\,800 & 0.55 [0.48, 0.63] & -- & -- \\
+simulated, Fast, $d=9$, noise 0.5\,\% & 40\,960 & 0.47 [0.40, 0.54] & -- & -- \\
+simulated, Fast, $d=13$, noise 0.4\,\% & 960\,512 & 0.50 [0.44, 0.60] & -- & -- \\
+simulated, Fast, $d=13$, noise 0.5\,\% & 163\,840 & 0.42 [0.37, 0.48] & -- & -- \\
+simulated, Fast, $d=17$, noise 0.5\,\% & 476\,672 & 0.41 [0.37, 0.47] & -- & -- \\
+simulated, Fast, $d=17$, noise 0.6\,\% & 40\,960 & 0.37 [0.33, 0.43] & -- & -- \\
+simulated, Fast, $d=21$, noise 0.5\,\% & 401\,920 & 0.37 [0.32, --] & -- & -- \\
+simulated, Fast, $d=21$, noise 0.6\,\% & 40\,960 & 0.41 [0.29, --] & -- & -- \\
+simulated, Fast, all & 2\,852\,864 & 0.46 [0.44, 0.49] & -- & -- \\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}

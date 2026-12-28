@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.aux
+*.out
+*.log
+*.bbl
+*.blg
+paper/*Notes.bib
+paper/build_*.txt
+paper/bib_*.txt
+*.safetensors
+.DS_Store
+Thumbs.db

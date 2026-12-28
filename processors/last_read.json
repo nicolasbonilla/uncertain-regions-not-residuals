@@ -1,0 +1,1820 @@
+{
+ "plan": "log entry 436",
+ "experiments": [
+  {
+   "job": "law-last-1",
+   "name": "last7_d7_at_q6_7_X_13",
+   "shots": 50000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-1",
+   "name": "last7_d7_at_q6_7_Z_13",
+   "shots": 50000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-1",
+   "name": "last7_d7_at_q6_7_X_30",
+   "shots": 50000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-1",
+   "name": "last7_d7_at_q6_7_Z_30",
+   "shots": 50000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-1",
+   "name": "last7b_d7_at_q6_7_X_10",
+   "shots": 50000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-1",
+   "name": "last7b_d7_at_q6_7_Z_10",
+   "shots": 50000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-1",
+   "name": "last7c_d7_at_q6_7_X_50",
+   "shots": 20000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-1",
+   "name": "last7c_d7_at_q6_7_Z_50",
+   "shots": 20000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5_d5_at_q4_7_X_13",
+   "shots": 50000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5_d5_at_q4_7_Z_13",
+   "shots": 50000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5_d5_at_q6_5_X_13",
+   "shots": 50000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5_d5_at_q6_5_Z_13",
+   "shots": 50000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5_d5_at_q6_9_X_13",
+   "shots": 50000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5_d5_at_q6_9_Z_13",
+   "shots": 50000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5_d5_at_q8_7_X_13",
+   "shots": 50000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5_d5_at_q8_7_Z_13",
+   "shots": 50000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5l_d5_at_q4_7_X_30",
+   "shots": 20000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5l_d5_at_q4_7_Z_30",
+   "shots": 20000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5l_d5_at_q6_5_X_30",
+   "shots": 20000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5l_d5_at_q6_5_Z_30",
+   "shots": 20000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5l_d5_at_q6_9_X_30",
+   "shots": 20000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5l_d5_at_q6_9_Z_30",
+   "shots": 20000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5l_d5_at_q8_7_X_30",
+   "shots": 20000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5l_d5_at_q8_7_Z_30",
+   "shots": 20000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5m_d5_at_q4_7_X_50",
+   "shots": 10000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5m_d5_at_q4_7_Z_50",
+   "shots": 10000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5m_d5_at_q6_5_X_50",
+   "shots": 10000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5m_d5_at_q6_5_Z_50",
+   "shots": 10000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5m_d5_at_q6_9_X_50",
+   "shots": 10000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5m_d5_at_q6_9_Z_50",
+   "shots": 10000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5m_d5_at_q8_7_X_50",
+   "shots": 10000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5m_d5_at_q8_7_Z_50",
+   "shots": 10000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5n_d5_at_q4_7_X_110",
+   "shots": 4000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5n_d5_at_q4_7_Z_110",
+   "shots": 4000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5n_d5_at_q6_5_X_110",
+   "shots": 4000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5n_d5_at_q6_5_Z_110",
+   "shots": 4000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5n_d5_at_q6_9_X_110",
+   "shots": 4000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5n_d5_at_q6_9_Z_110",
+   "shots": 4000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5n_d5_at_q8_7_X_110",
+   "shots": 4000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last5n_d5_at_q8_7_Z_110",
+   "shots": 4000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last7l_d7_at_q6_7_X_110",
+   "shots": 10000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last7l_d7_at_q6_7_Z_110",
+   "shots": 10000,
+   "cut": 0,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "name": "last7m_d7_at_q6_7_X_250",
+   "shots": 500,
+   "cut": 1,
+   "corrections not found": 0
+  },
+  {
+   "job": "law-last-2",
+   "not done": "d7_at_q6_7:Z:250"
+  }
+ ],
+ "groups": {
+  "d5 c13": {
+   "runs": 400000,
+   "events per run": 22.23468,
+   "strong": 18393,
+   "runs in doubt": 0.1207775,
+   "first check fails": 7700,
+   "whole runs in the first call": 903,
+   "runs given whole by the check of the run": 7571,
+   "corrections not found": 0,
+   "local 0": {
+    "no room at the end": 5923,
+    "runs given whole": 6740,
+    "largest number of calls": 4,
+    "calls per run": 0.1535825
+   },
+   "local 8": {
+    "no room at the end": 5923,
+    "runs given whole": 3151,
+    "largest number of calls": 4,
+    "calls per run": 0.146365
+   },
+   "local 16": {
+    "no room at the end": 5923,
+    "runs given whole": 6740,
+    "largest number of calls": 4,
+    "calls per run": 0.1535825
+   },
+   "share": {
+    "before": 0.11615424642945164,
+    "whole run": 0.12888042463395022,
+    "local 0": 0.12765756017176771,
+    "local 0, sum": 0.15315567842667402,
+    "local 8": 0.12689602458861562,
+    "local 8, sum": 0.14421210469410847,
+    "local 16": 0.12765756017176771,
+    "local 16, sum": 0.15315567842667402
+   },
+   "added": {
+    "whole run": 0.012726178204498576,
+    "local 0": 0.01150331374231607,
+    "local 0, sum": 0.037001431997222375,
+    "local 8": 0.010741778159163981,
+    "local 8, sum": 0.02805785826465683,
+    "local 16": 0.01150331374231607,
+    "local 16, sum": 0.037001431997222375
+   },
+   "against strong": {
+    "before": {
+     "errors": 17725,
+     "worse": 2393,
+     "better": 3061,
+     "ratio": [
+      0.9636818354808895,
+      0.9558120831060147,
+      0.9715515878557642
+     ]
+    },
+    "whole run": {
+     "errors": 17673,
+     "worse": 2113,
+     "better": 2833,
+     "ratio": [
+      0.9608546729734138,
+      0.953360381904826,
+      0.9683489640420015
+     ]
+    },
+    "local 0": {
+     "errors": 17680,
+     "worse": 2124,
+     "better": 2837,
+     "ratio": [
+      0.9612352525417278,
+      0.9537296059066465,
+      0.9687408991768092
+     ]
+    },
+    "local 8": {
+     "errors": 17679,
+     "worse": 2129,
+     "better": 2843,
+     "ratio": [
+      0.9611808840319687,
+      0.9536669208883692,
+      0.9686948471755681
+     ]
+    },
+    "local 16": {
+     "errors": 17680,
+     "worse": 2124,
+     "better": 2837,
+     "ratio": [
+      0.9612352525417278,
+      0.9537296059066465,
+      0.9687408991768092
+     ]
+    }
+   },
+   "room only beyond 8": 0,
+   "fails, and no room with all events either": 5923,
+   "fails, room with half-width 8": 1777,
+   "8 against the check of the whole run": {
+    "errors": 17679,
+    "worse": 16,
+    "better": 10,
+    "ratio": [
+     1.0003395009336276,
+     0.9997740011177139,
+     1.0009050007495413
+    ]
+   }
+  },
+  "d5 c30": {
+   "runs": 160000,
+   "events per run": 55.286825,
+   "strong": 19591,
+   "runs in doubt": 0.29966875,
+   "first check fails": 8821,
+   "whole runs in the first call": 10,
+   "runs given whole by the check of the run": 8819,
+   "corrections not found": 0,
+   "local 0": {
+    "no room at the end": 6988,
+    "runs given whole": 6997,
+    "largest number of calls": 6,
+    "calls per run": 0.44943125
+   },
+   "local 8": {
+    "no room at the end": 6988,
+    "runs given whole": 48,
+    "largest number of calls": 5,
+    "calls per run": 0.37886875
+   },
+   "local 16": {
+    "no room at the end": 6988,
+    "runs given whole": 1177,
+    "largest number of calls": 7,
+    "calls per run": 0.42145
+   },
+   "share": {
+    "before": 0.15610568159774052,
+    "whole run": 0.19593479097416067,
+    "local 0": 0.18955906312218146,
+    "local 0, sum": 0.28300040289888234,
+    "local 8": 0.17308135799080523,
+    "local 8, sum": 0.20858586109801025,
+    "local 16": 0.18362636577520955,
+    "local 16, sum": 0.2513434484617266
+   },
+   "added": {
+    "whole run": 0.039829109376420146,
+    "local 0": 0.03345338152444094,
+    "local 0, sum": 0.12689472130114182,
+    "local 8": 0.016975676393064715,
+    "local 8, sum": 0.05248017950026973,
+    "local 16": 0.02752068417746903,
+    "local 16, sum": 0.0952377668639861
+   },
+   "against strong": {
+    "before": {
+     "errors": 18721,
+     "worse": 2488,
+     "better": 3358,
+     "ratio": [
+      0.9555918534020724,
+      0.9479424269688967,
+      0.9632412798352481
+     ]
+    },
+    "whole run": {
+     "errors": 18735,
+     "worse": 2132,
+     "better": 2988,
+     "ratio": [
+      0.9563064672553724,
+      0.949147762567057,
+      0.9634651719436877
+     ]
+    },
+    "local 0": {
+     "errors": 18738,
+     "worse": 2158,
+     "better": 3011,
+     "ratio": [
+      0.9564595987953652,
+      0.9492667201557212,
+      0.9636524774350093
+     ]
+    },
+    "local 8": {
+     "errors": 18724,
+     "worse": 2206,
+     "better": 3073,
+     "ratio": [
+      0.9557449849420653,
+      0.9484759744162125,
+      0.9630139954679181
+     ]
+    },
+    "local 16": {
+     "errors": 18731,
+     "worse": 2178,
+     "better": 3038,
+     "ratio": [
+      0.9561022918687152,
+      0.9488767860002807,
+      0.9633277977371497
+     ]
+    }
+   },
+   "room only beyond 8": 0,
+   "fails, and no room with all events either": 6988,
+   "fails, room with half-width 8": 1833,
+   "8 against the check of the whole run": {
+    "errors": 18724,
+    "worse": 74,
+    "better": 85,
+    "ratio": [
+     0.9994128636242328,
+     0.9980936931082296,
+     1.000732034140236
+    ]
+   }
+  },
+  "d5 c50": {
+   "runs": 80000,
+   "events per run": 86.66225,
+   "strong": 12719,
+   "runs in doubt": 0.4084375,
+   "first check fails": 6292,
+   "whole runs in the first call": 0,
+   "runs given whole by the check of the run": 6292,
+   "corrections not found": 0,
+   "local 0": {
+    "no room at the end": 4927,
+    "runs given whole": 4927,
+    "largest number of calls": 7,
+    "calls per run": 0.6712375
+   },
+   "local 8": {
+    "no room at the end": 4927,
+    "runs given whole": 0,
+    "largest number of calls": 4,
+    "calls per run": 0.5217125
+   },
+   "local 16": {
+    "no room at the end": 4927,
+    "runs given whole": 30,
+    "largest number of calls": 8,
+    "calls per run": 0.584
+   },
+   "share": {
+    "before": 0.1468401755089442,
+    "whole run": 0.20816503148718155,
+    "local 0": 0.19677584530750125,
+    "local 0, sum": 0.3409913197499488,
+    "local 8": 0.16334087217906298,
+    "local 8, sum": 0.20145997824889153,
+    "local 16": 0.17557962088452583,
+    "local 16, sum": 0.2488825872856982
+   },
+   "added": {
+    "whole run": 0.061324855978237336,
+    "local 0": 0.04993566979855704,
+    "local 0, sum": 0.19415114424100458,
+    "local 8": 0.016500696670118775,
+    "local 8, sum": 0.05461980273994732,
+    "local 16": 0.028739445375581624,
+    "local 16, sum": 0.102042411776754
+   },
+   "against strong": {
+    "before": {
+     "errors": 12357,
+     "worse": 1847,
+     "better": 2209,
+     "ratio": [
+      0.9715386429750766,
+      0.9617245068564957,
+      0.9813527790936576
+     ]
+    },
+    "whole run": {
+     "errors": 12378,
+     "worse": 1573,
+     "better": 1914,
+     "ratio": [
+      0.973189716172655,
+      0.964089974203245,
+      0.982289458142065
+     ]
+    },
+    "local 0": {
+     "errors": 12383,
+     "worse": 1599,
+     "better": 1935,
+     "ratio": [
+      0.9735828288387451,
+      0.9644219660861716,
+      0.9827436915913187
+     ]
+    },
+    "local 8": {
+     "errors": 12372,
+     "worse": 1668,
+     "better": 2015,
+     "ratio": [
+      0.9727179809733469,
+      0.9633659924872806,
+      0.9820699694594133
+     ]
+    },
+    "local 16": {
+     "errors": 12364,
+     "worse": 1639,
+     "better": 1994,
+     "ratio": [
+      0.9720890007076028,
+      0.9628007099283898,
+      0.9813772914868159
+     ]
+    }
+   },
+   "room only beyond 8": 0,
+   "fails, and no room with all events either": 4927,
+   "fails, room with half-width 8": 1365,
+   "8 against the check of the whole run": {
+    "errors": 12372,
+    "worse": 95,
+    "better": 101,
+    "ratio": [
+     0.9995152690256908,
+     0.9972984327031831,
+     1.0017321053481985
+    ]
+   }
+  },
+  "d5 c110": {
+   "runs": 32000,
+   "events per run": 202.13221875,
+   "strong": 9785,
+   "runs in doubt": 0.71990625,
+   "first check fails": 5717,
+   "whole runs in the first call": 0,
+   "runs given whole by the check of the run": 5717,
+   "corrections not found": 0,
+   "local 0": {
+    "no room at the end": 4560,
+    "runs given whole": 4560,
+    "largest number of calls": 8,
+    "calls per run": 1.47953125
+   },
+   "local 8": {
+    "no room at the end": 4560,
+    "runs given whole": 0,
+    "largest number of calls": 5,
+    "calls per run": 0.97915625
+   },
+   "local 16": {
+    "no room at the end": 4560,
+    "runs given whole": 0,
+    "largest number of calls": 8,
+    "calls per run": 1.12490625
+   },
+   "share": {
+    "before": 0.17121852945573526,
+    "whole run": 0.31302577165224926,
+    "local 0": 0.28619540644111197,
+    "local 0, sum": 0.6421814557952553,
+    "local 8": 0.18931157529779008,
+    "local 8, sum": 0.2572615294660936,
+    "local 16": 0.20519180592035133,
+    "local 16, sum": 0.32854005987108376
+   },
+   "added": {
+    "whole run": 0.141807242196514,
+    "local 0": 0.1149768769853767,
+    "local 0, sum": 0.4709629263395201,
+    "local 8": 0.018093045842054817,
+    "local 8, sum": 0.08604300001035833,
+    "local 16": 0.033973276464616065,
+    "local 16, sum": 0.1573215304153485
+   },
+   "against strong": {
+    "before": {
+     "errors": 9499,
+     "worse": 1664,
+     "better": 1950,
+     "ratio": [
+      0.9707715891670925,
+      0.9587298472372935,
+      0.9828133310968915
+     ]
+    },
+    "whole run": {
+     "errors": 9510,
+     "worse": 1236,
+     "better": 1511,
+     "ratio": [
+      0.971895758814512,
+      0.9613973236359725,
+      0.9823941939930514
+     ]
+    },
+    "local 0": {
+     "errors": 9499,
+     "worse": 1287,
+     "better": 1573,
+     "ratio": [
+      0.9707715891670925,
+      0.9600593993925571,
+      0.9814837789416279
+     ]
+    },
+    "local 8": {
+     "errors": 9474,
+     "worse": 1495,
+     "better": 1806,
+     "ratio": [
+      0.96821665815023,
+      0.9567081771905743,
+      0.9797251391098856
+     ]
+    },
+    "local 16": {
+     "errors": 9460,
+     "worse": 1448,
+     "better": 1773,
+     "ratio": [
+      0.966785896780787,
+      0.9554177256198758,
+      0.9781540679416981
+     ]
+    }
+   },
+   "room only beyond 8": 0,
+   "fails, and no room with all events either": 4560,
+   "fails, room with half-width 8": 1157,
+   "8 against the check of the whole run": {
+    "errors": 9474,
+    "worse": 259,
+    "better": 295,
+    "ratio": [
+     0.9962145110410094,
+     0.9913635203995705,
+     1.0010655016824483
+    ]
+   }
+  },
+  "d7 c10": {
+   "runs": 100000,
+   "events per run": 35.23655,
+   "strong": 1667,
+   "runs in doubt": 0.08661,
+   "first check fails": 1134,
+   "whole runs in the first call": 1294,
+   "runs given whole by the check of the run": 1068,
+   "corrections not found": 0,
+   "local 0": {
+    "no room at the end": 525,
+    "runs given whole": 1800,
+    "largest number of calls": 4,
+    "calls per run": 0.09967
+   },
+   "local 8": {
+    "no room at the end": 525,
+    "runs given whole": 1732,
+    "largest number of calls": 4,
+    "calls per run": 0.09912
+   },
+   "local 16": {
+    "no room at the end": 525,
+    "runs given whole": 1800,
+    "largest number of calls": 4,
+    "calls per run": 0.09967
+   },
+   "share": {
+    "before": 0.09044727704613534,
+    "whole run": 0.09957359616648054,
+    "local 0": 0.09876676348848,
+    "local 0, sum": 0.10475145835786988,
+    "local 8": 0.09876250654505052,
+    "local 8, sum": 0.10410837610378995,
+    "local 16": 0.09876676348848,
+    "local 16, sum": 0.10475145835786988
+   },
+   "added": {
+    "whole run": 0.0091263191203452,
+    "local 0": 0.008319486442344662,
+    "local 0, sum": 0.01430418131173454,
+    "local 8": 0.00831522949891518,
+    "local 8, sum": 0.013661099057654613,
+    "local 16": 0.008319486442344662,
+    "local 16, sum": 0.01430418131173454
+   },
+   "against strong": {
+    "before": {
+     "errors": 1603,
+     "worse": 241,
+     "better": 305,
+     "ratio": [
+      0.9616076784643072,
+      0.9341340011598394,
+      0.989081355768775
+     ]
+    },
+    "whole run": {
+     "errors": 1597,
+     "worse": 197,
+     "better": 267,
+     "ratio": [
+      0.9580083983203359,
+      0.9326816484175557,
+      0.9833351482231161
+     ]
+    },
+    "local 0": {
+     "errors": 1597,
+     "worse": 197,
+     "better": 267,
+     "ratio": [
+      0.9580083983203359,
+      0.9326816484175557,
+      0.9833351482231161
+     ]
+    },
+    "local 8": {
+     "errors": 1597,
+     "worse": 197,
+     "better": 267,
+     "ratio": [
+      0.9580083983203359,
+      0.9326816484175557,
+      0.9833351482231161
+     ]
+    },
+    "local 16": {
+     "errors": 1597,
+     "worse": 197,
+     "better": 267,
+     "ratio": [
+      0.9580083983203359,
+      0.9326816484175557,
+      0.9833351482231161
+     ]
+    }
+   },
+   "room only beyond 8": 0,
+   "fails, and no room with all events either": 525,
+   "fails, room with half-width 8": 609,
+   "8 against the check of the whole run": {
+    "errors": 1597,
+    "worse": 0,
+    "better": 0,
+    "ratio": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "d7 c13": {
+   "runs": 100000,
+   "events per run": 46.62168,
+   "strong": 2380,
+   "runs in doubt": 0.11634,
+   "first check fails": 1654,
+   "whole runs in the first call": 344,
+   "runs given whole by the check of the run": 1625,
+   "corrections not found": 0,
+   "local 0": {
+    "no room at the end": 788,
+    "runs given whole": 1123,
+    "largest number of calls": 4,
+    "calls per run": 0.13925
+   },
+   "local 8": {
+    "no room at the end": 788,
+    "runs given whole": 705,
+    "largest number of calls": 3,
+    "calls per run": 0.13607
+   },
+   "local 16": {
+    "no room at the end": 788,
+    "runs given whole": 1123,
+    "largest number of calls": 4,
+    "calls per run": 0.13925
+   },
+   "share": {
+    "before": 0.1034323516441278,
+    "whole run": 0.11650545411490963,
+    "local 0": 0.11438090605057562,
+    "local 0, sum": 0.12643924457462707,
+    "local 8": 0.11410313828244714,
+    "local 8, sum": 0.12281796794967491,
+    "local 16": 0.11438090605057562,
+    "local 16, sum": 0.12643924457462707
+   },
+   "added": {
+    "whole run": 0.013073102470781833,
+    "local 0": 0.010948554406447819,
+    "local 0, sum": 0.023006892930499276,
+    "local 8": 0.010670786638319343,
+    "local 8, sum": 0.01938561630554711,
+    "local 16": 0.010948554406447819,
+    "local 16, sum": 0.023006892930499276
+   },
+   "against strong": {
+    "before": {
+     "errors": 2274,
+     "worse": 319,
+     "better": 425,
+     "ratio": [
+      0.9554621848739496,
+      0.9329992973730318,
+      0.9779250723748675
+     ]
+    },
+    "whole run": {
+     "errors": 2250,
+     "worse": 240,
+     "better": 370,
+     "ratio": [
+      0.9453781512605042,
+      0.9250384752024808,
+      0.9657178273185275
+     ]
+    },
+    "local 0": {
+     "errors": 2245,
+     "worse": 240,
+     "better": 375,
+     "ratio": [
+      0.9432773109243697,
+      0.9228544456600261,
+      0.9637001761887134
+     ]
+    },
+    "local 8": {
+     "errors": 2243,
+     "worse": 240,
+     "better": 377,
+     "ratio": [
+      0.942436974789916,
+      0.9219809285690643,
+      0.9628930210107676
+     ]
+    },
+    "local 16": {
+     "errors": 2245,
+     "worse": 240,
+     "better": 375,
+     "ratio": [
+      0.9432773109243697,
+      0.9228544456600261,
+      0.9637001761887134
+     ]
+    }
+   },
+   "room only beyond 8": 0,
+   "fails, and no room with all events either": 788,
+   "fails, room with half-width 8": 866,
+   "8 against the check of the whole run": {
+    "errors": 2243,
+    "worse": 0,
+    "better": 7,
+    "ratio": [
+     0.9968888888888889,
+     0.9945841455245837,
+     0.9991936322531941
+    ]
+   }
+  },
+  "d7 c30": {
+   "runs": 100000,
+   "events per run": 114.71503,
+   "strong": 6586,
+   "runs in doubt": 0.29281,
+   "first check fails": 4684,
+   "whole runs in the first call": 7,
+   "runs given whole by the check of the run": 4683,
+   "corrections not found": 0,
+   "local 0": {
+    "no room at the end": 2350,
+    "runs given whole": 2358,
+    "largest number of calls": 5,
+    "calls per run": 0.38952
+   },
+   "local 8": {
+    "no room at the end": 2351,
+    "runs given whole": 21,
+    "largest number of calls": 5,
+    "calls per run": 0.35337
+   },
+   "local 16": {
+    "no room at the end": 2350,
+    "runs given whole": 444,
+    "largest number of calls": 6,
+    "calls per run": 0.37585
+   },
+   "share": {
+    "before": 0.14501168678594253,
+    "whole run": 0.18237618906607095,
+    "local 0": 0.16993893476730992,
+    "local 0, sum": 0.21899684810264183,
+    "local 8": 0.16121435874619044,
+    "local 8, sum": 0.1815184984914357,
+    "local 16": 0.16686296468736486,
+    "local 16, sum": 0.2037191639142665
+   },
+   "added": {
+    "whole run": 0.037364502280128414,
+    "local 0": 0.02492724798136739,
+    "local 0, sum": 0.0739851613166993,
+    "local 8": 0.01620267196024791,
+    "local 8, sum": 0.036506811705493164,
+    "local 16": 0.021851277901422328,
+    "local 16, sum": 0.05870747712832397
+   },
+   "against strong": {
+    "before": {
+     "errors": 6423,
+     "worse": 1015,
+     "better": 1178,
+     "ratio": [
+      0.9752505314303067,
+      0.9613140333015624,
+      0.989187029559051
+     ]
+    },
+    "whole run": {
+     "errors": 6351,
+     "worse": 797,
+     "better": 1032,
+     "ratio": [
+      0.9643182508351048,
+      0.9515908067508435,
+      0.9770456949193661
+     ]
+    },
+    "local 0": {
+     "errors": 6346,
+     "worse": 815,
+     "better": 1055,
+     "ratio": [
+      0.9635590646826602,
+      0.9506897580660608,
+      0.9764283712992595
+     ]
+    },
+    "local 8": {
+     "errors": 6347,
+     "worse": 829,
+     "better": 1068,
+     "ratio": [
+      0.9637109019131491,
+      0.950749021496766,
+      0.9766727823295323
+     ]
+    },
+    "local 16": {
+     "errors": 6348,
+     "worse": 820,
+     "better": 1058,
+     "ratio": [
+      0.9638627391436381,
+      0.950965933977273,
+      0.9767595443100031
+     ]
+    }
+   },
+   "room only beyond 8": 1,
+   "fails, and no room with all events either": 2350,
+   "fails, room with half-width 8": 2333,
+   "8 against the check of the whole run": {
+    "errors": 6347,
+    "worse": 32,
+    "better": 36,
+    "ratio": [
+     0.9993701779247363,
+     0.9968252914419113,
+     1.0019150644075612
+    ]
+   }
+  },
+  "d7 c50": {
+   "runs": 40000,
+   "events per run": 184.1659,
+   "strong": 3804,
+   "runs in doubt": 0.40935,
+   "first check fails": 2753,
+   "whole runs in the first call": 0,
+   "runs given whole by the check of the run": 2753,
+   "corrections not found": 0,
+   "local 0": {
+    "no room at the end": 1350,
+    "runs given whole": 1351,
+    "largest number of calls": 6,
+    "calls per run": 0.578325
+   },
+   "local 8": {
+    "no room at the end": 1350,
+    "runs given whole": 1,
+    "largest number of calls": 5,
+    "calls per run": 0.4978
+   },
+   "local 16": {
+    "no room at the end": 1350,
+    "runs given whole": 9,
+    "largest number of calls": 7,
+    "calls per run": 0.531775
+   },
+   "share": {
+    "before": 0.14504788888713926,
+    "whole run": 0.20130626788129616,
+    "local 0": 0.17845648950212825,
+    "local 0, sum": 0.25880673349409417,
+    "local 8": 0.16058211645043952,
+    "local 8, sum": 0.18456266876767088,
+    "local 16": 0.1670698810148893,
+    "local 16, sum": 0.21012304666607662
+   },
+   "added": {
+    "whole run": 0.056258378994156893,
+    "local 0": 0.03340860061498899,
+    "local 0, sum": 0.1137588446069549,
+    "local 8": 0.015534227563300251,
+    "local 8, sum": 0.03951477988053162,
+    "local 16": 0.022021992127750023,
+    "local 16, sum": 0.06507515777893735
+   },
+   "against strong": {
+    "before": {
+     "errors": 3670,
+     "worse": 563,
+     "better": 697,
+     "ratio": [
+      0.9647739221871714,
+      0.9464844641826363,
+      0.9830633801917065
+     ]
+    },
+    "whole run": {
+     "errors": 3654,
+     "worse": 444,
+     "better": 594,
+     "ratio": [
+      0.9605678233438486,
+      0.9439675882021922,
+      0.977168058485505
+     ]
+    },
+    "local 0": {
+     "errors": 3650,
+     "worse": 462,
+     "better": 616,
+     "ratio": [
+      0.9595162986330179,
+      0.9425992365339702,
+      0.9764333607320657
+     ]
+    },
+    "local 8": {
+     "errors": 3647,
+     "worse": 476,
+     "better": 633,
+     "ratio": [
+      0.9587276550998949,
+      0.9415690754056364,
+      0.9758862347941534
+     ]
+    },
+    "local 16": {
+     "errors": 3653,
+     "worse": 474,
+     "better": 625,
+     "ratio": [
+      0.9603049421661409,
+      0.9432238982490371,
+      0.9773859860832448
+     ]
+    }
+   },
+   "room only beyond 8": 0,
+   "fails, and no room with all events either": 1350,
+   "fails, room with half-width 8": 1403,
+   "8 against the check of the whole run": {
+    "errors": 3647,
+    "worse": 32,
+    "better": 39,
+    "ratio": [
+     0.9980842911877394,
+     0.9935645173630472,
+     1.0026040650124317
+    ]
+   }
+  },
+  "d7 c110": {
+   "runs": 20000,
+   "events per run": 415.6438,
+   "strong": 3913,
+   "runs in doubt": 0.71385,
+   "first check fails": 3003,
+   "whole runs in the first call": 0,
+   "runs given whole by the check of the run": 3003,
+   "corrections not found": 0,
+   "local 0": {
+    "no room at the end": 1584,
+    "runs given whole": 1584,
+    "largest number of calls": 8,
+    "calls per run": 1.18665
+   },
+   "local 8": {
+    "no room at the end": 1584,
+    "runs given whole": 0,
+    "largest number of calls": 4,
+    "calls per run": 0.9093
+   },
+   "local 16": {
+    "no room at the end": 1584,
+    "runs given whole": 0,
+    "largest number of calls": 7,
+    "calls per run": 0.9898
+   },
+   "share": {
+    "before": 0.16710690740485,
+    "whole run": 0.28887884289384325,
+    "local 0": 0.2367746132626061,
+    "local 0, sum": 0.43908750713952666,
+    "local 8": 0.1832635299744637,
+    "local 8, sum": 0.2282288344009943,
+    "local 16": 0.19165773674478004,
+    "local 16, sum": 0.2665543188662985
+   },
+   "added": {
+    "whole run": 0.12177193548899323,
+    "local 0": 0.06966770585775608,
+    "local 0, sum": 0.27198059973467664,
+    "local 8": 0.0161566225696137,
+    "local 8, sum": 0.0611219269961443,
+    "local 16": 0.024550829339930025,
+    "local 16, sum": 0.09944741146144848
+   },
+   "against strong": {
+    "before": {
+     "errors": 3775,
+     "worse": 655,
+     "better": 793,
+     "ratio": [
+      0.9647329414771275,
+      0.9456726075761496,
+      0.9837932753781055
+     ]
+    },
+    "whole run": {
+     "errors": 3771,
+     "worse": 480,
+     "better": 622,
+     "ratio": [
+      0.9637107078967544,
+      0.9470828225716904,
+      0.9803385932218184
+     ]
+    },
+    "local 0": {
+     "errors": 3763,
+     "worse": 522,
+     "better": 672,
+     "ratio": [
+      0.9616662407360081,
+      0.9443581809432071,
+      0.9789743005288092
+     ]
+    },
+    "local 8": {
+     "errors": 3754,
+     "worse": 560,
+     "better": 719,
+     "ratio": [
+      0.9593662151801686,
+      0.9414526719678991,
+      0.9772797583924382
+     ]
+    },
+    "local 16": {
+     "errors": 3751,
+     "worse": 553,
+     "better": 715,
+     "ratio": [
+      0.9585995399948888,
+      0.9407631955650707,
+      0.9764358844247069
+     ]
+    }
+   },
+   "room only beyond 8": 0,
+   "fails, and no room with all events either": 1584,
+   "fails, room with half-width 8": 1419,
+   "8 against the check of the whole run": {
+    "errors": 3754,
+    "worse": 80,
+    "better": 97,
+    "ratio": [
+     0.9954919119596924,
+     0.9885770076893466,
+     1.0024068162300384
+    ]
+   }
+  },
+  "d7 c250": {
+   "runs": 500,
+   "events per run": 923.206,
+   "strong": 152,
+   "runs in doubt": 0.93,
+   "first check fails": 153,
+   "whole runs in the first call": 0,
+   "runs given whole by the check of the run": 153,
+   "corrections not found": 0,
+   "local 0": {
+    "no room at the end": 86,
+    "runs given whole": 86,
+    "largest number of calls": 9,
+    "calls per run": 2.138
+   },
+   "local 8": {
+    "no room at the end": 86,
+    "runs given whole": 0,
+    "largest number of calls": 4,
+    "calls per run": 1.342
+   },
+   "local 16": {
+    "no room at the end": 86,
+    "runs given whole": 0,
+    "largest number of calls": 5,
+    "calls per run": 1.514
+   },
+   "share": {
+    "before": 0.16781303414405885,
+    "whole run": 0.42072516859725784,
+    "local 0": 0.31391043819039305,
+    "local 0, sum": 0.7666176346340904,
+    "local 8": 0.18331769940836606,
+    "local 8, sum": 0.26107066028600334,
+    "local 16": 0.1926503943865183,
+    "local 16, sum": 0.31407724819812693
+   },
+   "added": {
+    "whole run": 0.252912134453199,
+    "local 0": 0.1460974040463342,
+    "local 0, sum": 0.5988046004900316,
+    "local 8": 0.015504665264307216,
+    "local 8, sum": 0.0932576261419445,
+    "local 16": 0.024837360242459444,
+    "local 16, sum": 0.1462642140540681
+   },
+   "against strong": {
+    "before": {
+     "errors": 152,
+     "worse": 33,
+     "better": 33,
+     "ratio": [
+      1.0,
+      0.8952426626770627,
+      1.1047573373229373
+     ]
+    },
+    "whole run": {
+     "errors": 147,
+     "worse": 17,
+     "better": 22,
+     "ratio": [
+      0.9671052631578947,
+      0.8865776573890732,
+      1.047632868926716
+     ]
+    },
+    "local 0": {
+     "errors": 152,
+     "worse": 24,
+     "better": 24,
+     "ratio": [
+      1.0,
+      0.9106626425569737,
+      1.0893373574430263
+     ]
+    },
+    "local 8": {
+     "errors": 147,
+     "worse": 28,
+     "better": 33,
+     "ratio": [
+      0.9671052631578947,
+      0.8663941489159405,
+      1.0678163773998488
+     ]
+    },
+    "local 16": {
+     "errors": 149,
+     "worse": 28,
+     "better": 31,
+     "ratio": [
+      0.9802631578947368,
+      0.8812168048301153,
+      1.0793095109593585
+     ]
+    }
+   },
+   "room only beyond 8": 0,
+   "fails, and no room with all events either": 86,
+   "fails, room with half-width 8": 67,
+   "8 against the check of the whole run": {
+    "errors": 147,
+    "worse": 11,
+    "better": 11,
+    "ratio": [
+     1.0,
+     0.9374611232023543,
+     1.0625388767976458
+    ]
+   }
+  }
+ },
+ "tests": {
+  "LC1": {
+   "ratio": [
+    0.9598842522083461,
+    0.9542019370353637,
+    0.9655665673813284
+   ],
+   "holds": true
+  },
+  "LC3": {
+   "runs": 1,
+   "of": 740000,
+   "holds": true
+  },
+  "PR1": {
+   "runs": 740000,
+   "exact place": 31695,
+   "stored": 31654,
+   "ratio": 1.001295254944083,
+   "holds": true
+  },
+  "LC2": {
+   "local 8": 0.01594127742660778,
+   "whole run": 0.0447529344591841,
+   "ratio": 0.3562063051116047,
+   "holds": true
+  },
+  "LC4": {
+   "30 cycles": 0.01620267196024791,
+   "110 cycles": 0.0161566225696137,
+   "ratio": 0.9971579137843937,
+   "holds": true
+  }
+ },
+ "guesses": {
+  "LCG2": {
+   "ratio": 0.9598842522083461,
+   "holds": true
+  },
+  "LCG4": {
+   "part": 0.6100976290097629,
+   "holds": true
+  },
+  "LCG3": {
+   "whole run": 0.12177193548899323,
+   "local 8": 0.0161566225696137,
+   "holds": true
+  },
+  "LCG1": {
+   "holds": true
+  }
+ },
+ "pooled": {
+  "runs": 740000,
+  "events per run": 48.53761351351351,
+  "strong": 32830,
+  "runs in doubt": 0.15440675675675675,
+  "first check fails": 17925,
+  "whole runs in the first call": 2548,
+  "runs given whole by the check of the run": 17700,
+  "corrections not found": 0,
+  "local 0": {
+   "no room at the end": 10936,
+   "runs given whole": 13372,
+   "largest number of calls": 6,
+   "calls per run": 0.1992027027027027
+  },
+  "local 8": {
+   "no room at the end": 10937,
+   "runs given whole": 5610,
+   "largest number of calls": 5,
+   "calls per run": 0.18555945945945945
+  },
+  "local 16": {
+   "no room at the end": 10936,
+   "runs given whole": 10116,
+   "largest number of calls": 7,
+   "calls per run": 0.1948391891891892
+  },
+  "share": {
+   "before": 0.12712353423093387,
+   "whole run": 0.1563389373646529,
+   "local 0": 0.147022562663439,
+   "local 0, sum": 0.18763642596042956,
+   "local 8": 0.14034507203301846,
+   "local 8, sum": 0.15769158017713428,
+   "local 16": 0.1437047957847347,
+   "local 16, sum": 0.17277213876538325
+  },
+  "added": {
+   "whole run": 0.029215403133719037,
+   "local 0": 0.019899028432505128,
+   "local 0, sum": 0.0605128917294957,
+   "local 8": 0.013221537802084599,
+   "local 8, sum": 0.03056804594620041,
+   "local 16": 0.016581261553800825,
+   "local 16, sum": 0.04564860453444938
+  },
+  "against strong": {
+   "before": {
+    "errors": 31695,
+    "worse": 4531,
+    "better": 5666,
+    "ratio": [
+     0.965427962229668,
+     0.9593992938070864,
+     0.9714566306522495
+    ]
+   },
+   "whole run": {
+    "errors": 31525,
+    "worse": 3791,
+    "better": 5096,
+    "ratio": [
+     0.9602497715504112,
+     0.9546216589366852,
+     0.9658778841641373
+    ]
+   },
+   "local 0": {
+    "errors": 31518,
+    "worse": 3838,
+    "better": 5150,
+    "ratio": [
+     0.9600365519342066,
+     0.9543765481637032,
+     0.9656965557047099
+    ]
+   },
+   "local 8": {
+    "errors": 31513,
+    "worse": 3871,
+    "better": 5188,
+    "ratio": [
+     0.9598842522083461,
+     0.9542019370353637,
+     0.9655665673813284
+    ]
+   },
+   "local 16": {
+    "errors": 31523,
+    "worse": 3855,
+    "better": 5162,
+    "ratio": [
+     0.9601888516600671,
+     0.9545197241733866,
+     0.9658579791467475
+    ]
+   }
+  },
+  "room only beyond 8": 1,
+  "fails, and no room with all events either": 10936,
+  "fails, room with half-width 8": 6988,
+  "8 against the check of the whole run": {
+   "errors": 31513,
+   "worse": 80,
+   "better": 92,
+   "ratio": [
+    0.9996193497224425,
+    0.9988039600629575,
+    1.0004347393819275
+   ]
+  }
+ },
+ "d7 c30 and c50": {
+  "runs": 140000,
+  "events per run": 134.55813571428573,
+  "strong": 10390,
+  "runs in doubt": 0.3261071428571429,
+  "first check fails": 7437,
+  "whole runs in the first call": 7,
+  "runs given whole by the check of the run": 7436,
+  "corrections not found": 0,
+  "local 0": {
+   "no room at the end": 3700,
+   "runs given whole": 3709,
+   "largest number of calls": 6,
+   "calls per run": 0.4434642857142857
+  },
+  "local 8": {
+   "no room at the end": 3701,
+   "runs given whole": 22,
+   "largest number of calls": 5,
+   "calls per run": 0.3946357142857143
+  },
+  "local 16": {
+   "no room at the end": 3700,
+   "runs given whole": 453,
+   "largest number of calls": 7,
+   "calls per run": 0.4204
+  },
+  "share": {
+   "before": 0.14502584358253223,
+   "whole run": 0.18977877804171633,
+   "local 0": 0.17326971629203924,
+   "local 0, sum": 0.23456446520540059,
+   "local 8": 0.16096712100914,
+   "local 8, sum": 0.18270891832786668,
+   "local 16": 0.16694387911672168,
+   "local 16, sum": 0.20622339605838985
+  },
+  "added": {
+   "whole run": 0.0447529344591841,
+   "local 0": 0.028243872709507012,
+   "local 0, sum": 0.08953862162286835,
+   "local 8": 0.01594127742660778,
+   "local 8, sum": 0.037683074745334444,
+   "local 16": 0.021918035534189445,
+   "local 16, sum": 0.06119755247585762
+  },
+  "against strong": {
+   "before": {
+    "errors": 10093,
+    "worse": 1578,
+    "better": 1875,
+    "ratio": [
+     0.971414821944177,
+     0.9603297424227842,
+     0.9824999014655699
+    ]
+   },
+   "whole run": {
+    "errors": 10005,
+    "worse": 1241,
+    "better": 1626,
+    "ratio": [
+     0.9629451395572666,
+     0.9528443721581343,
+     0.9730459069563988
+    ]
+   },
+   "local 0": {
+    "errors": 9996,
+    "worse": 1277,
+    "better": 1671,
+    "ratio": [
+     0.9620789220404234,
+     0.9518364623512698,
+     0.972321381729577
+    ]
+   },
+   "local 8": {
+    "errors": 9994,
+    "worse": 1305,
+    "better": 1701,
+    "ratio": [
+     0.9618864292589028,
+     0.9515437034389718,
+     0.9722291550788338
+    ]
+   },
+   "local 16": {
+    "errors": 10001,
+    "worse": 1294,
+    "better": 1683,
+    "ratio": [
+     0.9625601539942252,
+     0.952267439146572,
+     0.9728528688418785
+    ]
+   }
+  },
+  "room only beyond 8": 1,
+  "fails, and no room with all events either": 3700,
+  "fails, room with half-width 8": 3736,
+  "8 against the check of the whole run": {
+   "errors": 9994,
+   "worse": 64,
+   "better": 75,
+   "ratio": [
+    0.9989005497251374,
+    0.9965908986306645,
+    1.0012102008196102
+   ]
+  }
+ },
+ "long": {
+  "runs": 292500,
+  "events per run": 106.0566905982906,
+  "strong": 46160,
+  "runs in doubt": 0.40478974358974357,
+  "first check fails": 23986,
+  "whole runs in the first call": 10,
+  "runs given whole by the check of the run": 23984,
+  "corrections not found": 0,
+  "local 0": {
+   "no room at the end": 18145,
+   "runs given whole": 18154,
+   "largest number of calls": 9,
+   "calls per run": 0.67608547008547
+  },
+  "local 8": {
+   "no room at the end": 18145,
+   "runs given whole": 48,
+   "largest number of calls": 5,
+   "calls per run": 0.5215247863247863
+  },
+  "local 16": {
+   "no room at the end": 18145,
+   "runs given whole": 1207,
+   "largest number of calls": 8,
+   "calls per run": 0.5835965811965812
+  },
+  "share": {
+   "before": 0.16030829762324822,
+   "whole run": 0.251333636047317,
+   "local 0": 0.2258240730598459,
+   "local 0, sum": 0.4198756852567996,
+   "local 8": 0.17716942997942528,
+   "local 8, sum": 0.22318726362827015,
+   "local 16": 0.18861101281037182,
+   "local 16, sum": 0.2718990927026223
+  },
+  "added": {
+   "whole run": 0.09102533842406879,
+   "local 0": 0.06551577543659767,
+   "local 0, sum": 0.25956738763355136,
+   "local 8": 0.01686113235617706,
+   "local 8, sum": 0.06287896600502194,
+   "local 16": 0.0283027151871236,
+   "local 16, sum": 0.11159079507937408
+  },
+  "against strong": {
+   "before": {
+    "errors": 44504,
+    "worse": 6687,
+    "better": 8343,
+    "ratio": [
+     0.9641247833622184,
+     0.9589191957347829,
+     0.9693303709896539
+    ]
+   },
+   "whole run": {
+    "errors": 44541,
+    "worse": 5438,
+    "better": 7057,
+    "ratio": [
+     0.9649263431542461,
+     0.9601800080052199,
+     0.9696726783032723
+    ]
+   },
+   "local 0": {
+    "errors": 44535,
+    "worse": 5590,
+    "better": 7215,
+    "ratio": [
+     0.9647963604852686,
+     0.9599915079583675,
+     0.9696012130121697
+    ]
+   },
+   "local 8": {
+    "errors": 44471,
+    "worse": 5957,
+    "better": 7646,
+    "ratio": [
+     0.9634098786828423,
+     0.9584575709883053,
+     0.9683621863773794
+    ]
+   },
+   "local 16": {
+    "errors": 44455,
+    "worse": 5846,
+    "better": 7551,
+    "ratio": [
+     0.9630632582322357,
+     0.9581485917647031,
+     0.9679779246997683
+    ]
+   }
+  },
+  "room only beyond 8": 0,
+  "fails, and no room with all events either": 18145,
+  "fails, room with half-width 8": 5841,
+  "8 against the check of the whole run": {
+   "errors": 44471,
+   "worse": 519,
+   "better": 589,
+   "ratio": [
+    0.9984284142699984,
+    0.9969636559001772,
+    0.9998931726398196
+   ]
+  }
+ }
+}

@@ -1,0 +1,28 @@
+\begin{table*}[tbp]
+\caption{\label{stab:rules}Everything that was tried as input of the strong decoder, on the runs of Table~\ref{M-tab:doubts} together (740\,000 runs; correlated matching on all events makes 32\,830 errors). \emph{Share}: events that correlated matching sees, in \%. Four rounds are added on each side of a round in doubt.}
+\begin{ruledtabular}
+\begin{tabular}{lrrrrrr}
+& \multicolumn{3}{c}{Fast} & \multicolumn{3}{c}{Accurate} \\
+passed on & share & errors & ratio & share & errors & ratio \\
+\colrule
+what the network leaves & 5.0 & 43\,869 & 1.336 [1.325, 1.348] & 3.3 & 36\,375 & 1.108 [1.097, 1.119] \\
+with the corrections that touch it & 6.5 & 45\,650 & 1.390 [1.379, 1.402] & 4.4 & 37\,328 & 1.137 [1.126, 1.148] \\
+with those within 1 step of it & 19.8 & 38\,223 & 1.164 [1.155, 1.174] & 13.6 & 34\,243 & 1.043 [1.034, 1.052] \\
+with those within 2 steps of it & 32.4 & 34\,169 & 1.041 [1.034, 1.047] & 22.9 & 32\,312 & 0.984 [0.977, 0.991] \\
+with those within 3 steps of it & 44.2 & 32\,718 & 0.997 [0.992, 1.001] & 32.1 & 31\,490 & 0.959 [0.954, 0.964] \\
+with those within 4 steps of it & 53.4 & 32\,448 & 0.988 [0.985, 0.991] & 39.9 & 31\,514 & 0.960 [0.956, 0.964] \\
+what the network leaves, with the last check & 21.3 & 33\,433 & 1.018 [1.011, 1.026] & 15.5 & 31\,072 & 0.946 [0.939, 0.954] \\
+\colrule
+rounds around a doubt, $G=6$ & 9.9 & 32\,032 & 0.976 [0.969, 0.982] & 6.5 & 30\,248 & 0.921 [0.914, 0.928] \\
+rounds around a doubt, $G=10$ & 12.7 & 31\,695 & 0.965 [0.959, 0.971] & 8.2 & 30\,119 & 0.917 [0.911, 0.924] \\
+rounds around a doubt, $G=15$ & 23.2 & 31\,560 & 0.961 [0.957, 0.966] & 15.0 & 30\,313 & 0.923 [0.918, 0.929] \\
+$G=10$, with the last check & 16.8 & 31\,528 & 0.960 [0.955, 0.966] & 11.9 & 30\,172 & 0.919 [0.913, 0.925] \\
+\colrule
+only the sign $\delta_t<10$ & 11.0 & 32\,039 & 0.976 [0.969, 0.983] & 6.7 & 30\,077 & 0.916 [0.909, 0.923] \\
+only the sign $\rho_t<D/2$ & 5.8 & 34\,623 & 1.055 [1.046, 1.063] & 4.2 & 31\,454 & 0.958 [0.950, 0.966] \\
+\colrule
+whole runs with a round in doubt & 24.8 & 31\,740 & 0.967 [0.961, 0.972] & 16.8 & 30\,257 & 0.922 [0.915, 0.928] \\
+whole runs with leftovers or without a proof & 79.7 & 32\,530 & 0.991 [0.989, 0.993] & 69.8 & 32\,019 & 0.975 [0.972, 0.978] \\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}

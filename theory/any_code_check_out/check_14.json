@@ -1,0 +1,12 @@
+{
+ "codes": 1000,
+ "with_triples": 636,
+ "proof_wrong": 1436786,
+ "margin_wrong": 328480,
+ "place_choices": 267989,
+ "place_wrong": 7873790,
+ "lightest": 10905,
+ "least_ratio_to_beta": 1.0,
+ "seed": 14,
+ "seconds": 159.5
+}

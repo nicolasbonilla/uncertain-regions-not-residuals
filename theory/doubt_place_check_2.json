@@ -1,0 +1,14 @@
+{
+ "graphs": 1947,
+ "events": 14579,
+ "classes": 23388,
+ "paths_in_F_plus_R": 1325342,
+ "pairs_A_F": 11244336,
+ "paths_in_F_plus_A": 18582272,
+ "sets_U": 1431800,
+ "least_share_over_bound": 1.0,
+ "D6_smaller": 623,
+ "fail": 0,
+ "seed": 2,
+ "seconds": 80.0
+}

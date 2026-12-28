@@ -1,0 +1,395 @@
+{
+ "distances": {
+  "9": {
+   "shots": 100000,
+   "own_proof": 0.9208,
+   "certified": 0.99755,
+   "errors": {
+    "released": 2502,
+    "list": 2155,
+    "plain": 2886,
+    "fewest": 5677,
+    "own proof, else matching": 2330,
+    "any witness, else matching": 2436
+   },
+   "own_proofs_among_errors": 732,
+   "against_released": {
+    "list": [
+     0.8613109512390088,
+     0.8368501277440831,
+     0.8857717747339345,
+     661,
+     314
+    ],
+    "plain": [
+     1.1534772182254196,
+     1.1092877420283067,
+     1.1976666944225325,
+     1399,
+     1783
+    ],
+    "fewest": [
+     2.2689848121502796,
+     2.207666145014483,
+     2.330303479286076,
+     1476,
+     4651
+    ],
+    "own proof, else matching": [
+     0.9312549960031974,
+     0.8946789282835166,
+     0.9678310637228782,
+     1176,
+     1004
+    ],
+    "any witness, else matching": [
+     0.973621103117506,
+     0.9613844209714013,
+     0.9858577852636108,
+     155,
+     89
+    ]
+   },
+   "weights_of_the_shot": {
+    "shots": 100000,
+    "released": 2502,
+    "both_proven": 0.577,
+    "errors": {
+     "matching, weights of the shot": 1218,
+     "guard, weights of the shot": 2396,
+     "guard and margin 3, weights of the shot": 1463
+    },
+    "against_released": {
+     "matching, weights of the shot": [
+      0.486810551558753,
+      0.44872217149314036,
+      0.5248989316243656,
+      1824,
+      540
+     ],
+     "guard, weights of the shot": [
+      0.9576338928856915,
+      0.9491967042190379,
+      0.966071081552345,
+      111,
+      5
+     ],
+     "guard and margin 3, weights of the shot": [
+      0.5847322142286171,
+      0.5577882720200137,
+      0.6116761564372205,
+      1111,
+      72
+     ]
+    },
+    "kept": 0.99884,
+    "kept_margin": 0.98817,
+    "ends_margin": [
+     293,
+     4351
+    ]
+   }
+  },
+  "13": {
+   "shots": 60000,
+   "own_proof": 0.9046333333333333,
+   "certified": 0.99915,
+   "errors": {
+    "released": 1139,
+    "list": 876,
+    "plain": 1289,
+    "fewest": 3075,
+    "own proof, else matching": 963,
+    "any witness, else matching": 1126
+   },
+   "own_proofs_among_errors": 261,
+   "against_released": {
+    "list": [
+     0.7690956979806848,
+     0.7279040034433218,
+     0.8102873925180477,
+     418,
+     155
+    ],
+    "plain": [
+     1.131694468832309,
+     1.0607437486724265,
+     1.2026451889921914,
+     775,
+     925
+    ],
+    "fewest": [
+     2.6997366110623355,
+     2.5993676330817257,
+     2.8001055890429454,
+     733,
+     2669
+    ],
+    "own proof, else matching": [
+     0.845478489903424,
+     0.7876839385029965,
+     0.9032730413038516,
+     652,
+     476
+    ],
+    "any witness, else matching": [
+     0.9885864793678666,
+     0.9762974541528148,
+     1.0008755045829183,
+     32,
+     19
+    ]
+   },
+   "weights_of_the_shot": {
+    "shots": 60000,
+    "released": 1139,
+    "both_proven": 0.8007333333333333,
+    "errors": {
+     "matching, weights of the shot": 349,
+     "guard, weights of the shot": 1124,
+     "guard and margin 3, weights of the shot": 407
+    },
+    "against_released": {
+     "matching, weights of the shot": [
+      0.3064091308165057,
+      0.24830797486984568,
+      0.36451028676316577,
+      965,
+      175
+     ],
+     "guard, weights of the shot": [
+      0.9868305531167691,
+      0.9801658934516536,
+      0.9934952127818847,
+      15,
+      0
+     ],
+     "guard and margin 3, weights of the shot": [
+      0.35733099209833186,
+      0.3090256173110945,
+      0.4056363668855692,
+      760,
+      28
+     ]
+    },
+    "kept": 0.99975,
+    "kept_margin": 0.9868666666666667,
+    "ends_margin": [
+     93,
+     1217
+    ]
+   }
+  },
+  "17": {
+   "shots": 60000,
+   "own_proof": 0.9042,
+   "certified": 0.9998833333333333,
+   "errors": {
+    "released": 827,
+    "list": 554,
+    "plain": 965,
+    "fewest": 2764,
+    "own proof, else matching": 702,
+    "any witness, else matching": 824
+   },
+   "own_proofs_among_errors": 184,
+   "against_released": {
+    "list": [
+     0.6698911729141476,
+     0.6164212629299884,
+     0.7233610828983067,
+     391,
+     118
+    ],
+    "plain": [
+     1.1668681983071343,
+     1.0777481801043585,
+     1.25598821650991,
+     638,
+     776
+    ],
+    "fewest": [
+     3.342200725513906,
+     3.2100526256613144,
+     3.4743488253664974,
+     586,
+     2523
+    ],
+    "own proof, else matching": [
+     0.848851269649335,
+     0.777632504874049,
+     0.920070034424621,
+     514,
+     389
+    ],
+    "any witness, else matching": [
+     0.9963724304715841,
+     0.9901019678722048,
+     1.0026428930709632,
+     5,
+     2
+    ]
+   },
+   "weights_of_the_shot": {
+    "shots": 60000,
+    "released": 827,
+    "both_proven": 0.9161333333333334,
+    "errors": {
+     "matching, weights of the shot": 143,
+     "guard, weights of the shot": 821,
+     "guard and margin 3, weights of the shot": 171
+    },
+    "against_released": {
+     "matching, weights of the shot": [
+      0.17291414752116083,
+      0.10381701503085376,
+      0.24201128001146788,
+      767,
+      83
+     ],
+     "guard, weights of the shot": [
+      0.992744860943168,
+      0.9869395406337907,
+      0.9985501812525454,
+      6,
+      0
+     ],
+     "guard and margin 3, weights of the shot": [
+      0.2067714631197098,
+      0.1446066287418045,
+      0.2689362974976151,
+      672,
+      16
+     ]
+    },
+    "kept": 0.9999,
+    "kept_margin": 0.9885333333333334,
+    "ends_margin": [
+     33,
+     531
+    ]
+   }
+  },
+  "21": {
+   "shots": 20000,
+   "own_proof": 0.9104,
+   "certified": 1.0,
+   "errors": {
+    "released": 207,
+    "list": 124,
+    "plain": 220,
+    "fewest": 768,
+    "own proof, else matching": 148,
+    "any witness, else matching": 207
+   },
+   "own_proofs_among_errors": 51,
+   "against_released": {
+    "list": [
+     0.5990338164251208,
+     0.4890186373154608,
+     0.7090489955347807,
+     109,
+     26
+    ],
+    "plain": [
+     1.0628019323671498,
+     0.8869305110281491,
+     1.2386733537061505,
+     166,
+     179
+    ],
+    "fewest": [
+     3.710144927536232,
+     3.4329558348804183,
+     3.9873340201920455,
+     148,
+     709
+    ],
+    "own proof, else matching": [
+     0.714975845410628,
+     0.580069075248314,
+     0.849882615572942,
+     131,
+     72
+    ],
+    "any witness, else matching": [
+     1.0,
+     1.0,
+     1.0,
+     0,
+     0
+    ]
+   },
+   "weights_of_the_shot": {
+    "shots": 20000,
+    "released": 207,
+    "both_proven": 0.96245,
+    "errors": {
+     "matching, weights of the shot": 29,
+     "guard, weights of the shot": 204,
+     "guard and margin 3, weights of the shot": 29
+    },
+    "against_released": {
+     "matching, weights of the shot": [
+      0.14009661835748793,
+      0.0028835824998488246,
+      0.27730965421512704,
+      194,
+      16
+     ],
+     "guard, weights of the shot": [
+      0.9855072463768116,
+      0.969107151773744,
+      1.0019073409798793,
+      3,
+      0
+     ],
+     "guard and margin 3, weights of the shot": [
+      0.14009661835748793,
+      0.012358233700798082,
+      0.2678350030141778,
+      180,
+      2
+     ]
+    },
+    "kept": 0.99985,
+    "kept_margin": 0.9909,
+    "ends_margin": [
+     6,
+     80
+    ]
+   }
+  }
+ },
+ "controls": [],
+ "scores": {
+  "Y1 own-proof rule / released in 0.87-1.00, 0.80-0.97, 0.55-0.90, 0.40-0.90 (d = 9, 13, 17, 21), falling": {
+   "holds": false,
+   "numbers": "{9: 0.9313, 13: 0.8455, 17: 0.8489, 21: 0.715}"
+  },
+  "Y2 any witness, number of faults: at most 1.00 of the released from d = 13": {
+   "holds": true,
+   "numbers": "{9: 0.9736, 13: 0.9886, 17: 0.9964, 21: 1.0}"
+  },
+  "Y3 released and both rules below plain matching at every distance": {
+   "holds": true,
+   "numbers": "{9: {'released': 2502, 'list': 2155, 'plain': 2886, 'fewest': 5677, 'own proof, else matching': 2330, 'any witness, else matching': 2436}, 13: {'released': 1139, 'list': 876, 'plain': 1289, 'fewest': 3075, 'own proof, else matching': 963, 'any witness, else matching': 1126}, 17: {'released': 827, 'list': 554, 'plain': 965, 'fewest': 2764, 'own proof, else matching': 702, 'any witness, else matching': 824}, 21: {'released': 207, 'list': 124, 'plain': 220, 'fewest': 768, 'own proof, else matching': 148, 'any witness, else matching': 207}}"
+  },
+  "Y4 weights of the shot: both answers proven at least 85 % at d = 13 and 95 % at d = 17": {
+   "holds": false,
+   "numbers": "{9: 0.577, 13: 0.8007, 17: 0.9161, 21: 0.9625}"
+  },
+  "AGAINST: ratio at least 1 at d = 17 or 21 beyond noise, or no fall from 9 to 17 (HOLDS = the case against is met)": {
+   "holds": false,
+   "numbers": "{9: [0.931, 0.895, 0.968], 13: [0.845, 0.788, 0.903], 17: [0.849, 0.778, 0.92], 21: [0.715, 0.58, 0.85]}"
+  },
+  "R1 proof and margin 3 with the weights of the shot / released in 0.80-0.97, 0.65-0.92, 0.40-0.88 (d = 9, 13, 17)": {
+   "holds": false,
+   "numbers": "{9: 0.5847, 13: 0.3573, 17: 0.2068, 21: 0.1401}"
+  },
+  "R2 matching with the weights of the shot alone / released below 1 at every distance": {
+   "holds": true,
+   "numbers": "{9: 0.4868, 13: 0.3064, 17: 0.1729, 21: 0.1401}"
+  }
+ }
+}

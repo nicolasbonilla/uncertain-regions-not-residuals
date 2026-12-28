@@ -1,0 +1,17 @@
+\begin{table*}[tbp]
+\caption{\label{stab:others}Fewest faults on a lightest straight path that make the final answer wrong, and in brackets the number of wrong sets among all sets of one to $(d-1)/2$ faults (63, 255, 1023, 4095, 16\,383 and 65\,535 sets). \emph{None}: no set of up to $(d-1)/2$ faults is wrong. Matching alone is right on all of them. The last network was released up to $d=9$; a dash marks what does not exist.}
+\begin{ruledtabular}
+\begin{tabular}{llrrrrrr}
+network & role & $d=7$ & $d=9$ & $d=11$ & $d=13$ & $d=15$ & $d=17$ \\
+\colrule
+matching alone & -- & 4 & 5 & 6 & 7 & 8 & 9 \\
+\colrule
+Fast~\cite{nvidia2026isingfast} & first stage & 3\ (6) & 4\ (26) & 4\ (117) & 4\ (469) & 5\ (1853) & 6\ (7517) \\
+Accurate~\cite{nvidia2026isingaccurate} & first stage & none & 4\ (16) & 4\ (85) & 5\ (459) & 5\ (1886) & 6\ (7454) \\
+convolutions, global gate~\cite{gao2026quantispect} & first stage & 3\ (2) & 4\ (10) & 4\ (74) & 5\ (410) & 5\ (1842) & 6\ (7869) \\
+one network per distance~\cite{guang2026codecoder}, alone & whole decoder & none & 4\ (6) & 5\ (37) & 5\ (235) & 6\ (1239) & 6\ (5533) \\
+the same, unsure shots to matching & whole decoder & none & 4\ (6) & 5\ (37) & 5\ (235) & 6\ (574) & 7\ (2172) \\
+graph network~\cite{lange2025data} & whole decoder & none & 4\ (10) & -- & -- & -- & -- \\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}

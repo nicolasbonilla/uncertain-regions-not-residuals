@@ -1,0 +1,24 @@
+\begin{table*}[tbp]
+\caption{\label{stab:opinion}A network as a second opinion: the answer of matching with weights that depend on the shot, but the answer of the network where the two differ, both have a proof and the lightest explanations differ by at most 1. Data of the processors of 2024~\cite{google2025belowdata} and 2022~\cite{google2023suppressing} and of simulations. Wrong answers; \emph{ratio}: to matching alone; repaired and spoiled answers; exact two-sided sign test. Last columns: the ratio if the second opinion comes from matching of one kind of detectors, from correlated matching, or from a coin. $^a$The margin 1 was picked on these data. $^b$One of the five tests fixed in advance. $^c$Twelve settings of the circuits for which the networks of that reference were trained.}
+\footnotesize
+\setlength{\tabcolsep}{1.2pt}
+\begin{ruledtabular}
+\begin{tabular}{llrrrrrrrrrr}
+& & & \multicolumn{2}{c}{alone} & \multicolumn{4}{c}{second opinion: the network} & \multicolumn{3}{c}{or, ratio} \\
+data, $d$, cycles & network & shots & matching & network & errors & ratio & rep./sp. & $p$ & one kind & corr. & coin \\
+\colrule
+2024, $d=3$, 13 & Fast$^a$ & 900\,000 & 75\,650 & 81\,538 & 75\,465 & 0.998 & 11\,032/10\,847 & 0.21 & 1.024 & 1.030 & 1.057 \\
+2024, $d=5$, 13 & Fast$^a$ & 400\,000 & 17\,384 & 22\,089 & 16\,693 & 0.960 & 3567/2876 & $8\times10^{-18}$ & 1.003 & 1.029 & 1.070 \\
+2024, $d=7$, 13 & Fast$^a$ & 100\,000 & 2235 & 3639 & 2106 & 0.942 & 465/336 & $6\times10^{-6}$ & 1.004 & 1.027 & 1.081 \\
+\colrule
+2024, $d=7$, 10, 30, 50 & Fast$^b$ & 240\,000 & 11\,353 & 18\,246 & 10\,758 & 0.948 & 2463/1868 & $2\times10^{-19}$ & 1.002 & 1.014 & 1.060 \\
+2022, $d=5$, 1 to 25 & Fast$^b$ & 1\,275\,000 & 317\,917 & 332\,614 & 309\,865 & 0.975 & 82\,548/74\,496 & $8\times10^{-92}$ & 1.005 & 1.001 & 1.038 \\
+simulated, $d=9$ to 21, $d$ & Fast$^b$ & 240\,000 & 1739 & 4675 & 1646 & 0.947 & 376/283 & $3\times10^{-4}$ & 1.025 & 1.045 & 1.113 \\
+2024, $d=7$, 13 & Accurate$^b$ & 100\,000 & 2235 & 2935 & 2049 & 0.917 & 494/308 & $5\times10^{-11}$ & 1.004 & 1.027 & 1.072 \\
+2024, $d=5$, 13 & Accurate$^b$ & 160\,000 & 6963 & 7498 & 6549 & 0.941 & 1427/1013 & $5\times10^{-17}$ & 0.997 & 1.033 & 1.061 \\
+2024, $d=3$, 13 & Accurate & 360\,000 & 30\,137 & 32\,157 & 30\,051 & 0.997 & 4407/4321 & 0.36 & 1.027 & 1.029 & 1.058 \\
+\colrule
+simulated, $d=5$ to 9, 5 to 50 & Ref.~\cite{lange2026modular}$^c$ & 1\,410\,000 & 6338 & 9594 & 5934 & 0.936 & 1378/974 & $8\times10^{-17}$ & 1.007 & 1.060 & 1.089 \\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}

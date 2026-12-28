@@ -1,0 +1,148 @@
+{
+ "files": {
+  "pairsfast_tm2_d5_census.json": "467aeacd34435848e5cc9131528c8a0abcb802ffa9152bba9bb3a9f1d764cb84"
+ },
+ "model": "fast",
+ "d": 5,
+ "levels": [
+  "2.0000",
+  "1.5000",
+  "1.3333",
+  "1.0000",
+  "0.6667",
+  "0.5000",
+  "0.2500",
+  "0.1000",
+  "0.0000"
+ ],
+ "table": {
+  "2.0000": {
+   "wrong": 3538,
+   "ties": 9,
+   "released_wrong_right_here": 0,
+   "plain_wrong_right_here": 556,
+   "new": 0
+  },
+  "1.5000": {
+   "wrong": 1941,
+   "ties": 1,
+   "released_wrong_right_here": 1656,
+   "plain_wrong_right_here": 572,
+   "new": 56
+  },
+  "1.3333": {
+   "wrong": 1435,
+   "ties": 2,
+   "released_wrong_right_here": 2155,
+   "plain_wrong_right_here": 572,
+   "new": 46
+  },
+  "1.0000": {
+   "wrong": 65,
+   "ties": 2481,
+   "released_wrong_right_here": 1318,
+   "plain_wrong_right_here": 419,
+   "new": 8
+  },
+  "0.6667": {
+   "wrong": 1836,
+   "ties": 2,
+   "released_wrong_right_here": 2080,
+   "plain_wrong_right_here": 418,
+   "new": 229
+  },
+  "0.5000": {
+   "wrong": 2466,
+   "ties": 2,
+   "released_wrong_right_here": 2083,
+   "plain_wrong_right_here": 271,
+   "new": 723
+  },
+  "0.2500": {
+   "wrong": 2603,
+   "ties": 0,
+   "released_wrong_right_here": 2387,
+   "plain_wrong_right_here": 0,
+   "new": 892
+  },
+  "0.1000": {
+   "wrong": 1537,
+   "ties": 0,
+   "released_wrong_right_here": 3139,
+   "plain_wrong_right_here": 0,
+   "new": 578
+  },
+  "0.0000": {
+   "wrong": 588,
+   "ties": 0,
+   "released_wrong_right_here": 3510,
+   "plain_wrong_right_here": 0,
+   "new": 0
+  }
+ },
+ "released_wrong": 3542,
+ "plain_wrong": 588,
+ "patterns": {
+  "wrrtwwwrr": 412,
+  "wrrrrrrrr": 664,
+  "rrrrrwwrr": 131,
+  "rrrtwwwrr": 38,
+  "wrrtwwrrr": 216,
+  "rrrrrrwwr": 108,
+  "rrrrrrwrr": 141,
+  "rrrrrwwwr": 323,
+  "wrrtwwwwr": 335,
+  "wwwtrrrrr": 761,
+  "wwrtwwwrr": 51,
+  "rrrtwwrrr": 4,
+  "rrrwwwwwr": 3,
+  "wwwrrrrrr": 206,
+  "wwwtwwwrr": 274,
+  "rrrtwwwwr": 95,
+  "wwwwwwwwr": 14,
+  "rwwtrrrrr": 15,
+  "rwwrrrrrr": 18,
+  "wrrwwwwrr": 3,
+  "wwwwwwwrr": 9,
+  "wwwtwwwwr": 17,
+  "rrwtrrrrr": 10,
+  "wwrrrrrrr": 431,
+  "wwwtwwrrr": 70,
+  "rwrrrrrrr": 20,
+  "wwwtwrrrr": 5,
+  "wrrtwrrrr": 2,
+  "wwrtwwwwr": 1,
+  "wwwwwwrrr": 14,
+  "wwrtwwrrr": 7,
+  "rrrrrwrrr": 40,
+  "wrrrrwwrr": 1,
+  "rrrtrrrrr": 6,
+  "rrrwwwwrr": 1,
+  "rrttttrrr": 1,
+  "rrrrrrwww": 271,
+  "rrrtwwwww": 141,
+  "rrrrrwwww": 139,
+  "rrrrwwwwr": 49,
+  "wwrrrwwww": 3,
+  "rrrrwwrrr": 35,
+  "wrrtwwwww": 9,
+  "wrrrrwwww": 5,
+  "wwrtwrrrr": 6,
+  "trrrrrwwr": 4,
+  "rrrwwwwww": 1,
+  "wwwwwwwww": 10,
+  "rwwwwwwrr": 3,
+  "wwwtwwwww": 3,
+  "wwwwwrrrr": 1,
+  "rrrwwwrrr": 1,
+  "wtttttrrr": 1,
+  "trrrrrrrr": 5,
+  "wrrrrwrrr": 2,
+  "wrrtrrrrr": 1,
+  "rrrrwwwww": 1,
+  "wrrwwwwww": 2,
+  "rrwwwwwww": 3,
+  "wwwrrrwrr": 2
+ },
+ "not_monotone": 2104
+}

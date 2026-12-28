@@ -1,7 +1,7 @@
 {
   "title": "Neural pre-decoders for quantum error correction should forward uncertain regions, not residuals (programs and data)",
   "upload_type": "software",
-  "description": "<p>Repository of the paper, programs and results of N. Bonilla Vargas, <em>Neural pre-decoders for quantum error correction should forward uncertain regions, not residuals</em>.</p><p>Version 0.1.0 holds no results: it was made to obtain the DOI that the deposit and the paper cite. The deposit is version 1.0.0.</p>",
+  "description": "<p>Paper (<em>paper/main.pdf</em>, with its Supplemental Material <em>paper/supplement.pdf</em>), programs and results of <em>Neural pre-decoders for quantum error correction should forward uncertain regions, not residuals</em>.</p><p><strong>Abstract.</strong> Real-time decoders for quantum error correction often work in two stages: a small neural network clears the easy errors and forwards what is left over, the residual syndrome, to a more accurate decoder. We show that the leftovers are the wrong thing to pass on. The network should forward its uncertain regions instead, the few rounds in which its answer is in doubt, with all their detection events. We put two released networks, without retraining, in front of a correlated matching decoder on 740,000 recorded surface-code runs of a superconducting processor, at distances 5 and 7. With the residual syndrome forwarded they make 34 and 11 % more logical errors than this decoder alone. With the uncertain regions forwarded they make 4 and 8 % fewer, and the decoder sees only 17 and 12 % of the events. In larger codes the loss cannot be avoided, however the network is trained and whatever decoder follows: a first stage that clears every isolated fault but sees less than half of the code distance <em>d</em> leaves the same residual syndrome for two correctable sets of faults that need opposite answers. Two numbers per round, calculated after the network has run, find the uncertain regions. A last check between neighboring detectors guarantees that every set of fewer than <em>d</em>/2 faults that the second decoder corrects stays corrected. In simulations the pair matches the second decoder at distances 13 and 17. So a pre-decoder need not grow with the code. It has to be right where it is sure.</p><p>The repository holds the rule as a small program that works with any first stage and any circuit of Stim whose detectors form a graph, three examples, the programs of all runs, the stored results, and the programs from which every number, table and figure of the paper is computed. The weights of the released networks are not part of it; they are available from their makers.</p><p>Code under the MIT licence; paper, figures and results under CC BY 4.0.</p>",
   "creators": [
     {
       "name": "Bonilla Vargas, Nicolás",
@@ -15,9 +15,41 @@
     "quantum error correction",
     "neural decoder",
     "neural pre-decoder",
+    "pre-decoder",
     "residual syndrome",
+    "uncertainty",
     "real-time decoding",
-    "surface code"
+    "surface code",
+    "machine learning",
+    "minimum-weight perfect matching",
+    "correlated matching",
+    "decoder confidence",
+    "fault-tolerant quantum computation",
+    "superconducting processor",
+    "hierarchical decoding",
+    "reproducible research"
   ],
-  "version": "0.1.0"
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.13273331",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.6804040",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25459425",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25693095",
+      "relation": "cites",
+      "scheme": "doi"
+    }
+  ]
 }

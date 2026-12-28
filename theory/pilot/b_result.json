@@ -1,0 +1,90 @@
+{
+ "25": {
+  "min_path": {
+   "w_min": 95.00574956989377,
+   "boundary_path_weight": 95.00574956989377,
+   "attained_by": "the boundary-to-boundary path",
+   "edges": 25,
+   "diagonal_weight": 95.0057495698938,
+   "diagonal_minus_w_min": 2.842170943040401e-14,
+   "lightest_path_is_the_diagonal": true,
+   "interior_loops_all_even": true,
+   "seconds": 0.3253462314605713
+  },
+  "tally": {
+   "smallest failing, whole path": {
+    "n": 12,
+    "residual_as_predicted": 12,
+    "on_path_as_predicted": 12,
+    "outcome_as_predicted": 12,
+    "wrong": 12,
+    "exact_proof_holds": 6,
+    "exact_proof_asked": 6
+   },
+   "near miss, whole path": {
+    "n": 3,
+    "residual_as_predicted": 3,
+    "on_path_as_predicted": 3,
+    "outcome_as_predicted": 3,
+    "wrong": 0,
+    "exact_proof_holds": 0,
+    "exact_proof_asked": 0
+   },
+   "random": {
+    "n": 30,
+    "residual_as_predicted": 30,
+    "on_path_as_predicted": 30,
+    "outcome_as_predicted": 30,
+    "wrong": 1,
+    "exact_proof_holds": 0,
+    "exact_proof_asked": 0
+   }
+  },
+  "w_min_path_predicted": 8,
+  "w_min_interior_predicted": null
+ },
+ "41": {
+  "min_path": {
+   "w_min": 156.94227120740175,
+   "boundary_path_weight": 156.94227120740175,
+   "attained_by": "the boundary-to-boundary path",
+   "edges": 41,
+   "diagonal_weight": 156.94227120740175,
+   "diagonal_minus_w_min": 0.0,
+   "lightest_path_is_the_diagonal": true,
+   "interior_loops_all_even": true,
+   "seconds": 1.5580754280090332
+  },
+  "tally": {
+   "smallest failing, whole path": {
+    "n": 12,
+    "residual_as_predicted": 12,
+    "on_path_as_predicted": 12,
+    "outcome_as_predicted": 12,
+    "wrong": 12,
+    "exact_proof_holds": 6,
+    "exact_proof_asked": 6
+   },
+   "near miss, whole path": {
+    "n": 12,
+    "residual_as_predicted": 12,
+    "on_path_as_predicted": 12,
+    "outcome_as_predicted": 12,
+    "wrong": 0,
+    "exact_proof_holds": 0,
+    "exact_proof_asked": 0
+   },
+   "random": {
+    "n": 30,
+    "residual_as_predicted": 30,
+    "on_path_as_predicted": 30,
+    "outcome_as_predicted": 30,
+    "wrong": 0,
+    "exact_proof_holds": 0,
+    "exact_proof_asked": 0
+   }
+  },
+  "w_min_path_predicted": 12,
+  "w_min_interior_predicted": null
+ }
+}

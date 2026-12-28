@@ -1,0 +1,352 @@
+\section{Setting}
+
+\paragraph{Faults and events.} A finite set $M$ of fault mechanisms act independently; mechanism $e$ occurs with probability $p_e\in(0,\tfrac12)$, flips a set $\syn(e)$ of detectors and may flip the logical observable, $\obs(e)\in\{0,1\}$. For a set $F\subseteq M$ of faults, $\syn(F)$ and $\obs(F)$ are the sums modulo two; the detectors in $\syn(F)$ are the \emph{events}. A \emph{logical set} is a set $P$ with $\syn(P)=0$ and $\obs(P)=1$; the distance $d$ is the least size of a logical set, and $t=\lfloor (d-1)/2\rfloor$. A decoder sees $\syn(F)$ and has to answer $\obs(F)$. Choosing an explanation with the fewest faults is right for every set of at most $t$ faults. Choosing one of least weight is, if all weights are equal; with unequal weights a set of $t$ rare faults can be explained by lighter ones. Sums of sets are symmetric differences throughout.
+
+\paragraph{A local step that commits.} The first stage is a family of decisions. Decision $x$ reads the syndrome only on its \emph{view} $V_x$, a fixed set of detectors, and returns a set $c_x(s|_{V_x})\subseteq M$ of mechanisms to apply; where it sees no event it does nothing, $c_x(0)=\emptyset$. Together they return $C(s)=\sum_x c_x(s|_{V_x})$. Nothing else is assumed: the decisions may differ from place to place, and may be tables, networks or people. A convolutional network is of this form, each output being a function of its receptive field; so is any fixed number of rounds of such a step, with the views added up. The step \emph{commits} when the second decoder receives only what is left,
+\[
+  \res(s)=s+\syn(C(s)),
+\]
+and the pipeline answers $\obs(C(s))+g(\res(s))$, where $g$, the second decoder, is any function, possibly random. On a fault set $F$ the pipeline is right exactly when $g(\res(\syn(F)))$ equals the \emph{answer needed},
+\[
+  \nu(F)=\obs(F)+\obs\bigl(C(\syn(F))\bigr).
+\]
+
+\begin{definition}
+Two fault sets are \emph{twins} for the step if it leaves the same events on both and the answers needed are opposite.
+\end{definition}
+
+\begin{lemma}\label{lem:twins}
+Let $q(r,c)$ be the probability that the step leaves $r$ and the answer needed is $c$. The least failure probability of the pipeline over all second decoders is $\sum_r\min\{q(r,0),q(r,1)\}$. In particular, on a pair of twins $F,F'$ the failure probabilities of any second decoder add up to at least one, and it fails overall with probability at least $\min\{\Pr(F),\Pr(F')\}$.
+\end{lemma}
+\begin{proof}
+The second decoder knows $r$ and nothing else about $F$; for each $r$ it can at best give the more likely answer. The rest is this sum restricted to two terms.
+\end{proof}
+
+So if twins with $m\le t$ faults each exist, then with all $p_e$ of order $p$ the pipeline fails with probability at least of order $p^{m}$ as $p\to0$ \emph{whatever the second decoder is}, while an explanation of the raw events with the fewest faults is wrong with probability of order $p^{t+1}$: at low enough noise the first stage makes the decoder worse, by a factor that grows without bound.
+
+\section{What is erased}
+
+\begin{theorem}[any code]\label{thm:general}
+Let $P=A\sqcup B\sqcup E$ be a logical set split into disjoint parts. Suppose that
+\begin{enumerate}
+\item[(a)] no view contains both an event of $E$ and an event of $B$, and
+\item[(b)] the step clears $E$ when $E$ is alone: $\syn(C(\syn(E)))=\syn(E)$ and $\obs(C(\syn(E)))=\obs(E)$.
+\end{enumerate}
+Then $A$ and $B$ are twins.
+\end{theorem}
+\begin{proof}
+Since $\syn(P)=0$, $\syn(A)=\syn(E)+\syn(B)$. By (a) every view meets the events of at most one of $E$ and $B$, and where it meets neither the decision is $\emptyset$; hence $c_x(\syn(A)|_{V_x})=c_x(\syn(E)|_{V_x})+c_x(\syn(B)|_{V_x})$ for every $x$, and $C(\syn(A))=C(\syn(E))+C(\syn(B))$. With (b),
+\[
+  \res(\syn(A))=\syn(E)+\syn(B)+\syn(E)+\syn(C(\syn(B)))=\res(\syn(B)),
+\]
+\[
+  \nu(A)+\nu(B)=\obs(A)+\obs(B)+\obs(E)=\obs(P)=1. \qedhere
+\]
+\end{proof}
+
+In words: $B$ shows some events; $A$ shows the same events and those of the small set $E$; the step takes the latter for $E$ itself and removes them, and with them the only thing that told $A$ from $B$. Condition (b) is what a pre-decoder is for. Condition (a) is what \emph{local} means.
+
+If $|A|,|B|\le t$, both sets are decoded correctly without the first stage, by choosing the fewest faults, and one of them is lost with it. This needs $|E|\ge d-2t$: one fault if $d$ is odd, two if it is even.
+
+\paragraph{Paths.} In the surface code the smallest logical sets are paths from one side of the patch to the other. Number the edges of such a path $0,\dots,d-1$, $d=2t+1$; detector $D_i$ lies between the edges $i$ and $i+1$, and each fault at an end shows a single event. Here and in the next section all weights are one: a lightest explanation is one with the fewest faults. Suppose that the detectors of the path in any one view lie within $W$ consecutive ones. A step with receptive field $2r+1$ has $W=2r+1$: a shortest path advances by one column with each edge, so the detectors of the path in a window of $2r+1$ columns lie within $2r+1$ consecutive ones.
+
+\begin{corollary}[one has to see half of the code]\label{cor:half}
+If the step clears an isolated fault at edge $j\le t$ of the path, it has twins of $t$ faults each as soon as
+\[
+  t\;\ge\;W+\min(j,W),\qquad\text{that is}\qquad d\;\ge\;2W+1+2\min(j,W).
+\]
+\end{corollary}
+\begin{proof}
+Take $E=\{j\}$. If $j\le t-W$, let $A$ be the $j$ edges before $j$ and the next $t-j\ge W$ edges after it; otherwise $j>t-W\ge W$, and let $A$ be the $W$ edges before $j$ and the $t-W\ge W$ after it. $B$ is the rest, $t$ faults. The events of $E$ are $D_{j-1}$ and $D_j$ (only $D_0$ if $j=0$); every event of $B$ is at least $W$ places away from both, so no window of $W$ consecutive detectors contains one of each, and Theorem~\ref{thm:general} applies.
+\end{proof}
+
+Nothing here singles out a straight path: the corollary holds for every shortest logical path of the circuit, whatever its shape, that has an isolated fault which the step clears; the same count applies to logical paths that run through time, as in operations between patches, with rounds in the place of columns. For a fault at the end of the path, $j=0$, the condition reads $d\ge2W+1$: a step that clears single faults next to the sides of the patch must see more than half of the code, or lose. With receptive field 9 the loss is forced from $d=19$ on, with 13 from $d=27$, with 17 from $d=35$. A step that keeps its hands off the faults near the sides only puts it off, to $d\ge4W+1$ at most: 37, 53 and 69.
+
+\begin{remark}[codes whose detectors are long]
+Theorem~\ref{thm:general} holds in any code. The corollary is about paths, where a fault has at most two events and a view is a window. If one detector can look at many faults, a few of them may do. Take the repetition code on seven bits, numbered modulo seven, and read the parities of all even sets of bits as its detectors. Let the decision for bit $e$ see three of them: the parities of $\{e,e{+}1\}$, of $\{e,e{+}2\}$ and of all bits but $e$. It flips $e$ if and only if the first two are odd and the third is even. A single fault is cleared, since the third parity is even and the first two are odd for the faulty bit only. Of two faults both remain, and at most one clean bit is flipped, the one whose two partners are the faults. Of three faults some may be removed, and no clean bit is flipped, because its third parity is odd. So never more than three faults are left, and a second decoder that chooses the fewest faults is right on all sets of up to three, although three detectors are fewer than $(d+1)/2=4$. How much a first stage has to see is a question about the code; that it erases what it should not if (a) and (b) hold is not.
+\end{remark}
+
+\begin{corollary}[its own confidence does not help]\label{cor:own}
+Let a step attach a confidence to each decision, any function of the same view, and take back every correction whose confidence is below a threshold. What remains is a step with the same views. So if it still clears the isolated fault of Corollary~\ref{cor:half}, it has the twins of that corollary, and the correction that goes wrong there has the confidence of a correction that clears an isolated fault.
+\end{corollary}
+\begin{proof}
+A decision that is kept or taken back according to a function of $s|_{V_x}$ is a function of $s|_{V_x}$, and it is $\emptyset$ where there is no event. On the set $A$ of Corollary~\ref{cor:half} no view that contains an event of $E$ contains one of $B$, so each of these views shows what it shows when $E$ is alone.
+\end{proof}
+
+\begin{definition}
+What a view shows of a path has two explanations, a set of faults and its complement among the edges in view. A step has \emph{level} $k$ on the path if, at every edge with a complete view (one not cut by an end of the path), it follows the lighter explanation whenever that has at most $k$ faults, and if on faults of the path it lists edges of the path only. It has level $k$ \emph{up to the ends} if it follows the lighter explanation in the cut views too.
+\end{definition}
+
+\begin{theorem}[exact condition on a path]\label{thm:exact}
+Let the view of every edge consist of the $a$ detectors before it and the $b\ge2$ detectors after it that exist, $W=a+b$, and let $k\ge1$, $2k<W+1$.
+\begin{enumerate}
+\item[(i)] If $W\le t+k-1$, every step of level $k$ up to the ends has twins of $t$ faults each: the edges $1,\dots,t$ and the edges $t+1,\dots,2t$.
+\item[(ii)] Consider the step ``flip an edge if and only if the view has an explanation with at most $t$ faults and the edge is a fault in every such explanation''. For every $W$ it never flips a clean edge on a set of at most $t$ faults, and followed by a lightest-explanation decoder it is right on all of them. If $W\ge t+k$, it has level $k$.
+\end{enumerate}
+So a step that clears every pattern of up to $k$ faults it sees and loses nothing has to see $W\ge\frac{d-1}2+k$ detectors of the path; and this is enough if what the cut views show may be left to the second decoder.
+\end{theorem}
+\begin{proof}
+(i) $A=\{1,\dots,t\}$ shows $D_0$ and $D_t$; $B=\{t+1,\dots,2t\}$ shows only $D_t$. A view that contains neither does nothing. One that contains $D_t$ and not $D_0$ shows the same on $A$ and on $B$. One that contains $D_0$ and not $D_t$ shows, on $A$, a single clean edge, edge 0, among at least three, so by level $k\ge1$ the step flips edge 0 and nothing else; on $B$ it shows nothing. One that contains both shows the edges $0,\dots,n+b$, at most $W+1$ of them, among them all of $1,\dots,t$. On $A$ at most $W+1-t\le k$ of these are clean, fewer than the $t$ faults (from $t\ge W+1-k$ and $2k<W+1$ follows $t>k$), so the step flips $n$ exactly if it is clean: $n=0$ or $n>t$. On $B$ at most $W-t\le k-1$ of them are faults, fewer than the $t+1$ clean ones, so the step flips $n$ exactly if $n>t$. The decisions on $A$ and on $B$ therefore differ in edge 0 and nowhere else, and the two sets are twins as in the proof of Theorem~\ref{thm:general}.
+
+(ii) Inside the view the true set $F$, $|F|\le t$, is an explanation with at most $t$ faults, so whatever is flipped is in $F$: what is left is a subset of $F$, and a lightest-explanation decoder is right on it. A complete view holds $W+1\le d$ edges, and its two explanations have $m$ and $W+1-m$ faults. Let $m\le k$ and $W\ge t+k$. Then $m\le t$, because $2k<W+1\le2t+1$, and the other explanation has at least $W+1-k\ge t+1$ faults. So only the first counts, and it is followed.
+\end{proof}
+
+\section{The price of clearing}
+
+A step that clears more loses more, and the exchange rate does not depend on the second decoder.
+
+\begin{theorem}[price]\label{thm:price}
+Let the views be as in Theorem~\ref{thm:exact} and let the step have level $k$, $2k<W+1$. On a path of $d$ edges it has twins with at most
+\[
+  \Bigl(1-\frac{k}{W+1}\Bigr)\frac d2+3k+1
+\]
+faults. So, in the limit of long paths, no second decoder keeps more than the fraction $1-\frac{k}{W+1}$ of the guarantee of a lightest-explanation decoder that sees the raw events.
+\end{theorem}
+\begin{proof}
+Cut the path between the edges $L-1$ and $L$, $L=t+1$. Divide the edges $W,\dots,L-W-1$ into complete periods of $W+1$ edges, and take the last $k$ edges of each period out of the segment $\{0,\dots,L-1\}$; call $H$ the set of edges taken out and $F=\{0,\dots,L-1\}\setminus H$. Do the same from the other end, giving $H'$ and $F'=\{L,\dots,d-1\}\setminus H'$.
+
+A view that sees an edge of $H$ is complete and does not see the cut, because the ends of the path and the cut are at least $W$ edges away. It contains at most $k$ edges of $H$, and its other edges, at least $W+1-k>k$, are faults. So the lighter explanation of what it shows is the set of edges of $H$ in view, and the step follows it: it flips the edges of $H$ and no other. A view that contains the event at the cut sees no edge of $H$ or $H'$, hence shows the same on $F$ and on $F'$ and returns the same decision. All others do nothing. So, with $X$ the common set of flips near the cut, $C(\syn(F))=H+X$ and $C(\syn(F'))=H'+X$. What is left is $\syn(\{0,\dots,L-1\})+\syn(X)$ and $\syn(\{L,\dots,d-1\})+\syn(X)$, which are equal because the whole path shows nothing, and the answers needed add up to $\obs$ of the whole path, one: $F$ and $F'$ are twins.
+
+Finally $|H|\ge k\lfloor (L-2W)/(W+1)\rfloor$ and similarly for $H'$, so both sets have at most $t+1-k\lfloor(t-2W)/(W+1)\rfloor\le t+1-k\,\frac{t-3W}{W+1}$ faults, which is at most the stated number.
+\end{proof}
+
+The bound is about long paths. It says more than Corollary~\ref{cor:half} from $d=69$ on for $W=9$, $k=4$ and from $d=93$ on for $W=13$, $k=6$. For the shorter distances of the main text the tables of Sec.~\ref{ssec:tables} say what is lost.
+
+\begin{theorem}[the price is attained]\label{thm:attained}
+Let $d$ be odd. For all $W$ and $k$ with $2k<W+1$ there is a step of level $k$, with views of $W$ consecutive detectors, which, followed by a lightest-explanation decoder, is right on every set of fewer than $\bigl(1-\frac k{W+1}\bigr)\frac{d+1}2$ faults of the path.
+\end{theorem}
+\begin{proof}
+Write $N=W+1$ and let the view of edge $n$ be the detectors between the edges $n,\dots,n+W$. If one explanation of a complete view has at most $k$ faults, follow it; otherwise, and in views cut by the end of the path, do nothing. Let $F$ be the faults and $R$ the set of faults and flips that are left. An edge of $R$ is either in $F$ or in the set $Z$ of clean edges whose view shows at least $N-k$ faults. Count the pairs $(z,f)$ with $z\in Z$ and a fault $f$ in the view of $z$. Every $z$ has at least $N-k$ of them. For a given $f$, the $z$ in question lie before $f$, and all of them lie in the view of the first one, which has at most $k$ clean edges: there are at most $k$. Hence $|Z|(N-k)\le k|F|$ and $|R|\le|F|\,\frac{N}{N-k}$. A lightest-explanation decoder is right when $|R|<\frac{d+1}2$.
+\end{proof}
+
+Between the two theorems nothing is left: in the limit of long paths, $1-\frac k{W+1}$ is the largest fraction of the guarantee that a step of level $k$ with views of $W$ detectors can keep, with matching behind it or with anything else.
+
+\section{Handing over the list}
+
+\begin{proposition}\label{prop:list}
+If the second decoder receives what is left \emph{and} the list $C(s)$, nothing is erased: $s=\res(s)+\syn(C(s))$, so every decoder of the raw events can be run on what it receives.
+\end{proposition}
+
+The proposition is trivial; its content is where the line runs. Neither a better second decoder nor the first stage's own change of the logical answer can replace the list. For the latter: on a path the observable is crossed at one edge only, so for at least one of the two pairs of Corollary~\ref{cor:half} with $j=0$ (the pair and its mirror image) the bit $\obs(C(s))$ is the same on both twins.
+
+\paragraph{Trust.} Let $w>0$ be weights, $D_w$ the least weight of a logical set, $L\subseteq M$ any list and $0\le\tau\le2$. The decoder with \emph{trust} $\tau$ answers as an explanation $X$ of the raw events does for which $w(X)-\tau\,w(X\cap L)$ is least. With $\tau=2$ it is the pipeline that commits, because $w(X)-2w(X\cap L)=w(X+L)-w(L)$ and $X+L$ explains what is left; this is how matching programs treat negative weights~\cite{higgott2025sparse}.
+
+\begin{theorem}[what trust gives and what it costs]\label{thm:trust}
+\begin{enumerate}
+\item[(i)] If the decoder with trust $\tau$ is wrong for the faults $F$, there is a logical set $P$ with
+\[
+  (2-\tau)\,w(F\cap P)+\tau\,w\bigl((F+L)\cap P\bigr)\;\ge\;w(P).
+\]
+\item[(ii)] So it is right whenever $(2-\tau)\,w(F)+\tau\,w(F+L)<D_w$; with the right list, $L=F$, whenever $w(F)<\frac1{2-\tau}D_w$; and, for $\tau\le1$, with any list at all whenever $w(F)<\frac{1-\tau}{2-\tau}D_w$.
+\item[(iii)] The last two bounds add up to $D_w$, and, up to the weight of single mechanisms, no decoder does better. Let a decoder that sees the events and the list be right on every $F$ with $w(F)<c$ if $L=F$, and on every $F$ with $w(F)<r$ whatever $L$ is. Then $w(F)\ge c$ or $w(P\setminus F)\ge r$ for every logical set $P$ and every $F\subseteq P$. For $w\equiv1$: if it is right on up to $C$ faults with the right list and on up to $R$ faults with any list, then $C+R\le d-1$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(i) $P=F+X$ has no events and flips the observable. The cost $w(Z)-\tau\,w(Z\cap L)$ is a sum over the elements of $Z$, and that of $X$ is not larger than that of $F$. Take away what they have in common: $X\setminus F=P\setminus F$ costs no more than $F\setminus X=F\cap P$,
+\[
+  w(P\setminus F)-\tau\,w\bigl((P\setminus F)\cap L\bigr)\;\le\;w(F\cap P)-\tau\,w(F\cap P\cap L).
+\]
+Add $w(F\cap P)$ on both sides and use $w((F+L)\cap P)=w(F\cap P)-w(F\cap P\cap L)+w((P\setminus F)\cap L)$. (ii) $w(P)\ge D_w$. With $L=F$ the second term of (i) is zero. For any list it is at most $\tau\,w(P)$, so that $(2-\tau)\,w(F\cap P)\ge(1-\tau)\,w(P)$. (iii) $F$ and $P\setminus F$ show the same events and need opposite answers. If $w(F)<c$ and $w(P\setminus F)<r$, the decoder would have to give both of them when it is shown these events and the list $F$. For $w\equiv1$ take $|P|=d$ and $|F|=C$; then $d-C>R$.
+\end{proof}
+
+On a single path with $L$ on it, (i) is also sufficient, up to ties. For $w\equiv1$ and $\tau\le1$ the decoder has $C=\lceil\frac{d}{2-\tau}\rceil-1$ and $R=\lceil\frac{(1-\tau)d}{2-\tau}\rceil-1$, which add up to $d-1$ unless $d/(2-\tau)$ is a whole number: trust can be placed anywhere on the line $C+R=d-1$ and nowhere above it. Matching without a network has $C=R=t$. Trust one is decoding with the listed mechanisms erased, the condition in (ii) is Forney's for decoding with reliabilities~\cite{forney1966generalized}, and in the language of algorithms with predictions~\cite{mitzenmacher2020algorithms,lykouris2018competitive,wei2020optimal} the three bounds in (ii) are smoothness, consistency and robustness. If the first stage never leaves more than $\varrho$ times the faults, $w(F+L)\le\varrho\,w(F)$, the pipeline with trust $\tau$ is right below $D_w/(2+\tau(\varrho-1))$, in any code; $\varrho$ belongs to the step and has to be proven or measured for it.
+
+\section{Checking needs one neighbor}
+
+A local step cannot \emph{decide} without loss unless it sees half of the code (Theorem~\ref{thm:exact}). \emph{Checking} a decision is another matter. We now take any correction $R$, a set of mechanisms with the observed events, from any decoder at all, and ask for a proof that its answer is right that can be checked one mechanism at a time. Write $\obs(e)\in\{0,1\}$ for the effect of one mechanism on the observable and $\syn(e)$ for the detectors that it triggers.
+
+\begin{theorem}[a proof that is checked locally; any code, any decoder]\label{thm:proof}
+Put $m$ bits $b(c)\in\F^m$ on every detector $c$, and for every mechanism $e$ let
+\[
+  v_e=\obs(e)\,(1,\dots,1)+\sum_{c\in\syn(e)}b(c)\in\F^m .
+\]
+Let $w(e)\ge0$. If $v_e=0$ for every $e\in R$, and $v_e$ has at most $w(e)$ ones for every other $e$, then every fault set $F$ with the events of $R$ and the other answer has $w(F\setminus R)\ge m$. In particular, with $w\equiv k$ the answer of $R$ is right for every set of fewer than $m/k$ faults.
+\end{theorem}
+\begin{proof}
+$F+R$ has no events and flips the observable. In $\sum_{e\in F+R}v_e$ every $b(c)$ appears an even number of times, so the sum is $(1,\dots,1)$. The terms with $e\in R$ vanish; the others belong to $F\setminus R$. So the $m$ ones come from $F\setminus R$, and each $e$ there brings at most $w(e)$ of them.
+\end{proof}
+
+The rule for $e$ involves only the bits on the detectors that $e$ triggers. Checking it is one round of communication between detectors that share a mechanism, and nothing in the statement depends on where the bits come from: they need not be trusted. Tests of this form are studied in distributed computing~\cite{korman2010proof,goos2016locally}, and programs that prove their own answers in algorithm engineering~\cite{mcconnell2011certifying}. Together with ``$R$ has the observed events'', which is just as local, it is a sufficient test of the answer, for every set of fewer than $m/k$ faults. The test that is usual today, ``no event is left'', is only that second half, and alone it does not protect the distance: of the $449$ and $281$ pairs of faults that the two released networks answer wrongly at $d=5$, $79$ and $96$ leave no event at all. None of them has a proof.
+
+The bits have a meaning. For $i=1,\dots,m$ let $S_i=\{e:(v_e)_i=1\}$. For every set $F$ the parity of $|F\cap S_i|$ is $\obs(F)$ plus a function of $\syn(F)$: $S_i$ is a \emph{copy} of the measured observable, equivalent to it by products of detectors. The rule says that no copy touches the correction and that no fault touches more than $k$ copies. A few faults cannot spoil them all, and a copy that neither the faults nor the correction have touched reads the right value for both.
+
+\begin{corollary}[numbers on a graph]\label{cor:numbers}
+Let every mechanism be an edge of a decoding graph whose observable is the parity of the paths between two sides $S_0$ and $S_1$, and let $w(e)\ge0$. Suppose that numbers $\varphi(c)\in[0,m]$ satisfy $\varphi=0$ on $S_0$, $\varphi=m$ on $S_1$, $\varphi(c)=\varphi(c')$ across every edge of $R$ and $|\varphi(c)-\varphi(c')|\le w(e)$ across every other edge $e$. Then a fault set with the same events and the other answer has weight at least $m$ outside $R$ \emph{on one path} between the sides. Such numbers exist if and only if every path between the sides has weight at least $m$ outside $R$.
+\end{corollary}
+\begin{proof}
+$F+R$ contains a path from $S_0$ to $S_1$. The numbers climb by $m$ along it, not on edges of $R$, and by at most $w(e)$ on an edge $e$ of $F\setminus R$. If all paths have weight at least $m$ outside $R$, let $\varphi(c)$ be the smaller of $m$ and the distance of $c$ from $S_0$ when the edges of $R$ are free; the converse is the first statement. (Whole numbers are the bits of Theorem~\ref{thm:proof} written in unary.)
+\end{proof}
+
+\paragraph{What is counted is what is promised.} Choose weights $w_e>0$ on the edges and let $D$ be the least weight of a path between the sides. A \emph{proof} of $R$ for the weights $w$ is a set of numbers with $\varphi=0$ on $S_0$, $\varphi=D$ on $S_1$, equal across the edges of $R$ and different by at most $2w_e$ across every other edge. By the corollary, an answer that has a proof is wrong only if the faults weigh at least $D/2$ \emph{on one path between the sides}. Two choices matter. With $w\equiv1$ the weight is the number of faults and $D=d$: the answer is right for every set of at most $(d-1)/2$ faults, all that a code of distance $d$ can promise, and each detector stores three bits up to $d=13$ and four up to $d=29$ (Proposition~\ref{prop:bits}). A mechanism that also triggers detectors of the other kind, such as a $Y$ error, is one edge here and counts once. With the weights of the noise the promise is about likelihood, and it is the one that matching makes: matching with the weights $w$ fails only if the faults weigh at least $D/2$ on one path. Without a correction the \emph{column numbers}, the weight of the lightest path from $S_0$, cut at $D$, satisfy the rules with room to spare: they change by at most $w_e$ along an edge, and $2w_e$ are allowed.
+
+\begin{theorem}[what the last check keeps]\label{thm:guard}
+(i) A lightest explanation of the events has a proof for the same weights. (ii) Let $A$ be a correction of any origin that explains the events. Keep its answer if it has a proof, and otherwise give the answer of a second decoder that is shown all events. If the final answer is wrong, the faults weigh at least $D/2$ on one path between the sides, or the second decoder, shown all events, is wrong. If the second decoder returns a lightest explanation for the weights of the proof, the first case is the only one.
+\end{theorem}
+\begin{proof}
+(i) Let $R$ be lightest and $P$ a path between the sides. $R+P$ has the same events, so $w(R)\le w(R+P)=w(R)-w(R\cap P)+w(P\setminus R)$, and $w(P\setminus R)\ge w(P)/2\ge D/2$. Corollary~\ref{cor:numbers} gives the numbers. (ii) An answer that is kept has a proof, and Corollary~\ref{cor:numbers} applies. The last statement is (i).
+\end{proof}
+
+With $w\equiv1$ this is the last step of the rule of the main text: no set of up to $(d-1)/2$ faults is lost that the second decoder, shown all events, would have corrected.
+
+\paragraph{What a proof says and what it does not.} (1) The promise is about every path, not about the total number of faults. In an experiment of many rounds there are many faults, and a promise about their total would be empty. (2) If an answer that has a proof is wrong, the faults weigh at least $D/2$ on one path, more than the code promises to correct. Another decoder may still have been right. (3) Both answers can have a proof. Then every explanation of the events weighs at least $D/2$ on one path: the noise broke the promise of the code in that shot, and this is known without knowing the right answer.
+
+\paragraph{The proof is found near the correction.} Let $\varphi_0$ be the column numbers: $\varphi_0=0$ on $S_0$, $D$ on $S_1$, and $|\varphi_0(c)-\varphi_0(c')|\le w_e$ along every edge. For a path $Q$ let $w(Q)$ be its weight and $u(Q)$ the weight of its edges outside $R$. No path is allowed to pass through a side. The \emph{two sweeps of $r$ rounds} are
+\begin{align*}
+  \varphi_0^{\uparrow}(c)&=\max\bigl\{\varphi_0(c),\;D-2u(Q)\;:\;Q\text{ a path from }c\text{ to }S_1\text{ with at most }r\text{ edges}\bigr\},\\
+  \varphi_r(c)&=\min\bigl\{\varphi_0^{\uparrow}(c')+2u(Q)\;:\;Q\text{ a path from }c'\text{ to }c\text{ with at most }r\text{ edges}\bigr\},
+\end{align*}
+both with the fixed values $0$ on $S_0$ and $D$ on $S_1$. Each sweep is $r$ rounds of messages between neighbors, and the number of a detector depends on the correction within $2r$ steps only, so the proof can be made while the experiment is running. Then the rules are checked. Let $d$ be the least number of edges of a path between the sides.
+
+\begin{lemma}\label{lem:dense}
+If the numbers $\varphi_r$ break a rule, some simple path with at least $\min(r+1,d)$ edges has more than half of its weight in $R$. If they satisfy the rules, so do $\varphi_{r+1},\varphi_{r+2},\dots$ If a proof exists, $\varphi_r$ is one as soon as $r$ is the number of detectors.
+\end{lemma}
+\begin{proof}
+For $r=0$ the numbers are $\varphi_0$, only an edge of $R$ can break a rule, and that edge is the path. Let $r\ge1$ and let $f=\{x,y\}$ break a rule: $\varphi_r(x)>\varphi_r(y)+2u(f)$. As $0\le\varphi_r\le D$, $x\ne S_0$ and $y\ne S_1$; as $\varphi_r(x)\le2u(f)$ for a detector $x$ next to $S_0$, $y\neq S_0$ unless $x=S_1$. Let $\varphi_r(y)=\varphi_0^\uparrow(c')+2u(Q)$ with $Q$ as short as possible, hence simple; for $y=S_0$ take $c'=S_0$ and $Q$ empty. The path $Q+f$ is simple too, since otherwise $\varphi_r(x)\le\varphi_r(y)$. We have
+\begin{equation}\label{eq:gap}
+  \varphi_0^\uparrow(c')+2u(Q+f)<\varphi_r(x)\le\varphi_0^\uparrow(x).
+\end{equation}
+Suppose first that $c'\ne S_0$ or $x\ne S_1$. Then $Q+f$ has at least $r+1$ edges: if it had at most $r$, it would give $\varphi_r(x)\le\varphi_0^\uparrow(c')+2u(Q+f)$ when $x$ is a detector, and $\varphi_0^\uparrow(c')\ge D-2u(Q+f)$ when $x=S_1$, both against~\eqref{eq:gap}. If $\varphi_0^\uparrow(x)=\varphi_0(x)$, then $2u(Q+f)<\varphi_0(x)-\varphi_0(c')\le w(Q+f)$, and $Q+f$ is the path we look for. Otherwise $\varphi_0^\uparrow(x)=D-2u(Q')$ for a path $Q'$ from $x$ to $S_1$ with at most $r$ edges, and $Q+f+Q'$ contains a simple path $Q''$ from $c'$ to $S_1$ with $\varphi_0^\uparrow(c')+2u(Q'')<D$. If $c'\ne S_0$, the definition of $\varphi_0^\uparrow(c')$ shows that $Q''$ has more than $r$ edges, and $2u(Q'')<D-\varphi_0(c')\le w(Q'')$. If $c'=S_0$, it has at least $d$ edges and $2u(Q'')<D\le w(Q'')$. Last, if $c'=S_0$ and $x=S_1$, then $Q+f$ runs from side to side, has at least $d$ edges, and $2u(Q+f)<D\le w(Q+f)$.
+
+If $\varphi_r$ satisfies the rules, then $D-2u(Q)\le\varphi_r(c)\le\varphi_0^\uparrow(c)$ for every path $Q$ from $c$ to $S_1$ of any length, so another round of the first sweep changes nothing; and $\varphi_r(c')+2u(Q)\ge\varphi_r(c)$ for every path, so another round of the second changes nothing. For the last statement let $r$ be the number of detectors. A simple path with $r+1$ edges then runs from side to side, so a broken rule leaves only the last case above: a path from side to side with $2u(Q+f)<D$. By Corollary~\ref{cor:numbers} no proof exists.
+\end{proof}
+
+\begin{lemma}[faults and what they cause rarely fill a set]\label{lem:count}
+Let the faults $F$ be independent with probability at most $p$ on a decoding graph with at most $\Delta$ edges at each detector. Let a first stage list an edge only if there is an event within $\ell$ steps of it, and let $L$ be its list. (Distances are measured between detectors, along paths that do not pass through a side; two edges are $\ell$ steps apart if some detector of one is at distance $\ell$ from some detector of the other. Edges are \emph{connected} if they share a detector; to meet at a side does not count.) For every $a\in(0,1]$ there are $p_0>0$ and a function $q(p)<1$ for $p<p_0$, $q(p)\to0$ as $p\to0$, that depend only on $\Delta$, $\ell$ and $a$, such that for $p<p_0$ the following has probability at most $N\,q(p)^m/(1-q(p))$: there is a connected set of $n\ge m$ edges that contains one of $N$ given edges and has at least $an$ edges in $F\cup L$.
+\end{lemma}
+\begin{proof}
+Each edge of $F\cup L$ has a fault within $\ell$ steps: itself, or a fault that ends at the event which let the edge be listed. Let $b$ be the largest number of edges within $\ell$ steps of an edge. One fault serves at most $b$ edges, so there are at least $an/b$ faults among the at most $bn$ edges within $\ell$ steps of the set. The probability of this is at most $\binom{bn}{\lceil an/b\rceil}p^{\lceil an/b\rceil}\le(eb^2p/a)^{an/b}$ if $eb^2p\le a$. A walk that starts at a detector of the given edge and uses every edge of the set twice visits the whole set, so there are at most $N\Delta^{2n}$ sets of $n$ edges. Sum over $n\ge m$ with $q=\Delta^2(eb^2p/a)^{a/b}$; $p_0$ is where $q=1$.
+\end{proof}
+
+That a first stage lists nothing far from an event is what a finite receptive field gives when the network does nothing where it sees no event. The constant $p_0$ of this proof is tiny, as in all arguments of this kind~\cite{dennis2002topological,fowler2012proof}.
+
+\begin{theorem}[checking is local, but for exponentially rare events]\label{thm:repair}
+Let the faults and the first stage be as in Lemma~\ref{lem:count}. Let $R$ be the list combined with a lightest explanation of what it leaves, or a lightest explanation of the raw events with the listed edges free (with an empty list: a lightest explanation of the raw events). There are $p_0>0$ and $q(p)<1$ for $p<p_0$, $q(p)\to0$ as $p\to0$, that depend only on $\Delta$, $\ell$ and the ratios $w_{\max}/w_{\min}$ of the weights used for the explanation and for the proof, such that the two sweeps of $r$ rounds fail to find a proof with probability at most $N\,q(p)^{\min(r+1,d)}/(1-q(p))$, with $N$ the number of edges.
+\end{theorem}
+\begin{proof}
+Let $F$ be the faults and $L$ the list. \emph{(i) A lightest set is made of faults and listed edges, up to a factor.} In the first case let $R=L+M$ with $M$ lightest; $F+L$ explains the same events as $M$. Split $M+(F+L)$, which has no events, into edge-disjoint simple cycles and simple paths between sides, $K_1,K_2,\dots$ Replacing $M$ by $M+K_j$ does not make it lighter, so at least half of the weight of $K_j$ lies in $F+L\subseteq F\cup L$. In the second case the same holds for $R+F$: replacing $R$ by $R+K_j$ gives $w((R\cap K_j)\setminus L)\le w((F\cap K_j)\setminus L)$, and every edge of $K_j$ that is not in $R\setminus L$ is in $F\cup L$. So in both cases at least $a|K_j|$ edges of $K_j$ are in $F\cup L$, $a=w_{\min}/(2w_{\max})\le1/2$ for the wider of the two sets of weights, and every edge of $R$ is in $F\cup L$ or in some $K_j$.
+
+\emph{(ii) A dense path sits in a dense connected set.} If the sweeps fail, take the path $Q$ of Lemma~\ref{lem:dense}, with $n\ge\min(r+1,d)$ edges. More than half of its weight is in $R$, so at least $an$ of its edges are. Let $K$ be the union of $Q$ and of the $K_j$ that share an edge with it; it is connected through detectors. Let $x$ be the total number of edges of those $K_j$. Either at least $an/2$ edges of $Q$ are in $F\cup L$, or $x\ge an/2$. In the first case, if also $x<an/2$, then $|K|<5n/4$ and at least $an/2\ge2a|K|/5$ edges of $K$ are in $F\cup L$. If $x\ge an/2$, then $|K|\le n+x\le5x/(2a)$ and at least $ax\ge2a^2|K|/5$ edges of $K$ are in $F\cup L$. So $K$ always has at least $a'|K|$ edges in $F\cup L$, with $a'=2a^2/5$.
+
+\emph{(iii) Counting.} So $K$ is a connected set of at least $n\ge\min(r+1,d)$ edges, a share of at least $a'$ of them in $F\cup L$. Apply Lemma~\ref{lem:count}.
+\end{proof}
+
+For $r\ge d$ the theorem says that a proof fails to exist with a probability exponentially small in the distance. For $r$ of the order of $\log(N/\varepsilon)$ it says that a step of that range finds the proof except with probability $\varepsilon$, and it knows when it has not. This holds as long as $r$ is not more than $d$: the bound cannot be brought below about $N\,q^d$ in this way, and in a long computation at fixed distance some round without a proof is to be expected (Theorem~\ref{thm:complete} says what to do there). So deciding and checking part ways. To \emph{decide} without loss a local step needs a view of half of the code (Theorem~\ref{thm:exact}); to \emph{check} an answer it needs one neighbor, and to find the proof, below some noise, a range that grows only with the logarithm of the volume.
+
+How short can the labels be? For the promise of $t$ faults the numbers above cannot be improved by more than one label when there is only one path. The argument, two accepted labellings that are cut and glued, is the usual one for proofs between neighbors~\cite{korman2010proof,goos2016locally}.
+
+\begin{proposition}[how much has to be written]\label{prop:bits}
+Let all weights be $1$, let $d$ be odd and $t=\frac{d-1}2$. (i) $R$ has a proof if and only if there are whole numbers $\psi(c)$ on the detectors, from $0$ on $S_0$ to $t+1$ on $S_1$, that are equal across the edges of $R$ and differ by at most one across all others. So $t+2$ labels are enough: three bits on a detector up to $d=13$, four up to $d=29$. (ii) Let $C$ be the set of detectors at distance $t$ from $S_0$; if the graph is a single path, this is one detector. Consider any check that looks, for every edge, at the labels at its two ends, at its place and at whether it belongs to $R$. If it accepts every lightest explanation with some labels, and with no labels a correction whose answer $t$ faults can make wrong, then the labels on $C$, taken together, have at least $t+1$ different values.
+\end{proposition}
+\begin{proof}
+(i) is Corollary~\ref{cor:numbers} with $m=t+1$ and $w\equiv1$: the numbers of its proof are whole, and the number of edges of a path outside $R$ is at least $\frac d2$ if and only if it is at least $t+1$. (ii) An edge \emph{passes} level $k$, $1\le k\le d$, if it joins $S_0$ or a detector at distance less than $k$ from $S_0$ with $S_1$ or a detector at distance $k$ or more. No edge passes two levels, and a shortest path $P$ between the sides passes each of them once; number its edges in this order. For $i=0,\dots,t$ let $R_i$ consist of the first $i$ and the last $t-i$ edges of $P$. Whether a level is passed an odd or an even number of times follows from the events and the answer. So an explanation of the events of $R_i$ with its answer has an edge on each of the $t$ levels of $R_i$, and one with the other answer on each of the $d-t>t$ others: $R_i$ is lightest, and it is accepted with some labels. Suppose that these agree on $C$ for $R_i$ and $R_j$, $i>j$. Give the detectors up to distance $t$ the labels of $R_i$ and the others those of $R_j$. No edge joins a detector nearer than $C$ with one beyond it, edge $t+1$ of $P$ belongs to neither set, and so every edge sees what it saw in one of the two cases. These labels are accepted for the set of the first $i$ and the last $t-j$ edges of $P$. It has more than $t$ edges, and the rest of $P$, with at most $t$ edges, shows the same events and has the other answer: a contradiction.
+\end{proof}
+
+If a detector may compare the labels of all its neighbors at once, the same holds for the labels at the distances $t$ and $t+1$ together.
+
+\section{A doubt has a place}
+
+Let a fast decoder have decided, and let a strong one be available, but only for a few rounds. Which rounds should it be given?
+
+\begin{proposition}[a doubt has a place]\label{prop:place}
+Divide the edges at one side into classes, for instance by rounds, and let $N_t$ be the number of edges of class $t$. Every path between the sides ends in one class.
+\begin{enumerate}
+\item[(i)] For a lightest explanation $R$ of the events let $\delta_t$ be the least value of $w(P\setminus R)-w(P\cap R)$ over the paths $P$ between the sides that end in class $t$. Then $\delta_t\ge0$, and the least $\delta_t$ is the difference between the weights of the lightest explanations with the two answers. If $F+R$ contains a path between the sides that ends in class $t$, the faults weigh at least $\frac12(D+\delta_t)$ on it.
+\item[(ii)] For any explanation $A$ let $\rho_t$ be the least value of $w(P\setminus A)$ over the same paths. If $F+A$ contains a path between the sides that ends in class $t$, the faults weigh at least $\rho_t$ on it.
+\item[(iii)] Let the faults be independent with probability at most $p$ on a decoding graph with at most $\Delta$ edges at each detector and weights between $w_{\min}$ and $w_{\max}$, let $d$ be the least number of edges of a path between the sides and $\kappa=w_{\max}/w_{\min}$, let $0\le\gamma<1$ and $q=2\Delta^2p^{(1-\gamma)/(3\kappa)}<1$. Then $\delta_t<\gamma D$ with probability at most $N_t\,q^d/(1-q)$.
+\item[(iv)] Let a first stage list $L$ under the conditions of Lemma~\ref{lem:count}, let $R$ be a lightest explanation of the events that it leaves, and $A=L+R$. There are $p_0>0$ and a function $q(p)<1$ for $p<p_0$, $q(p)\to0$ as $p\to0$, that depend only on $\Delta$, $\ell$, $\kappa$ and $\gamma$, such that for $p<p_0$ the probability that $\delta_t<\gamma D$ for the events that are left, or $\rho_t<D/2$ for $A$, is at most $N_t\,q(p)^d/(1-q(p))$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(i) $R+P$ explains the events, has the other answer and weighs $w(R)+w(P\setminus R)-w(P\cap R)$. So $\delta_t\ge0$, and no $\delta_t$ is smaller than the difference in question. Let $X$ be a lightest explanation with the other answer. $X+R$ contains a path $P$ between the sides. $X+P$ has the answer of $R$, so $w(R)\le w(X+P)=w(X)-w(P\setminus R)+w(P\cap R)$, because on $P$ each edge is in one of $X$ and $R$. For the class $t$ in which $P$ ends, $\delta_t\le w(X)-w(R)$. If $P\subseteq F+R$, then $P\cap F=P\setminus R$ weighs $\frac12\bigl(w(P)+w(P\setminus R)-w(P\cap R)\bigr)$. (ii) $P\setminus A\subseteq F$.
+
+(iii) Let $P$ attain $\delta_t<\gamma D$. Edges are connected if they share a detector; to meet at a side does not count. In each connected component of $F+R$ there is no event, so $R$ weighs there at most as much as $F$. Let $K$ be the union of the components that contain an edge of $(P\cap R)\setminus F$, and $U=P\cup K$. $U$ is connected. Put $k=w(K\cap F)$ and $a=w(P\cap R\cap F)$. Then $w(K\cap R)\le k$, and $w((P\cap R)\setminus F)\le k$. The edges of $P\cap R\cap F$ are not in $K$, and all other edges of $P$ outside $K$ are in $P\setminus R$, which weighs $\delta_t+w(P\cap R)\le\delta_t+a+k$. Hence
+\[
+  w(U)\;\le\;2k+a+(\delta_t+a+k)\;\le\;3(a+k)+\delta_t\;\le\;3\,w(U\cap F)+\delta_t .
+\]
+As $\delta_t<\gamma D\le\gamma w(U)$, more than the share $(1-\gamma)/3$ of the weight of $U$ is in $F$. $U$ has $n\ge d$ edges, so at least $(1-\gamma)n/(3\kappa)$ of them are faults. A walk that starts at an edge of class $t$ and uses every edge of $U$ twice has at most $N_t\Delta^{2n}$ forms; there are at most $2^n$ choices of the faults in $U$, each with probability at most $p^{(1-\gamma)n/(3\kappa)}$. Sum over $n\ge d$.
+
+(iv) Put $F'=F+L$. $F'$ and $R$ explain the events that are left. If $\delta_t<\gamma D$, (iii) gives a connected set $U$ of $n\ge d$ edges with at least $(1-\gamma)n/(3\kappa)$ edges in $F'\subseteq F\cup L$. If $w(P\setminus A)<D/2$ for a path $P$ that ends in class $t$, then more than half of its weight is in $L\cup R$. With $K$ and $U=P\cup K$ as in (iii), but for $F'$ in place of $F$, and $g=w\bigl((F'\cup L)\cap U\bigr)$, the edges of $P$ in $L$ weigh at most $g$, those in $R\cap F'$ at most $g$, those in $R\setminus F'$ at most $w(K\cap F')\le g$, so $w(P)\le6g$ and $w(U)\le8g$. In both cases $U$ is a connected set of at least $d$ edges that contains an edge of class $t$, and a fixed share of its edges is in $F\cup L$. Apply Lemma~\ref{lem:count}.
+\end{proof}
+
+For $\delta_t=0$ the share of one third in the proof of (iii) is attained: let $R$ be half of a lightest path, and let the faults form a detour of the same weight around it.
+
+\begin{corollary}[what may stand]\label{cor:stand}
+Let $A=L+R$ as in (iv), with any list $L$, and let $0\le G$. If $\delta_t\ge G$ and $\rho_t\ge D/2$ for every class $t$, the answer of $A$ is wrong only if on one path between the sides the faults weigh at least $D/2$ and the mistakes $F+L$ of the first stage weigh at least $\frac12(D+G)$.
+\end{corollary}
+\begin{proof}
+If the answer of $A$ is wrong, $F+A=(F+L)+R$ contains a path between the sides. Let it end in class $t$. By (ii) the faults weigh at least $\rho_t$ on it. $F+L$ and $R$ both explain what is left, so (i) applies to $F+L$ in the place of $F$.
+\end{proof}
+
+So the strong decoder needs new events only from the rounds in which one of the two signs of doubt appears, and from some rounds around them. If $z$ rounds are added on both sides, the expected share of the rounds in these zones is at most $2z+1$ times the probability in (iv): below some noise it falls exponentially with the distance, however long the experiment. From the other rounds it gets what the first stage has left, a share of the events that depends on the noise and not on the length. For the rounds that are decided again there is no promise in advance, but there is one afterwards, if the final correction has a proof (Theorems~\ref{thm:guard} and~\ref{thm:complete}). Both signs are needed. $\delta_t$ is calculated from the events that are left, and a wrong correction that leaves no event does not disturb it; $\rho_t$ sees the correction, but it does not see that two explanations are nearly equally likely. All $\rho_t$ come from one search for shortest paths from each side, in which the edges of $A$ cost nothing; $\delta_t$ takes one matching for each class, in which the edges of the other classes at this side are kept as they are in $R$. That a confidence can be calculated window by window, and can call a stronger decoder, is the idea of decoder switching~\cite{toshio2025decoder}, and a shortest path in which corrected regions are free has been used as a confidence before~\cite{meister2024efficient}. What is added here is that with these two numbers no wrong answer below the weights of Corollary~\ref{cor:stand} is overlooked, and that marks are rare.
+
+\paragraph{The last check in a long computation.} Theorem~\ref{thm:guard} gives the whole experiment to the second decoder if the check fails. The longer the experiment, the more often it fails somewhere. But it says where it fails, and so it can be repeated there. A \emph{zone} of half-width $z$ around a round consists of this round and the $z$ rounds before and after it. For given zones let $L'$ be the part of the list that is kept: any part of $L$ without an edge that has an end in a zone. Let $R'$ be a lightest explanation of the events that $L'$ leaves; these are all events in the zones and leftovers elsewhere. Put $A=L'+R'$, and let $\bar\rho_t$ be the least weight outside $A$ of a path between the sides through a detector of round $t$. The check asks for $\bar\rho_t\ge D/2$ in every round. Every round in which this fails gets a zone of half-width $z_0\ge1$, or one twice as wide as the one that it has, and all is repeated.
+
+\begin{theorem}[the last check can stay local]\label{thm:complete}
+Let the second decoder return lightest explanations for the weights of the check.
+\begin{enumerate}
+\item[(i)] The repetition ends, and then the answer is wrong only if the faults weigh at least $D/2$ on one path between the sides.
+\item[(ii)] Let the faults, the graph and the first stage be as in Proposition~\ref{prop:place}(iv), let every edge join detectors of one round or of two neighboring rounds, and let at most $N$ edges have an end in any one round. There are $p_0>0$ and a function $q(p)<1$ for $p<p_0$, $q(p)\to0$ as $p\to0$, that depend only on $\Delta$, $\ell$ and $\kappa$, such that for $p<p_0$ the zones that the check adds cover in expectation at most the share
+\[
+  \frac{6\,(d+z_0+1)}{(1-q)^3}\,N\,q^d
+\]
+of the rounds, however many rounds there are. This holds whether or not some rounds had zones of half-width $z_0$ from the start.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(i) With each repetition a zone grows. A zone that covers all rounds leaves $L'=\emptyset$; then $R'$ is a lightest explanation of all events, and the check passes by Theorem~\ref{thm:guard}(i). So it passes at the latest then. When it passes, every path between the sides weighs at least $D/2$ outside $A$, because every such path has a detector in some round, and Corollary~\ref{cor:numbers} applies.
+
+(ii) Let the check fail in round $t$ for some zones, and let $P$ be a path between the sides through a detector of round $t$ with $w(P\setminus A)<D/2$. \emph{First}, let $t$ have a zone of half-width $z$. Then $P$ has more than $z$ edges. For otherwise all its edges have their ends in the zone, no edge of $P$ is in $L'$, and $w(P\setminus R')<D/2\le w(P)/2$, so that $R'+P$ would be a lighter explanation of the same events than $R'$. \emph{Second}, whatever the zones are, $P$ lies in a dense connected set. $F'=F+L'$ and $R'$ explain the same events, and with $K$ the union of the components of $F'+R'$ that contain an edge of $(P\cap R')\setminus F'$, $U=P\cup K$ and $g=w\bigl((F'\cup L')\cap U\bigr)$, the count in the proof of Proposition~\ref{prop:place}(iv) gives $w(P)\le6g$ and $w(U)\le8g$. So at least the share $1/(8\kappa)$ of the edges of $U$ is in $F'\cup L'\subseteq F\cup L$. This holds for every choice of $L'$ at once. By Lemma~\ref{lem:count}, with $q$ for $a=1/(8\kappa)$, the check ever fails in round $t$ with probability at most $Nq^d/(1-q)$, and it ever fails there while the zone of $t$ has half-width $z$ with probability at most $Nq^{\max(d,z)}/(1-q)$. The first zone of $t$ has $2z_0+1$ rounds, and each step from half-width $z$ to $2z$ adds $2z$ rounds. So the zone that the check gives to round $t$ has in expectation at most
+\[
+  \frac{N}{1-q}\Bigl[(2z_0+1)\,q^d+\sum_{k\ge0}2^{k+1}z_0\,q^{\max(d,\,2^kz_0)}\Bigr]
+\]
+rounds. The terms with $2^kz_0\le d$ add up to at most $4d\,q^d$, the others to at most $\sum_{n>d}2n\,q^n\le\frac{2(d+1)}{(1-q)^2}\,q^d$. The sum of all this is at most the stated share, and adding over the rounds and dividing by their number does not change it.
+\end{proof}
+
+With such a check the promise of Theorem~\ref{thm:guard} and the small share hold together in a computation of any length. The theorem needs one kind of weights. In the tests of the main text the second decoder is correlated matching, and the check counts faults. Then a zone may end without a sufficient margin because the second decoder's own correction leaves none, and widening it further does not help; Sec.~\ref{ssec:doubts} says how often this happens. (One search from each side finds the least weight over walks, which may use an edge twice. It is not larger than $\bar\rho_t$, so it can only widen more zones, and the theorem holds for it with other constants.)
+
+\section{At fixed noise a proof is not enough}
+
+A proof is a promise about faults on one path, and a path may be long. At fixed noise and large distance almost every shot has a path between the sides with more than $D/2$ faults on it, and then a margin of $D/2$ says little. This is why the margin $\rho_t$ alone is not a sufficient sign of doubt.
+
+\begin{theorem}[a proof alone is not enough at fixed noise]\label{thm:alone}
+Take the cubic decoding graph: detectors $(c,r,t)$ with $1\le c\le d-1$ and $1\le r,t\le d$, an edge between any two that differ by one in one coordinate, an edge from every $(1,r,t)$ to $S_0$ and from every $(d-1,r,t)$ to $S_1$; every edge is a fault with probability $p$, independently, and $w\equiv1$. For every $\theta<1$ there is a $p_\theta>0$ such that for each fixed $p\in(0,p_\theta)$ the probability that \emph{both} answers have an explanation $R$ with at least $\theta d$ edges outside $R$ on every path between the sides tends to one as $d\to\infty$. For $\theta=\frac12$: both answers have a proof, and an adversary who gives only answers with a proof is wrong in almost every shot.
+\end{theorem}
+\begin{proof}
+Put $\alpha=1-\theta$ and $L=50\ln d$. Paths are simple and do not pass through a side. A detector $x$ is \emph{good} for a set $F'$ of faults if every path of $n$ edges, $1\le n<L$, that starts at $x$ has at most $\alpha n$ edges in $F'$; in particular no edge at a good detector is in $F'$. Otherwise it is \emph{bad}. Fewer faults make fewer bad detectors. The detectors with the same $c$ form a \emph{plane}, a square; $*$-connected sets in it may use diagonal steps.
+
+\emph{(i) Bad detectors are rare and lie in small clusters.} Let $a$ belong to a $*$-connected set $X$ of bad detectors of a plane, of width at least $m$ (the width is the larger of the two extensions, in detectors). For $x\in X$ let $\pi_x$ be a path from $x$ of $n_x$ edges with more than $\alpha n_x$ faults. Go through $X$ in the order of decreasing $n_x$ and keep $x$ if $\pi_x$ has no detector in common with the paths of the detectors kept before. Every $x\in X$ is within $2n_{x'}$ of some kept $x'$, so the squares of half-width $2n_{x'}$ around the kept detectors cover $X$, and among them there is a chain $x_1,x_2,\dots$ of different ones, the first containing $a$, each touching the next, with $\sum(4n_{x_i}+1)\ge m/2$. Given $a$ there are at most $\prod_i C n_{x_i}^{4}6^{n_{x_i}}$ such chains with their paths for given lengths. The paths have no edge in common, so that they all have their faults with probability at most $\prod_i2^{n_{x_i}}p^{\alpha n_{x_i}}$. Summing over the lengths, the probability of such a set at $a$ is at most $(C'p^{\alpha})^{m/10}$ for $m\ge1$ and $p$ small, with $C'$ depending on $\alpha$ only. In the same way a path of $n$ edges with more than $\alpha n$ faults starts with a given edge with probability at most $(12p^\alpha)^{n}$. From now on $p$ is so small that both bases are below $e^{-1}$. There are fewer than $d^3$ detectors and $6d^3$ first edges, so with probability at least $1-O(1/d)$ no plane has a $*$-connected set of bad detectors of width at least $L$, and no path of $n\ge L$ edges has more than $\alpha n$ faults.
+
+\emph{(ii) Gates.} Let $e$ be an edge between column $j$ and column $j+1$ (columns $0$ and $d$ are the sides). Call $e$ a \emph{gate} if it is a fault and none of its ends that are detectors belongs to, or is cut off from the rest of its plane by, a $*$-connected set of width less than $L$ of detectors that are bad for $F\setminus\{e\}$. (The complement of such a set in the plane has one large component, for $d$ large, and an end is cut off if it lies in another one.) A set that cuts $x$ off crosses the row of $x$, on the side where the border is farther, at some distance $s<L$, and also reaches the column of $x$ or passes it, because a full column belongs to the large component; so its width is more than $s$. By (i), summed over $s$, the second condition fails with a probability that tends to zero with $p$; it does not depend on whether $e$ is a fault. So $e$ is a gate with probability at least $p/2$ for $p$ small. Whether it is one is decided by the faults within $3L$ of $e$, and between the columns $j$ and $j+1$ there are at least $c\,(d/\ln d)^2$ edges at mutual distance more than $6L$. So the probability that some $j=0,\dots,d-1$ has no gate is at most $d\,(1-p/2)^{c(d/\ln d)^2}\to0$. Choose a gate $e_j$ for every $j$ and put $F^*=F\setminus\{e_0,\dots,e_{d-1}\}$.
+
+\emph{(iii) A wrong answer with a proof.} In plane $j$ the right end of $e_{j-1}$ and the left end of $e_j$ are not cut off by bad sets for $F^*$, and all $*$-connected bad sets have width below $L$; in a rectangle of the square lattice, two good detectors that no $*$-connected bad set separates are joined by a path of good ones. Let $T_j$ be such a path in plane $j$, all of whose detectors are good for $F^*$. Then $P=e_0T_1e_1T_2\cdots T_{d-1}e_{d-1}$ is a path from $S_0$ to $S_1$, no edge of $T=\bigcup T_j$ is a fault, and $R=F+P=F^*\sqcup T$ has the events of $F$ and the other answer. Let $Q$ be any path between the sides. Cut out its edges in $T$; what remains are pieces of $n_1,n_2,\dots$ edges that begin and end at detectors of $T$ or at the sides. The edges of $T$ stay in their plane, so $\sum n_i\ge d$. A piece that has an end in $T$ starts, in one of its two directions, at a detector that is good for $F^*$, so at most $\alpha n_i$ of its edges are in $F^*$: by the definition if $n_i<L$, and by (i) if not. If $Q$ does not meet $T$ there is one piece, with $n_1\ge d\ge L$ edges, and the same holds by (i). So $Q$ has at least $(1-\alpha)\sum n_i\ge\theta d$ edges outside $R$. For the right answer take $R=F$; the same count applies.
+\end{proof}
+
+The construction uses one real fault for every column and moves sideways for free, because the numbers of a proof count only the advance from side to side. A proof needs less: two units are allowed on an edge, so that real faults on half of the boundaries between columns are enough. If $\mu$ is the expected number of faults that cross one such boundary, this suggests, for the share of shots in which both answers have a proof, the estimate
+\[
+  \Pr\bigl(\mathrm{Bin}(d,\,1-e^{-\mu})\ge d/2\bigr),
+\]
+which passes one half where $\mu=\ln2$; and $\mu$ grows like $p$ times the area of the boundary, the distance times the number of rounds. The estimate is not a theorem; samples have to decide how good it is.
+
+The adversary of Theorem~\ref{thm:alone} brings the witness. It is different if the checker takes the lightest one.
+
+\section{Which statements are about which objects}
+
+\begin{center}
+\begin{tabular}{p{5.2cm}p{9.3cm}}
+\toprule
+Theorem~\ref{thm:general}, Lemma~\ref{lem:twins}, Prop.~\ref{prop:list} & any code, any circuit, any independent fault mechanisms, any second decoder \\
+Corollaries~\ref{cor:half} and~\ref{cor:own} & every lightest logical path whose isolated fault $j$ the step clears; faults anywhere else are not needed \\
+Theorems~\ref{thm:exact}, \ref{thm:price} and~\ref{thm:attained} & one path; faults and corrections on it only, all weights one; the ``if'' part of Theorem~\ref{thm:exact} is not claimed for a whole circuit \\
+Theorem~\ref{thm:trust} & any code, any circuit, any list, any weights; the second decoder has to be exact \\
+Theorem~\ref{thm:proof} & any code, any circuit, mechanisms with any number of detectors, any correction from any decoder \\
+Corollary~\ref{cor:numbers}, Theorem~\ref{thm:guard}, Lemma~\ref{lem:dense} & decoding graphs with two sides, any weights, any correction, any decoder \\
+Prop.~\ref{prop:bits} & decoding graphs with two sides, equal weights, odd distance; (ii) any labels and any check of single edges \\
+Lemma~\ref{lem:count}, Theorem~\ref{thm:repair} & decoding graphs of bounded degree, independent faults, first stages of finite range that list nothing where there is no event; in the theorem the correction is completed by a lightest explanation \\
+Prop.~\ref{prop:place}, Corollary~\ref{cor:stand} & decoding graphs with two sides, any weights; (iii) independent faults, (iv) as Lemma~\ref{lem:count} \\
+Theorem~\ref{thm:complete} & as Proposition~\ref{prop:place}; the second decoder returns a lightest explanation for the weights of the check \\
+Theorem~\ref{thm:alone} & the cubic graph with $d$ rounds and $w\equiv1$; a statement about large distance and weak noise \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{What escapes.} (1) First stages that hand over all the events whenever they are not sure of the whole syndrome: their decisions are not local. (2) First stages that hand over the list, or anything equivalent, such as the state of an exact matching that may still undo the pairs~\cite{fu2026beyond} (then nothing is committed). (3) First stages that do not clear isolated faults: they do not relieve the second decoder. (4) Averages at a given noise: the theorem says which error rate can not be avoided as $p\to0$, not how large it is at a given $p$; that is measured.

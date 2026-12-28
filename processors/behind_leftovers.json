@@ -1,0 +1,523 @@
+{
+ "processor": {
+  "fast d7 c13": {
+   "shots": 100000,
+   "all events: correlated against plain": {
+    "errors": 2380,
+    "against": 4131,
+    "worse": 854,
+    "better": 2605,
+    "ratio": [
+     0.5761316872427984,
+     0.5482270643747627,
+     0.6040363101108341
+    ]
+   },
+   "leftovers: correlated against plain": {
+    "errors": 3621,
+    "against": 3639,
+    "worse": 93,
+    "better": 111,
+    "ratio": [
+     0.9950535861500412,
+     0.9873607036438891,
+     1.0027464686561935
+    ]
+   },
+   "either way wrong on the leftovers": 3528,
+   "leftovers with correlated against all events with plain": {
+    "errors": 3621,
+    "against": 4131,
+    "worse": 2017,
+    "better": 2527,
+    "ratio": [
+     0.8765432098765432,
+     0.844560148040812,
+     0.9085262717122744
+    ]
+   }
+  },
+  "fast d7 c10": {
+   "shots": 100000,
+   "all events: correlated against plain": {
+    "errors": 1667,
+    "against": 2986,
+    "worse": 592,
+    "better": 1911,
+    "ratio": [
+     0.558271935699933,
+     0.5254324238544622,
+     0.5911114475454039
+    ]
+   },
+   "leftovers: correlated against plain": {
+    "errors": 2745,
+    "against": 2769,
+    "worse": 61,
+    "better": 85,
+    "ratio": [
+     0.991332611050921,
+     0.9827797868875965,
+     0.9998854352142454
+    ]
+   },
+   "either way wrong on the leftovers": 2684,
+   "leftovers with correlated against all events with plain": {
+    "errors": 2745,
+    "against": 2986,
+    "worse": 1539,
+    "better": 1780,
+    "ratio": [
+     0.9192900200937709,
+     0.8814745159908443,
+     0.9571055241966976
+    ]
+   }
+  },
+  "fast d7 c30": {
+   "shots": 100000,
+   "all events: correlated against plain": {
+    "errors": 6586,
+    "against": 11327,
+    "worse": 2563,
+    "better": 7304,
+    "ratio": [
+     0.5814425708484153,
+     0.5642542387981478,
+     0.5986309028986828
+    ]
+   },
+   "leftovers: correlated against plain": {
+    "errors": 9803,
+    "against": 9846,
+    "worse": 280,
+    "better": 323,
+    "ratio": [
+     0.9956327442616291,
+     0.9907444775240087,
+     1.0005210109992495
+    ]
+   },
+   "either way wrong on the leftovers": 9523,
+   "leftovers with correlated against all events with plain": {
+    "errors": 9803,
+    "against": 11327,
+    "worse": 5330,
+    "better": 6854,
+    "ratio": [
+     0.8654542244195286,
+     0.8463541035303036,
+     0.8845543453087535
+    ]
+   }
+  },
+  "fast d3 c13": {
+   "shots": 900000,
+   "all events: correlated against plain": {
+    "errors": 79890,
+    "against": 94485,
+    "worse": 17878,
+    "better": 32473,
+    "ratio": [
+     0.8455310366724877,
+     0.8408762770959455,
+     0.85018579624903
+    ]
+   },
+   "leftovers: correlated against plain": {
+    "errors": 81550,
+    "against": 81538,
+    "worse": 219,
+    "better": 207,
+    "ratio": [
+     1.000147170644362,
+     0.9996510345583227,
+     1.0006433067304015
+    ]
+   },
+   "either way wrong on the leftovers": 81331,
+   "leftovers with correlated against all events with plain": {
+    "errors": 81550,
+    "against": 94485,
+    "worse": 23464,
+    "better": 36399,
+    "ratio": [
+     0.8630999629570831,
+     0.8580245376282883,
+     0.8681753882858779
+    ]
+   }
+  },
+  "fast d5 c13": {
+   "shots": 400000,
+   "all events: correlated against plain": {
+    "errors": 18393,
+    "against": 26807,
+    "worse": 5898,
+    "better": 14312,
+    "ratio": [
+     0.6861267579363599,
+     0.6757325592592465,
+     0.6965209566134734
+    ]
+   },
+   "leftovers: correlated against plain": {
+    "errors": 22085,
+    "against": 22089,
+    "worse": 267,
+    "better": 271,
+    "ratio": [
+     0.9998189143917787,
+     0.9977607922070445,
+     1.0018770365765128
+    ]
+   },
+   "either way wrong on the leftovers": 21818,
+   "leftovers with correlated against all events with plain": {
+    "errors": 22085,
+    "against": 26807,
+    "worse": 9414,
+    "better": 14136,
+    "ratio": [
+     0.8238519789607193,
+     0.8126317088311573,
+     0.8350722490902812
+    ]
+   }
+  },
+  "fast d7 c50": {
+   "shots": 40000,
+   "all events: correlated against plain": {
+    "errors": 3804,
+    "against": 6408,
+    "worse": 1548,
+    "better": 4152,
+    "ratio": [
+     0.5936329588014981,
+     0.5705404564713941,
+     0.6167254611316022
+    ]
+   },
+   "leftovers: correlated against plain": {
+    "errors": 5615,
+    "against": 5631,
+    "worse": 182,
+    "better": 198,
+    "ratio": [
+     0.9971585863967324,
+     0.9903733912570323,
+     1.0039437815364325
+    ]
+   },
+   "either way wrong on the leftovers": 5433,
+   "leftovers with correlated against all events with plain": {
+    "errors": 5615,
+    "against": 6408,
+    "worse": 3056,
+    "better": 3849,
+    "ratio": [
+     0.8762484394506866,
+     0.850831959098213,
+     0.9016649198031603
+    ]
+   }
+  },
+  "accurate d3 c13": {
+   "shots": 360000,
+   "all events: correlated against plain": {
+    "errors": 31767,
+    "against": 37611,
+    "worse": 7064,
+    "better": 12908,
+    "ratio": [
+     0.8446199250219351,
+     0.8372552774410078,
+     0.8519845726028623
+    ]
+   },
+   "leftovers: correlated against plain": {
+    "errors": 32163,
+    "against": 32157,
+    "worse": 72,
+    "better": 66,
+    "ratio": [
+     1.0001865845694562,
+     0.9994705729189924,
+     1.0009025962199198
+    ]
+   },
+   "either way wrong on the leftovers": 32091,
+   "leftovers with correlated against all events with plain": {
+    "errors": 32163,
+    "against": 37611,
+    "worse": 9515,
+    "better": 14963,
+    "ratio": [
+     0.8551487596713727,
+     0.846995539767886,
+     0.8633019795748594
+    ]
+   }
+  },
+  "accurate d7 c13": {
+   "shots": 100000,
+   "all events: correlated against plain": {
+    "errors": 2380,
+    "against": 4131,
+    "worse": 854,
+    "better": 2605,
+    "ratio": [
+     0.5761316872427984,
+     0.5482270643747627,
+     0.6040363101108341
+    ]
+   },
+   "leftovers: correlated against plain": {
+    "errors": 2911,
+    "against": 2935,
+    "worse": 34,
+    "better": 58,
+    "ratio": [
+     0.9918228279386712,
+     0.9854174924799366,
+     0.9982281633974057
+    ]
+   },
+   "either way wrong on the leftovers": 2877,
+   "leftovers with correlated against all events with plain": {
+    "errors": 2911,
+    "against": 4131,
+    "worse": 1474,
+    "better": 2694,
+    "ratio": [
+     0.7046719922536916,
+     0.6740407414306704,
+     0.7353032430767128
+    ]
+   }
+  },
+  "accurate d7 c10": {
+   "shots": 100000,
+   "all events: correlated against plain": {
+    "errors": 1667,
+    "against": 2986,
+    "worse": 592,
+    "better": 1911,
+    "ratio": [
+     0.558271935699933,
+     0.5254324238544622,
+     0.5911114475454039
+    ]
+   },
+   "leftovers: correlated against plain": {
+    "errors": 2156,
+    "against": 2166,
+    "worse": 31,
+    "better": 41,
+    "ratio": [
+     0.9953831948291783,
+     0.9877049162079836,
+     1.0030614734503729
+    ]
+   },
+   "either way wrong on the leftovers": 2125,
+   "leftovers with correlated against all events with plain": {
+    "errors": 2156,
+    "against": 2986,
+    "worse": 1105,
+    "better": 1935,
+    "ratio": [
+     0.7220361687876758,
+     0.6858449624191604,
+     0.7582273751561913
+    ]
+   }
+  },
+  "accurate d7 c30": {
+   "shots": 100000,
+   "all events: correlated against plain": {
+    "errors": 6586,
+    "against": 11327,
+    "worse": 2563,
+    "better": 7304,
+    "ratio": [
+     0.5814425708484153,
+     0.5642542387981478,
+     0.5986309028986828
+    ]
+   },
+   "leftovers: correlated against plain": {
+    "errors": 7922,
+    "against": 7949,
+    "worse": 133,
+    "better": 160,
+    "ratio": [
+     0.9966033463328721,
+     0.9923827153319282,
+     1.000823977333816
+    ]
+   },
+   "either way wrong on the leftovers": 7789,
+   "leftovers with correlated against all events with plain": {
+    "errors": 7922,
+    "against": 11327,
+    "worse": 4021,
+    "better": 7426,
+    "ratio": [
+     0.6993908360554427,
+     0.680877400773113,
+     0.7179042713377725
+    ]
+   }
+  },
+  "accurate d5 c13": {
+   "shots": 400000,
+   "all events: correlated against plain": {
+    "errors": 18393,
+    "against": 26807,
+    "worse": 5898,
+    "better": 14312,
+    "ratio": [
+     0.6861267579363599,
+     0.6757325592592465,
+     0.6965209566134734
+    ]
+   },
+   "leftovers: correlated against plain": {
+    "errors": 18757,
+    "against": 18755,
+    "worse": 133,
+    "better": 131,
+    "ratio": [
+     1.0001066382298054,
+     0.9984086254040964,
+     1.0018046510555145
+    ]
+   },
+   "either way wrong on the leftovers": 18624,
+   "leftovers with correlated against all events with plain": {
+    "errors": 18757,
+    "against": 26807,
+    "worse": 7252,
+    "better": 15302,
+    "ratio": [
+     0.6997053008542545,
+     0.6887248633351872,
+     0.7106857383733218
+    ]
+   }
+  },
+  "accurate d7 c50": {
+   "shots": 40000,
+   "all events: correlated against plain": {
+    "errors": 3804,
+    "against": 6408,
+    "worse": 1548,
+    "better": 4152,
+    "ratio": [
+     0.5936329588014981,
+     0.5705404564713941,
+     0.6167254611316022
+    ]
+   },
+   "leftovers: correlated against plain": {
+    "errors": 4629,
+    "against": 4627,
+    "worse": 92,
+    "better": 90,
+    "ratio": [
+     1.0004322455154528,
+     0.9947175609198327,
+     1.006146930111073
+    ]
+   },
+   "either way wrong on the leftovers": 4537,
+   "leftovers with correlated against all events with plain": {
+    "errors": 4629,
+    "against": 6408,
+    "worse": 2331,
+    "better": 4110,
+    "ratio": [
+     0.7223782771535581,
+     0.697830610458566,
+     0.7469259438485502
+    ]
+   }
+  },
+  "fast pooled": {
+   "shots": 740000,
+   "all events: correlated against plain": {
+    "errors": 32830,
+    "against": 51659,
+    "worse": 11455,
+    "better": 30284,
+    "ratio": [
+     0.6355136568652122,
+     0.6277622399505434,
+     0.6432650737798811
+    ]
+   },
+   "leftovers: correlated against plain": {
+    "errors": 43869,
+    "against": 43974,
+    "worse": 883,
+    "better": 988,
+    "ratio": [
+     0.9976122254059216,
+     0.9956842699614495,
+     0.9995401808503938
+    ]
+   },
+   "either way wrong on the leftovers": 42986,
+   "leftovers with correlated against all events with plain": {
+    "errors": 43869,
+    "against": 51659,
+    "worse": 21356,
+    "better": 29146,
+    "ratio": [
+     0.8492034301864148,
+     0.8406770564497501,
+     0.8577298039230794
+    ]
+   }
+  },
+  "accurate pooled": {
+   "shots": 740000,
+   "all events: correlated against plain": {
+    "errors": 32830,
+    "against": 51659,
+    "worse": 11455,
+    "better": 30284,
+    "ratio": [
+     0.6355136568652122,
+     0.6277622399505434,
+     0.6432650737798811
+    ]
+   },
+   "leftovers: correlated against plain": {
+    "errors": 36375,
+    "against": 36432,
+    "worse": 423,
+    "better": 480,
+    "ratio": [
+     0.998435441370224,
+     0.9968187879208069,
+     1.000052094819641
+    ]
+   },
+   "either way wrong on the leftovers": 35952,
+   "leftovers with correlated against all events with plain": {
+    "errors": 36375,
+    "against": 51659,
+    "worse": 16183,
+    "better": 31467,
+    "ratio": [
+     0.7041367428715228,
+     0.6958546226779906,
+     0.7124188630650551
+    ]
+   }
+  }
+ },
+ "simulated": {}
+}

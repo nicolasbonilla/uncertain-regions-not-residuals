@@ -1,0 +1,21 @@
+\begin{table*}[tbp]
+\caption{\label{stab:lastcheck}The last check on the processor, Fast, with $\delta_t$ as in Eq.~(\ref{M-eq:signs}). \emph{Fails}: runs whose final correction has a margin below $d/2$ faults somewhere after step 3, in \%. \emph{Never}: runs in which this remains so even if correlated matching sees all events. Then, without the check, with whole runs passed on, with zones of at most eight rounds on each side and with zones of any size: share of the events that correlated matching sees, each event counted once (\%), and errors in units of those that it makes on all events. At 250 cycles there are only 152 errors.}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{rrrrrrrrrrrrr}
+& & & & & \multicolumn{2}{c}{no check} & \multicolumn{2}{c}{whole runs} & \multicolumn{2}{c}{eight rounds} & \multicolumn{2}{c}{any size} \\
+$d$ & cycles & runs & fails & never & share & ratio & share & ratio & share & ratio & share & ratio \\
+\colrule
+5 & 13 & 400\,000 & 1.9 & 1.5 & 11.6 & 0.964 & 12.9 & 0.961 & 12.7 & 0.961 & 12.8 & 0.961 \\
+5 & 30 & 160\,000 & 5.5 & 4.4 & 15.6 & 0.956 & 19.6 & 0.956 & 17.3 & 0.956 & 19.0 & 0.956 \\
+5 & 50 & 80\,000 & 7.9 & 6.2 & 14.7 & 0.972 & 20.8 & 0.973 & 16.3 & 0.973 & 19.7 & 0.974 \\
+5 & 110 & 32\,000 & 17.9 & 14.2 & 17.1 & 0.971 & 31.3 & 0.972 & 18.9 & 0.968 & 28.6 & 0.971 \\
+7 & 10 & 100\,000 & 1.1 & 0.5 & 9.0 & 0.962 & 10.0 & 0.958 & 9.9 & 0.958 & 9.9 & 0.958 \\
+7 & 13 & 100\,000 & 1.7 & 0.8 & 10.3 & 0.955 & 11.7 & 0.945 & 11.4 & 0.942 & 11.4 & 0.943 \\
+7 & 30 & 100\,000 & 4.7 & 2.4 & 14.5 & 0.975 & 18.2 & 0.964 & 16.1 & 0.964 & 17.0 & 0.964 \\
+7 & 50 & 40\,000 & 6.9 & 3.4 & 14.5 & 0.965 & 20.1 & 0.961 & 16.1 & 0.959 & 17.8 & 0.960 \\
+7 & 110 & 20\,000 & 15.0 & 7.9 & 16.7 & 0.965 & 28.9 & 0.964 & 18.3 & 0.959 & 23.7 & 0.962 \\
+7 & 250 & 500 & 30.6 & 17.2 & 16.8 & 1.000 & 42.1 & 0.967 & 18.3 & 0.967 & 31.4 & 1.000 \\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}

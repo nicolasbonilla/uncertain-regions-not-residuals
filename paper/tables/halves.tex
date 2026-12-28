@@ -1,0 +1,20 @@
+\begin{table*}[tbp]
+\caption{\label{stab:halves}Shortest logical paths drawn at random through the whole circuit, cut as in Theorem~1 of the main text with one end fault for $E$; Fast network run on both halves. \emph{Twins}: the network leaves the same events on $A$ as on $B$. The released pipeline is then wrong on exactly one of the two; the table counts $A$, and it is $B$ for one pair in each basis at $d=31$. The last columns count the $A$ on which matching alone is wrong as well: with the weights of the noise it does not correct every set of $(d-1)/2$ faults, with equal weights it was right on all halves.}
+\begin{ruledtabular}
+\begin{tabular}{rrrrrrrrr}
+& \multicolumn{4}{c}{basis $X$} & \multicolumn{4}{c}{basis $Z$} \\
+$d$ & pairs & twins & pipeline & matching & pairs & twins & pipeline & matching \\
+\colrule
+7 & 800 & 673 & 673 & 218 & 800 & 673 & 676 & 215 \\
+9 & 800 & 800 & 800 & 343 & 800 & 800 & 800 & 326 \\
+11 & 800 & 800 & 800 & 422 & 800 & 800 & 800 & 441 \\
+13 & 800 & 800 & 800 & 546 & 800 & 800 & 800 & 499 \\
+15 & 600 & 600 & 600 & 436 & 600 & 600 & 600 & 441 \\
+17 & 600 & 600 & 600 & 485 & 600 & 600 & 600 & 466 \\
+19 & 600 & 600 & 600 & 504 & 600 & 600 & 600 & 485 \\
+21 & 600 & 600 & 600 & 535 & 600 & 600 & 600 & 521 \\
+25 & 300 & 300 & 300 & 276 & 300 & 300 & 300 & 257 \\
+31 & 120 & 120 & 119 & 113 & 120 & 120 & 119 & 114 \\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}

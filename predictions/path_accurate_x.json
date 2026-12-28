@@ -1,0 +1,938 @@
+{
+ "what": "predictions for the Accurate model, from the tables alone",
+ "tables_from": [
+  "acc_bulk_d31_records.jsonl",
+  "acc_corners_d29_p1_records.jsonl",
+  "acc_corners_d29_p2_records.jsonl",
+  "acc_corners_d29_p3_records.jsonl",
+  "acc_corners_d29_p4_records.jsonl"
+ ],
+ "distances": {
+  "33": {
+   "need_string": 17,
+   "w_min_path": 10,
+   "w_min_interior": null,
+   "longest_string_by_faults": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 3,
+    "4": 6,
+    "5": 8,
+    "6": 10,
+    "7": 11,
+    "8": 13,
+    "9": 15,
+    "10": 17,
+    "11": 17
+   },
+   "items": [
+    {
+     "kind": "smallest failing, whole path",
+     "F": "001011011000101110100000000000000",
+     "faults": 10,
+     "pred_res": "00000000000000000100000000000000",
+     "pred_path_only": true,
+     "pred_string": 18,
+     "pred_wrong": true
+    },
+    {
+     "kind": "smallest failing, whole path",
+     "F": "001011011000110110100000000000000",
+     "faults": 10,
+     "pred_res": "00000000000000001000000000000000",
+     "pred_path_only": true,
+     "pred_string": 17,
+     "pred_wrong": true
+    },
+    {
+     "kind": "smallest failing, whole path",
+     "F": "001011101000110110100000000000000",
+     "faults": 10,
+     "pred_res": "00000000000000001000000000000000",
+     "pred_path_only": true,
+     "pred_string": 17,
+     "pred_wrong": true
+    },
+    {
+     "kind": "smallest failing, whole path",
+     "F": "001101101000110110100000000000000",
+     "faults": 10,
+     "pred_res": "00000000000000001000000000000000",
+     "pred_path_only": true,
+     "pred_string": 17,
+     "pred_wrong": true
+    },
+    {
+     "kind": "smallest failing, whole path",
+     "F": "001011011000101111000000000000000",
+     "faults": 10,
+     "pred_res": "00000000000000000100000000000000",
+     "pred_path_only": true,
+     "pred_string": 18,
+     "pred_wrong": true
+    },
+    {
+     "kind": "smallest failing, whole path",
+     "F": "001011011001001111000000000000000",
+     "faults": 10,
+     "pred_res": "00000000000000000100000000000000",
+     "pred_path_only": true,
+     "pred_string": 18,
+     "pred_wrong": true
+    },
+    {
+     "kind": "smallest failing, whole path",
+     "F": "001011011010001111000000000000000",
+     "faults": 10,
+     "pred_res": "00000000000000011100000000000000",
+     "pred_path_only": true,
+     "pred_string": 17,
+     "pred_wrong": true
+    },
+    {
+     "kind": "smallest failing, whole path",
+     "F": "010011011010001111000000000000000",
+     "faults": 10,
+     "pred_res": "00000000000000011100000000000000",
+     "pred_path_only": true,
+     "pred_string": 17,
+     "pred_wrong": true
+    },
+    {
+     "kind": "smallest failing, whole path",
+     "F": "001011011000110111000000000000000",
+     "faults": 10,
+     "pred_res": "00000000000000000100000000000000",
+     "pred_path_only": true,
+     "pred_string": 18,
+     "pred_wrong": true
+    },
+    {
+     "kind": "smallest failing, whole path",
+     "F": "001011101000110111000000000000000",
+     "faults": 10,
+     "pred_res": "00000000000000000100000000000000",
+     "pred_path_only": true,
+     "pred_string": 18,
+     "pred_wrong": true
+    },
+    {
+     "kind": "smallest failing, whole path",
+     "F": "001101101000110111000000000000000",
+     "faults": 10,
+     "pred_res": "00000000000000000100000000000000",
+     "pred_path_only": true,
+     "pred_string": 18,
+     "pred_wrong": true
+    },
+    {
+     "kind": "smallest failing, whole path",
+     "F": "001011011001100111000000000000000",
+     "faults": 10,
+     "pred_res": "00000000000000001000000000000000",
+     "pred_path_only": true,
+     "pred_string": 17,
+     "pred_wrong": true
+    },
+    {
+     "kind": "near miss, whole path",
+     "F": "001011011000111100000000000000000",
+     "faults": 9,
+     "pred_res": "00000000000001110000000000000000",
+     "pred_path_only": true,
+     "pred_string": 15,
+     "pred_wrong": false
+    },
+    {
+     "kind": "near miss, whole path",
+     "F": "001011101000111100000000000000000",
+     "faults": 9,
+     "pred_res": "00000000000001110000000000000000",
+     "pred_path_only": true,
+     "pred_string": 15,
+     "pred_wrong": false
+    },
+    {
+     "kind": "near miss, whole path",
+     "F": "001101101000111100000000000000000",
+     "faults": 9,
+     "pred_res": "00000000000001110000000000000000",
+     "pred_path_only": true,
+     "pred_string": 15,
+     "pred_wrong": false
+    },
+    {
+     "kind": "near miss, whole path",
+     "F": "001011100110011100000000000000000",
+     "faults": 9,
+     "pred_res": "00000000000000100000000000000000",
+     "pred_path_only": true,
+     "pred_string": 15,
+     "pred_wrong": false
+    },
+    {
+     "kind": "near miss, whole path",
+     "F": "001101100110011100000000000000000",
+     "faults": 9,
+     "pred_res": "00000000000000100000000000000000",
+     "pred_path_only": true,
+     "pred_string": 15,
+     "pred_wrong": false
+    },
+    {
+     "kind": "near miss, whole path",
+     "F": "001110100110011100000000000000000",
+     "faults": 9,
+     "pred_res": "00000000000000100000000000000000",
+     "pred_path_only": true,
+     "pred_string": 15,
+     "pred_wrong": false
+    },
+    {
+     "kind": "near miss, whole path",
+     "F": "001111000101110100000000000000000",
+     "faults": 9,
+     "pred_res": "00000000000000100000000000000000",
+     "pred_path_only": true,
+     "pred_string": 15,
+     "pred_wrong": false
+    },
+    {
+     "kind": "near miss, whole path",
+     "F": "010111000101110100000000000000000",
+     "faults": 9,
+     "pred_res": "00000000000000100000000000000000",
+     "pred_path_only": true,
+     "pred_string": 15,
+     "pred_wrong": false
+    },
+    {
+     "kind": "near miss, whole path",
+     "F": "011011000101110100000000000000000",
+     "faults": 9,
+     "pred_res": "00000000000000100000000000000000",
+     "pred_path_only": true,
+     "pred_string": 15,
+     "pred_wrong": false
+    },
+    {
+     "kind": "near miss, whole path",
+     "F": "001111000101111000000000000000000",
+     "faults": 9,
+     "pred_res": "00000000000000100000000000000000",
+     "pred_path_only": true,
+     "pred_string": 15,
+     "pred_wrong": false
+    },
+    {
+     "kind": "near miss, whole path",
+     "F": "010111000101111000000000000000000",
+     "faults": 9,
+     "pred_res": "00000000000000100000000000000000",
+     "pred_path_only": true,
+     "pred_string": 15,
+     "pred_wrong": false
+    },
+    {
+     "kind": "near miss, whole path",
+     "F": "011011000101111000000000000000000",
+     "faults": 9,
+     "pred_res": "00000000000000100000000000000000",
+     "pred_path_only": true,
+     "pred_string": 15,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "101001100010000011110011100011100",
+     "faults": 15,
+     "pred_res": "01000000000000010000000000010000",
+     "pred_path_only": true,
+     "pred_string": 14,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "010100001000000010010000000101101",
+     "faults": 9,
+     "pred_res": "00000000000000000000000000001000",
+     "pred_path_only": true,
+     "pred_string": 4,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "000101011010101010001101111001100",
+     "faults": 16,
+     "pred_res": "00000100000010000001000000000100",
+     "pred_path_only": true,
+     "pred_string": 17,
+     "pred_wrong": true
+    },
+    {
+     "kind": "random",
+     "F": "000000010000000000100000000000000",
+     "faults": 2,
+     "pred_res": "00000000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 0,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "000000000000000000100000000001000",
+     "faults": 2,
+     "pred_res": "00000000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 0,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "010000010000001000001000000000001",
+     "faults": 5,
+     "pred_res": "00000000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 0,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "001100000101010100111001101001101",
+     "faults": 15,
+     "pred_res": "00000000000001000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 19,
+     "pred_wrong": true
+    },
+    {
+     "kind": "random",
+     "F": "100100101101011001101111111111010",
+     "faults": 21,
+     "pred_res": "00000001000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 25,
+     "pred_wrong": true
+    },
+    {
+     "kind": "random",
+     "F": "000001001000000000000010000001000",
+     "faults": 4,
+     "pred_res": "00000000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 0,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "010000000110000110011000110001101",
+     "faults": 12,
+     "pred_res": "00000000000000000000000000011001",
+     "pred_path_only": true,
+     "pred_string": 2,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "101011101111101001001111101101101",
+     "faults": 22,
+     "pred_res": "00000000000001000100000000000000",
+     "pred_path_only": true,
+     "pred_string": 29,
+     "pred_wrong": true
+    },
+    {
+     "kind": "random",
+     "F": "111101111011001100111101110001111",
+     "faults": 23,
+     "pred_res": "00000000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 33,
+     "pred_wrong": true
+    },
+    {
+     "kind": "random",
+     "F": "010010010000000101001000010001101",
+     "faults": 10,
+     "pred_res": "00000000000000000000000000000001",
+     "pred_path_only": true,
+     "pred_string": 1,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "000011000000000000000001100000000",
+     "faults": 4,
+     "pred_res": "00000000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 0,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "001000010101011001001110100001001",
+     "faults": 13,
+     "pred_res": "00000000000000001010000000000000",
+     "pred_path_only": true,
+     "pred_string": 2,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "001110111001010000101111011111100",
+     "faults": 19,
+     "pred_res": "00000000001000000010000000000000",
+     "pred_path_only": true,
+     "pred_string": 25,
+     "pred_wrong": true
+    },
+    {
+     "kind": "random",
+     "F": "000000000000000000000010000001000",
+     "faults": 2,
+     "pred_res": "00000000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 0,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "000010000101001010111101110001001",
+     "faults": 14,
+     "pred_res": "00000000000001000000000001000000",
+     "pred_path_only": true,
+     "pred_string": 12,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "000001000000000010000100000000000",
+     "faults": 3,
+     "pred_res": "00000000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 0,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "010000000000001000000000000000000",
+     "faults": 2,
+     "pred_res": "00000000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 0,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "100110001001111100011010100100010",
+     "faults": 15,
+     "pred_res": "00000000010000000010000000000000",
+     "pred_path_only": true,
+     "pred_string": 9,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "101000100100010000110000000010000",
+     "faults": 8,
+     "pred_res": "00000000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 0,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "001000010010000000010101001100101",
+     "faults": 10,
+     "pred_res": "00000000000000000000000000000011",
+     "pred_path_only": true,
+     "pred_string": 1,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "000000000000001000000000000000000",
+     "faults": 1,
+     "pred_res": "00000000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 0,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "000000001000000010000000000000000",
+     "faults": 2,
+     "pred_res": "00000000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 0,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "111101000100100001001001001100000",
+     "faults": 12,
+     "pred_res": "00001000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 5,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "011100000101110000000010000001000",
+     "faults": 9,
+     "pred_res": "01000000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 2,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "010101101101110111001010101111100",
+     "faults": 20,
+     "pred_res": "00000000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 33,
+     "pred_wrong": true
+    },
+    {
+     "kind": "random",
+     "F": "001001110101000111001001110100001",
+     "faults": 15,
+     "pred_res": "00001000100000000010010000000000",
+     "pred_path_only": true,
+     "pred_string": 7,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "001010101000101110011000111101101",
+     "faults": 17,
+     "pred_res": "00000000000001000001001000000000",
+     "pred_path_only": true,
+     "pred_string": 16,
+     "pred_wrong": false
+    }
+   ]
+  },
+  "41": {
+   "need_string": 21,
+   "w_min_path": 12,
+   "w_min_interior": null,
+   "longest_string_by_faults": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 3,
+    "4": 6,
+    "5": 8,
+    "6": 10,
+    "7": 11,
+    "8": 13,
+    "9": 15,
+    "10": 18,
+    "11": 20,
+    "12": 21,
+    "13": 21
+   },
+   "items": [
+    {
+     "kind": "smallest failing, whole path",
+     "F": "00101101101000110110110000000000000000000",
+     "faults": 12,
+     "pred_res": "0000000000000000000010000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 21,
+     "pred_wrong": true
+    },
+    {
+     "kind": "smallest failing, whole path",
+     "F": "01001101101000110110110000000000000000000",
+     "faults": 12,
+     "pred_res": "0000000000000000000010000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 21,
+     "pred_wrong": true
+    },
+    {
+     "kind": "smallest failing, whole path",
+     "F": "00101101101000110111010000000000000000000",
+     "faults": 12,
+     "pred_res": "0000000000000000000010000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 21,
+     "pred_wrong": true
+    },
+    {
+     "kind": "smallest failing, whole path",
+     "F": "01001101101000110111010000000000000000000",
+     "faults": 12,
+     "pred_res": "0000000000000000000010000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 21,
+     "pred_wrong": true
+    },
+    {
+     "kind": "smallest failing, whole path",
+     "F": "00101101100101010111010000000000000000000",
+     "faults": 12,
+     "pred_res": "0000000000000000000010000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 21,
+     "pred_wrong": true
+    },
+    {
+     "kind": "smallest failing, whole path",
+     "F": "00101101101001010111010000000000000000000",
+     "faults": 12,
+     "pred_res": "0000000000000000000010000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 21,
+     "pred_wrong": true
+    },
+    {
+     "kind": "smallest failing, whole path",
+     "F": "01001101101001010111010000000000000000000",
+     "faults": 12,
+     "pred_res": "0000000000000000000010000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 21,
+     "pred_wrong": true
+    },
+    {
+     "kind": "smallest failing, whole path",
+     "F": "00101101100110010111010000000000000000000",
+     "faults": 12,
+     "pred_res": "0000000000000000000010000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 21,
+     "pred_wrong": true
+    },
+    {
+     "kind": "smallest failing, whole path",
+     "F": "01001101100110010111010000000000000000000",
+     "faults": 12,
+     "pred_res": "0000000000000000000010000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 21,
+     "pred_wrong": true
+    },
+    {
+     "kind": "smallest failing, whole path",
+     "F": "00101101101100010111010000000000000000000",
+     "faults": 12,
+     "pred_res": "0000000000000000000010000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 21,
+     "pred_wrong": true
+    },
+    {
+     "kind": "smallest failing, whole path",
+     "F": "01001101101100010111010000000000000000000",
+     "faults": 12,
+     "pred_res": "0000000000000000000010000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 21,
+     "pred_wrong": true
+    },
+    {
+     "kind": "smallest failing, whole path",
+     "F": "00101101100100110111100000000000000000000",
+     "faults": 12,
+     "pred_res": "0000000000000000000010000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 21,
+     "pred_wrong": true
+    },
+    {
+     "kind": "near miss, whole path",
+     "F": "00101101101000110111000000000000000000000",
+     "faults": 11,
+     "pred_res": "0000000000000000000100000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 20,
+     "pred_wrong": false
+    },
+    {
+     "kind": "near miss, whole path",
+     "F": "01001101101000110111000000000000000000000",
+     "faults": 11,
+     "pred_res": "0000000000000000000100000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 20,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "10000010111011000010000110101001000000001",
+     "faults": 14,
+     "pred_res": "0000001000001000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 6,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "11010110111110101001101111011111111000010",
+     "faults": 27,
+     "pred_res": "0000000000000000000000000000000000100000",
+     "pred_path_only": true,
+     "pred_string": 35,
+     "pred_wrong": true
+    },
+    {
+     "kind": "random",
+     "F": "00000000001000001100000010100001000000000",
+     "faults": 6,
+     "pred_res": "0000000000000000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 0,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "10000001100111010010010000000000010001010",
+     "faults": 12,
+     "pred_res": "0000000010001110000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 5,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "01100000011011000010100110001101100110101",
+     "faults": 18,
+     "pred_res": "0000000000000000000000000010110000000000",
+     "pred_path_only": true,
+     "pred_string": 13,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "00000000011110000000000001100000000000000",
+     "faults": 6,
+     "pred_res": "0000000011011000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 2,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "00100000010000100000000000010000000011100",
+     "faults": 7,
+     "pred_res": "0000000000000000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 0,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "00001001001000101000100000001100110010100",
+     "faults": 12,
+     "pred_res": "0000000000000000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 0,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "01000001000010001000000100011001010110000",
+     "faults": 11,
+     "pred_res": "0000000000000000000000000000001100000000",
+     "pred_path_only": true,
+     "pred_string": 1,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "00000100000000001000000011001000010100101",
+     "faults": 9,
+     "pred_res": "0000000000000000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 0,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "01000001111000001111110100110110100101100",
+     "faults": 20,
+     "pred_res": "0000001101100001000000000000000000100000",
+     "pred_path_only": true,
+     "pred_string": 21,
+     "pred_wrong": true
+    },
+    {
+     "kind": "random",
+     "F": "10100000000000010001000000000100010000000",
+     "faults": 6,
+     "pred_res": "0000000000000000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 0,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "10101101010110101000000010010010011001000",
+     "faults": 16,
+     "pred_res": "0000000000001000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 13,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "11111110000010101111110001101110011001101",
+     "faults": 25,
+     "pred_res": "0000001000001000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 35,
+     "pred_wrong": true
+    },
+    {
+     "kind": "random",
+     "F": "10011110100001110000000011010001000000100",
+     "faults": 14,
+     "pred_res": "0000000100000000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 8,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "11000011010110100000000001000001100011000",
+     "faults": 13,
+     "pred_res": "0000000100010000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 4,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "00110100101110100001111110111001100110101",
+     "faults": 23,
+     "pred_res": "0000100000000100001000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 31,
+     "pred_wrong": true
+    },
+    {
+     "kind": "random",
+     "F": "00000110000000000000000001000010010000001",
+     "faults": 6,
+     "pred_res": "0000000000000000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 0,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "00000000001001100010100100100001000000000",
+     "faults": 8,
+     "pred_res": "0000000000000000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 0,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "00000000010100111000000000000001000000110",
+     "faults": 8,
+     "pred_res": "0000000000010100000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 2,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "11011001110010010111110101011010100111101",
+     "faults": 25,
+     "pred_res": "0000000010000010000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 35,
+     "pred_wrong": true
+    },
+    {
+     "kind": "random",
+     "F": "01000110011100011100101001111111000100010",
+     "faults": 20,
+     "pred_res": "0000000100000010001000000000000100000000",
+     "pred_path_only": true,
+     "pred_string": 20,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "01100000000010000001000000000011000010010",
+     "faults": 8,
+     "pred_res": "0000000000000000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 0,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "00011100000101000011101010001110000100010",
+     "faults": 15,
+     "pred_res": "0000000000000000010111000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 3,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "00000000000000000000000000011110001000000",
+     "faults": 5,
+     "pred_res": "0000000000000000000000000011011000000000",
+     "pred_path_only": true,
+     "pred_string": 2,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "00010000010000000100000110000011011100000",
+     "faults": 10,
+     "pred_res": "0000000000000000000000000000010000010000",
+     "pred_path_only": true,
+     "pred_string": 6,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "00001001001100011000000000000000000100000",
+     "faults": 7,
+     "pred_res": "0000000000000000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 0,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "00000000010010000010001100101000010010011",
+     "faults": 11,
+     "pred_res": "0000000000000000000000000000000000000000",
+     "pred_path_only": false,
+     "pred_string": 0,
+     "pred_wrong": null
+    },
+    {
+     "kind": "random",
+     "F": "11011001000011000001100110010000000001000",
+     "faults": 13,
+     "pred_res": "0000100000000000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 5,
+     "pred_wrong": false
+    },
+    {
+     "kind": "random",
+     "F": "00001000010001000000101000000100000000000",
+     "faults": 6,
+     "pred_res": "0000000000000000000000000000000000000000",
+     "pred_path_only": true,
+     "pred_string": 0,
+     "pred_wrong": false
+    }
+   ]
+  }
+ }
+}

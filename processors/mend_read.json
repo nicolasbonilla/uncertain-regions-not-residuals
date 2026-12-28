@@ -1,0 +1,740 @@
+{
+ "cells": {
+  "d5_c110": {
+   "released": {
+    "shots": 28300,
+    "alone": 9405,
+    "mended": 9204,
+    "matching": 8149,
+    "one_kind": 10632,
+    "only_mended_wrong": 1215,
+    "only_alone_wrong": 1416,
+    "shots_mended": 2998,
+    "flips": 3433,
+    "most_flips": 4,
+    "mended/alone": 0.978628389154705,
+    "mended/matching": 1.1294637378819488,
+    "p": 9.58339740153788e-05,
+    "flips_per_mended_shot": 1.1450967311541027,
+    "share_mended": 0.10593639575971732,
+    "per_cycle": {
+     "alone": 0.004941884705404409,
+     "mended": 0.004755132754313995,
+     "matching": 0.00388387558330916
+    }
+   },
+   "late": {
+    "shots": 15000,
+    "alone": 6630,
+    "mended": 6530,
+    "matching": 4299,
+    "one_kind": 5657,
+    "only_mended_wrong": 2106,
+    "only_alone_wrong": 2206,
+    "shots_mended": 6119,
+    "flips": 9416,
+    "most_flips": 7,
+    "mended/alone": 0.9849170437405732,
+    "mended/matching": 1.5189578971853919,
+    "p": 0.13163882143778446,
+    "flips_per_mended_shot": 1.5388135316228142,
+    "share_mended": 0.4079333333333333,
+    "per_cycle": {
+     "alone": 0.009696405703275679,
+     "mended": 0.009211198204330862,
+     "matching": 0.003855240997549969
+    }
+   },
+   "other": {
+    "shots": 15000,
+    "alone": 7372,
+    "mended": 7158,
+    "matching": 4299,
+    "one_kind": 5657,
+    "only_mended_wrong": 3550,
+    "only_alone_wrong": 3764,
+    "shots_mended": 12475,
+    "flips": 28302,
+    "most_flips": 9,
+    "mended/alone": 0.9709712425393381,
+    "mended/matching": 1.6650383810188416,
+    "p": 0.0127478432404164,
+    "flips_per_mended_shot": 2.268697394789579,
+    "share_mended": 0.8316666666666667,
+    "per_cycle": {
+     "alone": 0.018164683330913034,
+     "mended": 0.01384050117325386,
+     "matching": 0.003855240997549969
+    }
+   }
+  },
+  "d5_c13": {
+   "released": {
+    "shots": 400000,
+    "alone": 22089,
+    "mended": 20838,
+    "matching": 17384,
+    "one_kind": 26807,
+    "only_mended_wrong": 2898,
+    "only_alone_wrong": 4149,
+    "shots_mended": 8251,
+    "flips": 9493,
+    "most_flips": 4,
+    "mended/alone": 0.9433654760287926,
+    "mended/matching": 1.1986884491486425,
+    "p": 2.110101925882167e-50,
+    "flips_per_mended_shot": 1.150527208823173,
+    "share_mended": 0.0206275,
+    "per_cycle": {
+     "alone": 0.004481104350194776,
+     "mended": 0.004213947702454923,
+     "matching": 0.0034851729452050617
+    }
+   },
+   "late": {
+    "shots": 40000,
+    "alone": 3915,
+    "mended": 3868,
+    "matching": 1771,
+    "one_kind": 2694,
+    "only_mended_wrong": 1151,
+    "only_alone_wrong": 1198,
+    "shots_mended": 3278,
+    "flips": 4335,
+    "most_flips": 4,
+    "mended/alone": 0.9879948914431673,
+    "mended/matching": 2.184076792772445,
+    "p": 0.34256662828230666,
+    "flips_per_mended_shot": 1.3224527150701648,
+    "share_mended": 0.08195,
+    "per_cycle": {
+     "alone": 0.008308846768632916,
+     "mended": 0.008198479360431443,
+     "matching": 0.0035534108575379086
+    }
+   },
+   "other": {
+    "shots": 40000,
+    "alone": 9620,
+    "mended": 4530,
+    "matching": 1771,
+    "one_kind": 2694,
+    "only_mended_wrong": 994,
+    "only_alone_wrong": 6084,
+    "shots_mended": 8634,
+    "flips": 10680,
+    "most_flips": 6,
+    "mended/alone": 0.4708939708939709,
+    "mended/matching": 2.557876905702993,
+    "p": 0.0,
+    "flips_per_mended_shot": 1.2369701181375956,
+    "share_mended": 0.21585,
+    "per_cycle": {
+     "alone": 0.024599317265391163,
+     "mended": 0.00978112519086366,
+     "matching": 0.0035534108575379086
+    }
+   }
+  },
+  "d5_c30": {
+   "released": {
+    "shots": 160000,
+    "alone": 22177,
+    "mended": 21308,
+    "matching": 18730,
+    "one_kind": 27385,
+    "only_mended_wrong": 2706,
+    "only_alone_wrong": 3575,
+    "shots_mended": 7208,
+    "flips": 8197,
+    "most_flips": 4,
+    "mended/alone": 0.9608152590521711,
+    "mended/matching": 1.1376401494927924,
+    "p": 5.3446635119240385e-28,
+    "flips_per_mended_shot": 1.1372086570477247,
+    "share_mended": 0.04505,
+    "per_cycle": {
+     "alone": 0.005381496902421512,
+     "mended": 0.005135498058878973,
+     "matching": 0.004425900170843433
+    }
+   },
+   "late": {
+    "shots": 40000,
+    "alone": 9288,
+    "mended": 9262,
+    "matching": 4442,
+    "one_kind": 6603,
+    "only_mended_wrong": 2558,
+    "only_alone_wrong": 2584,
+    "shots_mended": 7206,
+    "flips": 9880,
+    "most_flips": 5,
+    "mended/alone": 0.9972006890611542,
+    "mended/matching": 2.085096803241783,
+    "p": 0.7273652750729434,
+    "flips_per_mended_shot": 1.3710796558423537,
+    "share_mended": 0.18015,
+    "per_cycle": {
+     "alone": 0.010298587601101805,
+     "mended": 0.010259014151510204,
+     "matching": 0.004168481539847335
+    }
+   },
+   "other": {
+    "shots": 40000,
+    "alone": 16759,
+    "mended": 10759,
+    "matching": 4442,
+    "one_kind": 6603,
+    "only_mended_wrong": 3749,
+    "only_alone_wrong": 9749,
+    "shots_mended": 18176,
+    "flips": 25748,
+    "most_flips": 7,
+    "mended/alone": 0.6419834118980846,
+    "mended/matching": 2.4221071589374157,
+    "p": 0.0,
+    "flips_per_mended_shot": 1.416593309859155,
+    "share_mended": 0.4544,
+    "per_cycle": {
+     "alone": 0.02942920273418087,
+     "mended": 0.01270386121128425,
+     "matching": 0.004168481539847335
+    }
+   }
+  },
+  "d5_c50": {
+   "released": {
+    "shots": 160000,
+    "alone": 29750,
+    "mended": 28537,
+    "matching": 24349,
+    "one_kind": 35608,
+    "only_mended_wrong": 3479,
+    "only_alone_wrong": 4692,
+    "shots_mended": 9275,
+    "flips": 10469,
+    "most_flips": 4,
+    "mended/alone": 0.9592268907563025,
+    "mended/matching": 1.1719988500554437,
+    "p": 3.891082623910442e-41,
+    "flips_per_mended_shot": 1.128733153638814,
+    "share_mended": 0.05796875,
+    "per_cycle": {
+     "alone": 0.004628603762292849,
+     "mended": 0.004392229906949985,
+     "matching": 0.003616126116823992
+    }
+   },
+   "late": {
+    "shots": 40000,
+    "alone": 12188,
+    "mended": 12020,
+    "matching": 6024,
+    "one_kind": 8809,
+    "only_mended_wrong": 3333,
+    "only_alone_wrong": 3501,
+    "shots_mended": 9390,
+    "flips": 13000,
+    "most_flips": 6,
+    "mended/alone": 0.9862159501148671,
+    "mended/matching": 1.99535192563081,
+    "p": 0.043362195132966894,
+    "flips_per_mended_shot": 1.384451544195953,
+    "share_mended": 0.23475,
+    "per_cycle": {
+     "alone": 0.00931289046298689,
+     "mended": 0.009104035124304799,
+     "matching": 0.00357109325160343
+    }
+   },
+   "other": {
+    "shots": 40000,
+    "alone": 18549,
+    "mended": 13743,
+    "matching": 6024,
+    "one_kind": 8809,
+    "only_mended_wrong": 5565,
+    "only_alone_wrong": 10371,
+    "shots_mended": 22900,
+    "flips": 36170,
+    "most_flips": 7,
+    "mended/alone": 0.7409024745269287,
+    "mended/matching": 2.281374501992032,
+    "p": 5.83e-322,
+    "flips_per_mended_shot": 1.5794759825327511,
+    "share_mended": 0.5725,
+    "per_cycle": {
+     "alone": 0.02555841002170889,
+     "mended": 0.01148632268363009,
+     "matching": 0.00357109325160343
+    }
+   }
+  },
+  "d7_c10": {
+   "released": {
+    "shots": 100000,
+    "alone": 2769,
+    "mended": 2481,
+    "matching": 1607,
+    "one_kind": 2986,
+    "only_mended_wrong": 590,
+    "only_alone_wrong": 878,
+    "shots_mended": 1772,
+    "flips": 2082,
+    "most_flips": 3,
+    "mended/alone": 0.8959913326110509,
+    "mended/matching": 1.5438705662725576,
+    "p": 5.717178219834199e-14,
+    "flips_per_mended_shot": 1.174943566591422,
+    "share_mended": 0.01772,
+    "per_cycle": {
+     "alone": 0.002840528148307875,
+     "mended": 0.00253820435052432,
+     "matching": 0.0016307264482366968
+    }
+   },
+   "late": {
+    "shots": 10000,
+    "alone": 628,
+    "mended": 638,
+    "matching": 180,
+    "one_kind": 336,
+    "only_mended_wrong": 194,
+    "only_alone_wrong": 184,
+    "shots_mended": 531,
+    "flips": 694,
+    "most_flips": 4,
+    "mended/alone": 1.015923566878981,
+    "mended/matching": 3.5444444444444443,
+    "p": 0.6434866040788187,
+    "flips_per_mended_shot": 1.3069679849340867,
+    "share_mended": 0.0531,
+    "per_cycle": {
+     "alone": 0.006666032180313142,
+     "mended": 0.006778987917282153,
+     "matching": 0.0018298427025659758
+    }
+   },
+   "other": {
+    "shots": 10000,
+    "alone": 1976,
+    "mended": 827,
+    "matching": 180,
+    "one_kind": 336,
+    "only_mended_wrong": 149,
+    "only_alone_wrong": 1298,
+    "shots_mended": 1754,
+    "flips": 2139,
+    "most_flips": 4,
+    "mended/alone": 0.4185222672064777,
+    "mended/matching": 4.594444444444444,
+    "p": 4.6111687546877936e-229,
+    "flips_per_mended_shot": 1.2194982896237172,
+    "share_mended": 0.1754,
+    "per_cycle": {
+     "alone": 0.024521173056170686,
+     "mended": 0.008958901803379271,
+     "matching": 0.0018298427025659758
+    }
+   }
+  },
+  "d7_c110": {
+   "released": {
+    "shots": 10000,
+    "alone": 2702,
+    "mended": 2491,
+    "matching": 1796,
+    "one_kind": 3000,
+    "only_mended_wrong": 384,
+    "only_alone_wrong": 595,
+    "shots_mended": 1118,
+    "flips": 1299,
+    "most_flips": 4,
+    "mended/alone": 0.9219096965210954,
+    "mended/matching": 1.3869710467706013,
+    "p": 1.6144558119461637e-11,
+    "flips_per_mended_shot": 1.161896243291592,
+    "share_mended": 0.1118,
+    "per_cycle": {
+     "alone": 0.0035211734226578417,
+     "mended": 0.003124531191686153,
+     "matching": 0.002018812860012875
+    }
+   },
+   "late": {
+    "shots": 10000,
+    "alone": 4646,
+    "mended": 4546,
+    "matching": 1796,
+    "one_kind": 3000,
+    "only_mended_wrong": 1188,
+    "only_alone_wrong": 1288,
+    "shots_mended": 3452,
+    "flips": 5036,
+    "most_flips": 8,
+    "mended/alone": 0.9784761084804132,
+    "mended/matching": 2.5311804008908685,
+    "p": 0.046616148709236555,
+    "flips_per_mended_shot": 1.458864426419467,
+    "share_mended": 0.3452,
+    "per_cycle": {
+     "alone": 0.011892184879956469,
+     "mended": 0.010786923003857252,
+     "matching": 0.002018812860012875
+    }
+   },
+   "other": {
+    "shots": 10000,
+    "alone": 4952,
+    "mended": 4839,
+    "matching": 1796,
+    "one_kind": 3000,
+    "only_mended_wrong": 2309,
+    "only_alone_wrong": 2422,
+    "shots_mended": 8407,
+    "flips": 20133,
+    "most_flips": 10,
+    "mended/alone": 0.9771809369951535,
+    "mended/matching": 2.6943207126948776,
+    "p": 0.10344558889120757,
+    "flips_per_mended_shot": 2.394790055905793,
+    "share_mended": 0.8407,
+    "per_cycle": {
+     "alone": 0.02067838322320853,
+     "mended": 0.015375843947316725,
+     "matching": 0.002018812860012875
+    }
+   }
+  },
+  "d7_c13": {
+   "released": {
+    "shots": 100000,
+    "alone": 3639,
+    "mended": 3265,
+    "matching": 2235,
+    "one_kind": 4131,
+    "only_mended_wrong": 740,
+    "only_alone_wrong": 1114,
+    "shots_mended": 2212,
+    "flips": 2588,
+    "most_flips": 3,
+    "mended/alone": 0.8972245122286342,
+    "mended/matching": 1.4608501118568233,
+    "p": 3.561999905749167e-18,
+    "flips_per_mended_shot": 1.1699819168173597,
+    "share_mended": 0.02212,
+    "per_cycle": {
+     "alone": 0.0028978933503456816,
+     "mended": 0.002590560219022431,
+     "matching": 0.0017557505546588192
+    }
+   },
+   "late": {
+    "shots": 10000,
+    "alone": 912,
+    "mended": 897,
+    "matching": 234,
+    "one_kind": 418,
+    "only_mended_wrong": 226,
+    "only_alone_wrong": 241,
+    "shots_mended": 666,
+    "flips": 897,
+    "most_flips": 4,
+    "mended/alone": 0.9835526315789473,
+    "mended/matching": 3.8333333333333335,
+    "p": 0.5171302979374776,
+    "flips_per_mended_shot": 1.3468468468468469,
+    "share_mended": 0.0666,
+    "per_cycle": {
+     "alone": 0.007685780200613779,
+     "mended": 0.00754705830287189,
+     "matching": 0.0018400878142426635
+    }
+   },
+   "other": {
+    "shots": 10000,
+    "alone": 2459,
+    "mended": 1121,
+    "matching": 234,
+    "one_kind": 418,
+    "only_mended_wrong": 241,
+    "only_alone_wrong": 1579,
+    "shots_mended": 2278,
+    "flips": 2906,
+    "most_flips": 5,
+    "mended/alone": 0.4558763725091501,
+    "mended/matching": 4.7905982905982905,
+    "p": 9.063081213711328e-241,
+    "flips_per_mended_shot": 1.2756804214223003,
+    "share_mended": 0.2278,
+    "per_cycle": {
+     "alone": 0.025367704219566745,
+     "mended": 0.009669150750183264,
+     "matching": 0.0018400878142426635
+    }
+   }
+  },
+  "d7_c250": {
+   "released": {
+    "shots": 2450,
+    "alone": 994,
+    "mended": 958,
+    "matching": 772,
+    "one_kind": 1038,
+    "only_mended_wrong": 168,
+    "only_alone_wrong": 204,
+    "shots_mended": 432,
+    "flips": 510,
+    "most_flips": 4,
+    "mended/alone": 0.9637826961770624,
+    "mended/matching": 1.2409326424870466,
+    "p": 0.06943183779268426,
+    "flips_per_mended_shot": 1.1805555555555556,
+    "share_mended": 0.1763265306122449,
+    "per_cycle": {
+     "alone": 0.003325448935272035,
+     "mended": 0.003037630189126894,
+     "matching": 0.001985654700427164
+    }
+   },
+   "late": {
+    "shots": 2450,
+    "alone": 1210,
+    "mended": 1236,
+    "matching": 772,
+    "one_kind": 1038,
+    "only_mended_wrong": 426,
+    "only_alone_wrong": 400,
+    "shots_mended": 1184,
+    "flips": 1884,
+    "most_flips": 6,
+    "mended/alone": 1.0214876033057851,
+    "mended/matching": 1.6010362694300517,
+    "p": 0.38438798672589597,
+    "flips_per_mended_shot": 1.5912162162162162,
+    "share_mended": 0.483265306122449,
+    "per_cycle": {
+     "alone": 0.008728211817299714,
+     "mended": NaN,
+     "matching": 0.001985654700427164
+    }
+   },
+   "other": {
+    "shots": 2450,
+    "alone": 1216,
+    "mended": 1254,
+    "matching": 772,
+    "one_kind": 1038,
+    "only_mended_wrong": 631,
+    "only_alone_wrong": 593,
+    "shots_mended": 2346,
+    "flips": 8674,
+    "most_flips": 14,
+    "mended/alone": 1.03125,
+    "mended/matching": 1.6243523316062176,
+    "p": 0.29024556648709027,
+    "flips_per_mended_shot": 3.6973572037510656,
+    "share_mended": 0.9575510204081633,
+    "per_cycle": {
+     "alone": 0.009731003835236673,
+     "mended": NaN,
+     "matching": 0.001985654700427164
+    }
+   }
+  },
+  "d7_c30": {
+   "released": {
+    "shots": 100000,
+    "alone": 9846,
+    "mended": 8989,
+    "matching": 6196,
+    "one_kind": 11327,
+    "only_mended_wrong": 1580,
+    "only_alone_wrong": 2437,
+    "shots_mended": 4618,
+    "flips": 5261,
+    "most_flips": 4,
+    "mended/alone": 0.9129595774933983,
+    "mended/matching": 1.4507746933505488,
+    "p": 7.147949639054532e-42,
+    "flips_per_mended_shot": 1.139237765266349,
+    "share_mended": 0.04618,
+    "per_cycle": {
+     "alone": 0.00364168907915996,
+     "mended": 0.003292158580873339,
+     "matching": 0.0022001097375691225
+    }
+   },
+   "late": {
+    "shots": 10000,
+    "alone": 2438,
+    "mended": 2358,
+    "matching": 637,
+    "one_kind": 1163,
+    "only_mended_wrong": 546,
+    "only_alone_wrong": 626,
+    "shots_mended": 1568,
+    "flips": 2098,
+    "most_flips": 5,
+    "mended/alone": 0.9671862182116489,
+    "mended/matching": 3.7017268445839875,
+    "p": 0.020981047592788942,
+    "flips_per_mended_shot": 1.3380102040816326,
+    "share_mended": 0.1568,
+    "per_cycle": {
+     "alone": 0.011020887034706717,
+     "mended": 0.010519459078489668,
+     "matching": 0.0022661493024028756
+    }
+   },
+   "other": {
+    "shots": 10000,
+    "alone": 4207,
+    "mended": 2794,
+    "matching": 637,
+    "one_kind": 1163,
+    "only_mended_wrong": 996,
+    "only_alone_wrong": 2409,
+    "shots_mended": 4701,
+    "flips": 6989,
+    "most_flips": 6,
+    "mended/alone": 0.6641312098882814,
+    "mended/matching": 4.3861852433281,
+    "p": 2.8162192756776616e-133,
+    "flips_per_mended_shot": 1.486704956392257,
+    "share_mended": 0.4701,
+    "per_cycle": {
+     "alone": 0.029766631861342763,
+     "mended": 0.013453311399003076,
+     "matching": 0.0022661493024028756
+    }
+   }
+  },
+  "d7_c50": {
+   "released": {
+    "shots": 40000,
+    "alone": 5631,
+    "mended": 5142,
+    "matching": 3550,
+    "one_kind": 6408,
+    "only_mended_wrong": 833,
+    "only_alone_wrong": 1322,
+    "shots_mended": 2467,
+    "flips": 2809,
+    "most_flips": 4,
+    "mended/alone": 0.9131592967501332,
+    "mended/matching": 1.448450704225352,
+    "p": 4.6838453197791084e-26,
+    "flips_per_mended_shot": 1.138629914876368,
+    "share_mended": 0.061675,
+    "per_cycle": {
+     "alone": 0.0032956821667673997,
+     "mended": 0.002963123384443822,
+     "matching": 0.0019502545512156688
+    }
+   },
+   "late": {
+    "shots": 10000,
+    "alone": 3122,
+    "mended": 3084,
+    "matching": 905,
+    "one_kind": 1697,
+    "only_mended_wrong": 796,
+    "only_alone_wrong": 834,
+    "shots_mended": 2154,
+    "flips": 2904,
+    "most_flips": 6,
+    "mended/alone": 0.9878283151825753,
+    "mended/matching": 3.407734806629834,
+    "p": 0.35943581918016365,
+    "flips_per_mended_shot": 1.3481894150417828,
+    "share_mended": 0.2154,
+    "per_cycle": {
+     "alone": 0.009697039004618102,
+     "mended": 0.009500561740356794,
+     "matching": 0.0019927303944523023
+    }
+   },
+   "other": {
+    "shots": 10000,
+    "alone": 4647,
+    "mended": 3595,
+    "matching": 905,
+    "one_kind": 1697,
+    "only_mended_wrong": 1478,
+    "only_alone_wrong": 2530,
+    "shots_mended": 5938,
+    "flips": 9728,
+    "most_flips": 7,
+    "mended/alone": 0.7736173875618678,
+    "mended/matching": 3.972375690607735,
+    "p": 1.3466375801791573e-62,
+    "flips_per_mended_shot": 1.6382620410912765,
+    "share_mended": 0.5938,
+    "per_cycle": {
+     "alone": 0.025816870739483244,
+     "mended": 0.012534223350404827,
+     "matching": 0.0019927303944523023
+    }
+   }
+  }
+ },
+ "scores": {
+  "M1 released, mended / alone, d = 7, 13 cycles": {
+   "value": 0.8972245122286342,
+   "from": 0.8,
+   "to": 0.97,
+   "holds": true
+  },
+  "M2 released, mended / alone, d = 5, 13 cycles": {
+   "value": 0.9433654760287926,
+   "from": 0.88,
+   "to": 1.02,
+   "holds": true
+  },
+  "M3 the same at 30 cycles minus the one at 13, d = 7": {
+   "value": 0.015735065264764092,
+   "from": -0.05,
+   "to": 0.05,
+   "holds": true
+  },
+  "M3 the same at 50 cycles minus the one at 13, d = 7": {
+   "value": 0.01593478452149899,
+   "from": -0.05,
+   "to": 0.05,
+   "holds": true
+  },
+  "M4 flips per mended shot, 13 cycles, d = 7": {
+   "value": 1.1699819168173597,
+   "from": 1.0,
+   "to": 1.15,
+   "holds": false
+  },
+  "M3 the same at 30 cycles minus the one at 13, d = 5": {
+   "value": 0.017449783023378518,
+   "from": -0.05,
+   "to": 0.05,
+   "holds": true
+  },
+  "M3 the same at 50 cycles minus the one at 13, d = 5": {
+   "value": 0.015861414727509904,
+   "from": -0.05,
+   "to": 0.05,
+   "holds": true
+  },
+  "M4 flips per mended shot, 13 cycles, d = 5": {
+   "value": 1.150527208823173,
+   "from": 1.0,
+   "to": 1.15,
+   "holds": false
+  },
+  "M5 'other' mended / matching, d = 7, 13 cycles": {
+   "value": 4.7905982905982905,
+   "from": 2.0,
+   "to": 1000000000.0,
+   "holds": true
+  }
+ }
+}

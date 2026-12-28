@@ -1,0 +1,368 @@
+{
+ "fast": {
+  "all": {
+   "runs": 740000,
+   "events": 35917834,
+   "strong": 32830,
+   "errors": 33433,
+   "worse": 7974,
+   "better": 7371,
+   "fail": 69475,
+   "looks": 7639566,
+   "once": 7244405,
+   "released": 43974,
+   "left": 1782242,
+   "ratio": [
+    1.0183673469387755,
+    1.0109718283159472,
+    1.0257628655616038
+   ],
+   "share": 0.21269562078826915,
+   "share, each event once": 0.20169381594669655,
+   "runs that fail the check": 0.09388513513513513,
+   "ratio of the leftovers": 1.3394456289978678
+  },
+  "d5 c13": {
+   "runs": 400000,
+   "events": 8893872,
+   "strong": 18393,
+   "errors": 18533,
+   "worse": 4393,
+   "better": 4253,
+   "fail": 25174,
+   "looks": 1095470,
+   "once": 1030337,
+   "released": 22089,
+   "left": 404924,
+   "ratio": [
+    1.0076115913662806,
+    0.9977030183028881,
+    1.0175201644296732
+   ],
+   "share": 0.12317132515511804,
+   "share, each event once": 0.11584796812906685,
+   "runs that fail the check": 0.062935,
+   "ratio of the leftovers": 1.2009460120698092
+  },
+  "d7 c10": {
+   "runs": 100000,
+   "events": 3523655,
+   "strong": 1667,
+   "errors": 1749,
+   "worse": 466,
+   "better": 384,
+   "fail": 5595,
+   "looks": 411946,
+   "once": 391154,
+   "released": 2769,
+   "left": 181336,
+   "ratio": [
+    1.0491901619676065,
+    1.014911020654179,
+    1.083469303281034
+   ],
+   "share": 0.11690872120000398,
+   "share, each event once": 0.11100803001428915,
+   "runs that fail the check": 0.05595,
+   "ratio of the leftovers": 1.6610677864427115
+  },
+  "d7 c13": {
+   "runs": 100000,
+   "events": 4662168,
+   "strong": 2380,
+   "errors": 2433,
+   "worse": 603,
+   "better": 550,
+   "fail": 7658,
+   "looks": 640294,
+   "once": 607416,
+   "released": 3639,
+   "left": 235520,
+   "ratio": [
+    1.0222689075630251,
+    0.9943052633455081,
+    1.0502325517805422
+   ],
+   "share": 0.13733825121703036,
+   "share, each event once": 0.13028616729384268,
+   "runs that fail the check": 0.07658,
+   "ratio of the leftovers": 1.5289915966386554
+  },
+  "d7 c30": {
+   "runs": 100000,
+   "events": 11471503,
+   "strong": 6586,
+   "errors": 6791,
+   "worse": 1632,
+   "better": 1427,
+   "fail": 19764,
+   "looks": 2976841,
+   "once": 2824425,
+   "released": 9846,
+   "left": 593470,
+   "ratio": [
+    1.0311266322502277,
+    1.014666850078537,
+    1.0475864144219185
+   ],
+   "share": 0.2594987771000888,
+   "share, each event once": 0.24621228796261485,
+   "runs that fail the check": 0.19764,
+   "ratio of the leftovers": 1.4949893713938658
+  },
+  "d7 c50": {
+   "runs": 40000,
+   "events": 7366636,
+   "strong": 3804,
+   "errors": 3927,
+   "worse": 880,
+   "better": 757,
+   "fail": 11284,
+   "looks": 2515015,
+   "once": 2391073,
+   "released": 5631,
+   "left": 366992,
+   "ratio": [
+    1.0323343848580442,
+    1.0114875607174962,
+    1.0531812089985921
+   ],
+   "share": 0.3414061723695863,
+   "share, each event once": 0.3245813964474422,
+   "runs that fail the check": 0.2821,
+   "ratio of the leftovers": 1.4802839116719242
+  }
+ },
+ "accurate": {
+  "all": {
+   "runs": 740000,
+   "events": 35917834,
+   "strong": 32830,
+   "errors": 31072,
+   "worse": 6550,
+   "better": 8308,
+   "fail": 51515,
+   "looks": 5561049,
+   "once": 5345707,
+   "released": 36432,
+   "left": 1172475,
+   "ratio": [
+    0.9464514163874505,
+    0.939174198712971,
+    0.9537286340619299
+   ],
+   "share": 0.15482695866348734,
+   "share, each event once": 0.1488315525930656,
+   "runs that fail the check": 0.06961486486486486,
+   "ratio of the leftovers": 1.1097167225098994
+  },
+  "d5 c13": {
+   "runs": 400000,
+   "events": 8893872,
+   "strong": 18393,
+   "errors": 17336,
+   "worse": 3675,
+   "better": 4732,
+   "fail": 19119,
+   "looks": 811287,
+   "once": 772427,
+   "released": 18755,
+   "left": 278256,
+   "ratio": [
+    0.9425324851845811,
+    0.932761822411155,
+    0.9523031479580072
+   ],
+   "share": 0.09121865032462802,
+   "share, each event once": 0.08684934975452761,
+   "runs that fail the check": 0.0477975,
+   "ratio of the leftovers": 1.0196814005328114
+  },
+  "d7 c10": {
+   "runs": 100000,
+   "events": 3523655,
+   "strong": 1667,
+   "errors": 1621,
+   "worse": 384,
+   "better": 430,
+   "fail": 3870,
+   "looks": 283162,
+   "once": 271515,
+   "released": 2166,
+   "left": 120156,
+   "ratio": [
+    0.9724055188962207,
+    0.938860142134773,
+    1.0059508956576686
+   ],
+   "share": 0.08036030769187108,
+   "share, each event once": 0.07705493301699513,
+   "runs that fail the check": 0.0387,
+   "ratio of the leftovers": 1.2993401319736053
+  },
+  "d7 c13": {
+   "runs": 100000,
+   "events": 4662168,
+   "strong": 2380,
+   "errors": 2229,
+   "worse": 492,
+   "better": 643,
+   "fail": 5357,
+   "looks": 443652,
+   "once": 425253,
+   "released": 2935,
+   "left": 154990,
+   "ratio": [
+    0.9365546218487395,
+    0.9088101127439251,
+    0.9642991309535539
+   ],
+   "share": 0.0951600199735402,
+   "share, each event once": 0.09121357274126543,
+   "runs that fail the check": 0.05357,
+   "ratio of the leftovers": 1.2331932773109244
+  },
+  "d7 c30": {
+   "runs": 100000,
+   "events": 11471503,
+   "strong": 6586,
+   "errors": 6257,
+   "worse": 1301,
+   "better": 1630,
+   "fail": 14769,
+   "looks": 2179435,
+   "once": 2097146,
+   "released": 7949,
+   "left": 383891,
+   "ratio": [
+    0.9500455511691467,
+    0.9339338182448025,
+    0.9661572840934909
+   ],
+   "share": 0.18998687443136267,
+   "share, each event once": 0.1828135336755785,
+   "runs that fail the check": 0.14769,
+   "ratio of the leftovers": 1.2069541451563923
+  },
+  "d7 c50": {
+   "runs": 40000,
+   "events": 7366636,
+   "strong": 3804,
+   "errors": 3629,
+   "worse": 698,
+   "better": 873,
+   "fail": 8400,
+   "looks": 1843513,
+   "once": 1779366,
+   "released": 4627,
+   "left": 235182,
+   "ratio": [
+    0.9539957939011566,
+    0.9335735407371668,
+    0.9744180470651465
+   ],
+   "share": 0.2502516752558427,
+   "share, each event once": 0.24154390144972548,
+   "runs that fail the check": 0.21,
+   "ratio of the leftovers": 1.2163512092534174
+  }
+ },
+ "handed on": {
+  "all g10": {
+   "runs": 500000,
+   "handed on, runs": 0.128488,
+   "handed on, events": 0.2192943869856156
+  },
+  "libra g10": {
+   "runs": 260000,
+   "handed on, runs": 0.17233846153846155,
+   "handed on, events": 0.24112109847804264
+  },
+  "all g15": {
+   "runs": 500000,
+   "handed on, runs": 0.222356,
+   "handed on, events": 0.36515850550083334
+  },
+  "libra g15": {
+   "runs": 260000,
+   "handed on, runs": 0.2921576923076923,
+   "handed on, events": 0.3994200011352625
+  }
+ },
+ "fresh runs": {
+  "(7, 10)": 100000,
+  "(7, 30)": 60000,
+  "(5, 13)": 240000,
+  "(7, 50)": 100000
+ },
+ "larger codes, first runs": {
+  "safe35_4 rounds": {
+   "errors": 749,
+   "strong": 699,
+   "ratio": [
+    1.0715307582260372,
+    1.025627206200658,
+    1.1174343102514164
+   ],
+   "settings": [
+    "fast d13 p0.4",
+    "fast d13 p0.5",
+    "fast d17 p0.5",
+    "fast d17 p0.6",
+    "fast d21 p0.5",
+    "fast d21 p0.6"
+   ]
+  },
+  "safe35_4 whole": {
+   "errors": 670,
+   "strong": 699,
+   "ratio": [
+    0.9585121602288984,
+    0.9242849084308469,
+    0.9927394120269499
+   ],
+   "settings": [
+    "fast d13 p0.4",
+    "fast d13 p0.5",
+    "fast d17 p0.5",
+    "fast d17 p0.6",
+    "fast d21 p0.5",
+    "fast d21 p0.6"
+   ]
+  },
+  "safe50_4 rounds": {
+   "errors": 681,
+   "strong": 699,
+   "ratio": [
+    0.9742489270386266,
+    0.9473538489679745,
+    1.0011440051092788
+   ],
+   "settings": [
+    "fast d13 p0.4",
+    "fast d13 p0.5",
+    "fast d17 p0.5",
+    "fast d17 p0.6",
+    "fast d21 p0.5",
+    "fast d21 p0.6"
+   ]
+  },
+  "safe50_4 whole": {
+   "errors": 668,
+   "strong": 699,
+   "ratio": [
+    0.9556509298998569,
+    0.9368410876856955,
+    0.9744607721140183
+   ],
+   "settings": [
+    "fast d13 p0.4",
+    "fast d13 p0.5",
+    "fast d17 p0.5",
+    "fast d17 p0.6",
+    "fast d21 p0.5",
+    "fast d21 p0.6"
+   ]
+  }
+ }
+}

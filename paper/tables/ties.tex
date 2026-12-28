@@ -1,0 +1,12 @@
+\begin{table*}[tbp]
+\caption{\label{stab:ties}The trained tables against the smaller explanation, on all complete views of the path. A tie is a view whose two explanations have equally many faults. $\rho$ is the number of edges left per fault in the worst long pattern, $1/\rho$ the fraction of the guarantee of matching that is kept. Changing only the ties, the best choice reaches the limit in both tables (integer program, bounds met).}
+\begin{ruledtabular}
+\begin{tabular}{lrrrrrrrrrr}
+& & & & corrected & does & corrects & & limit & kept & kept at \\
+network & $W$ & views & ties & ties & nothing & wrongly & $\rho$ & of $\rho$ & $1/\rho$ & the limit \\
+\colrule
+Fast & 9 & 512 & 126 & 43 & 23 & 8 & $13/7$ & $5/3$ & 0.54 & 0.60 \\
+Accurate & 13 & 8192 & 1716 & 644 & 434 & 212 & $2$ & $7/4$ & 0.50 & 0.57 \\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}

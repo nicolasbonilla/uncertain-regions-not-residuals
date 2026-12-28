@@ -1,0 +1,12 @@
+{
+ "repository": "huggingface.co/quantispect/QuantiSpect-V1",
+ "commit": "d57fabfc652872c1b47aa8bc905a6f9bb20ec145",
+ "licence": "Apache-2.0",
+ "article": "Gao et al., arXiv:2607.18204",
+ "files": {
+  "QuantiSpect-V1/README.md": "bf0b320c3d5578d45964195090c4e8265dfd0c47c0c5cd7b72ae4808fa0f0148",
+  "QuantiSpect-V1/Quantispect_RF13_v1.0.10.pt": "c899ee6674d1d78bb7570c5284086b4dfc5a2d3aba63fbac6ded0beaecfb831e",
+  "QuantiSpect-V1/code/model/predecoder_fasthyper_rf13_v1.py": "4ec3f166036248679bde636c8d835460960f7c70b48133f76939799f3f83f099",
+  "QuantiSpect-V1/conf/config_public.yaml": "5e885a1c5825baa0f6dd385c2a41525efebc5b2f5893a93240118883d98fc26d"
+ }
+}

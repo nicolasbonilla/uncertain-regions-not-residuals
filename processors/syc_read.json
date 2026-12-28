@@ -1,0 +1,583 @@
+{
+ "experiments": 259,
+ "controls_failed": [],
+ "without_weights": [],
+ "distances": {
+  "3": {
+   "shots": 5200000,
+   "errors": {
+    "released": 1352218,
+    "list": 1353898,
+    "plain": 1460870,
+    "own proof, else matching": 1396340,
+    "any witness, else matching": 1384173,
+    "matching, weights of the shot": 1349138,
+    "guard, weights of the shot": 1354477,
+    "guard and margin 3, weights of the shot": 1352441,
+    "published matching": 1485938,
+    "published correlated": 1390092,
+    "published belief": 1306817,
+    "published tensor": 1280331
+   },
+   "per_round_percent": {
+    "released": 3.334060819729273,
+    "list": 3.341623005087757,
+    "plain": 3.8669204496280916,
+    "own proof, else matching": 3.5443832546273315,
+    "any witness, else matching": 3.4848430669469965,
+    "matching, weights of the shot": 3.327217650884051,
+    "guard, weights of the shot": 3.3482183263046252,
+    "guard and margin 3, weights of the shot": 3.339060038428965,
+    "published matching": 3.997857759333434,
+    "published correlated": 3.5124838082504883,
+    "published belief": 3.1374153445972555,
+    "published tensor": 3.032774304859892
+   },
+   "released_against_plain": [
+    0.9256251411829937,
+    0.924282882030141,
+    0.9269674003358463
+   ],
+   "against_released": {
+    "list": [
+     1.0012424032219658,
+     1.0007135868258759,
+     1.0017712196180557
+    ],
+    "plain": [
+     1.0803509493291763,
+     1.078900838379146,
+     1.0818010602792065
+    ],
+    "own proof, else matching": [
+     1.0326293541426013,
+     1.0316123484254638,
+     1.0336463598597387
+    ],
+    "any witness, else matching": [
+     1.0236315446178057,
+     1.0230067724207907,
+     1.0242563168148207
+    ],
+    "matching, weights of the shot": [
+     0.9977222607597296,
+     0.9962794558303026,
+     0.9991650656891565
+    ],
+    "guard, weights of the shot": [
+     1.0016705886181074,
+     1.0011444508191412,
+     1.0021967264170737
+    ],
+    "guard and margin 3, weights of the shot": [
+     1.0001649142372013,
+     0.9996207408774502,
+     1.0007090875969524
+    ],
+    "published matching": [
+     1.09888938026265,
+     1.09742714116359,
+     1.10035161936171
+    ],
+    "published correlated": [
+     1.0280087973980527,
+     1.0266819942586305,
+     1.029335600537475
+    ],
+    "published belief": [
+     0.9664247924521047,
+     0.9651617297117936,
+     0.9676878551924157
+    ],
+    "published tensor": [
+     0.9468377140372336,
+     0.945447324311444,
+     0.9482281037630232
+    ]
+   },
+   "by_rounds": {
+    "1": {
+     "released": 6985,
+     "list": 6979,
+     "plain": 6783,
+     "own proof, else matching": 6815,
+     "any witness, else matching": 6856,
+     "matching, weights of the shot": 6783,
+     "guard, weights of the shot": 6866,
+     "guard and margin 3, weights of the shot": 6866,
+     "published matching": 6854,
+     "published correlated": 6851,
+     "published belief": 6894,
+     "published tensor": 6688
+    },
+    "3": {
+     "released": 32007,
+     "list": 32064,
+     "plain": 34835,
+     "own proof, else matching": 32908,
+     "any witness, else matching": 32958,
+     "matching, weights of the shot": 31705,
+     "guard, weights of the shot": 31993,
+     "guard and margin 3, weights of the shot": 31913,
+     "published matching": 35788,
+     "published correlated": 33349,
+     "published belief": 30906,
+     "published tensor": 29795
+    },
+    "5": {
+     "released": 54130,
+     "list": 54297,
+     "plain": 60160,
+     "own proof, else matching": 56581,
+     "any witness, else matching": 56271,
+     "matching, weights of the shot": 53773,
+     "guard, weights of the shot": 54163,
+     "guard and margin 3, weights of the shot": 54015,
+     "published matching": 61992,
+     "published correlated": 56476,
+     "published belief": 51818,
+     "published tensor": 50065
+    },
+    "7": {
+     "released": 72381,
+     "list": 72677,
+     "plain": 81030,
+     "own proof, else matching": 75826,
+     "any witness, else matching": 75215,
+     "matching, weights of the shot": 72396,
+     "guard, weights of the shot": 72775,
+     "guard and margin 3, weights of the shot": 72612,
+     "published matching": 83110,
+     "published correlated": 75791,
+     "published belief": 69442,
+     "published tensor": 67086
+    },
+    "9": {
+     "released": 87723,
+     "list": 87909,
+     "plain": 97554,
+     "own proof, else matching": 91562,
+     "any witness, else matching": 90966,
+     "matching, weights of the shot": 87522,
+     "guard, weights of the shot": 88060,
+     "guard and margin 3, weights of the shot": 87824,
+     "published matching": 100061,
+     "published correlated": 91528,
+     "published belief": 84425,
+     "published tensor": 81705
+    },
+    "11": {
+     "released": 101686,
+     "list": 101808,
+     "plain": 112221,
+     "own proof, else matching": 105956,
+     "any witness, else matching": 104879,
+     "matching, weights of the shot": 102107,
+     "guard, weights of the shot": 102256,
+     "guard and margin 3, weights of the shot": 102046,
+     "published matching": 114734,
+     "published correlated": 105595,
+     "published belief": 98229,
+     "published tensor": 95516
+    },
+    "13": {
+     "released": 116206,
+     "list": 116349,
+     "plain": 127077,
+     "own proof, else matching": 120768,
+     "any witness, else matching": 119674,
+     "matching, weights of the shot": 115510,
+     "guard, weights of the shot": 116324,
+     "guard and margin 3, weights of the shot": 116152,
+     "published matching": 129403,
+     "published correlated": 119754,
+     "published belief": 111456,
+     "published tensor": 108634
+    },
+    "15": {
+     "released": 126771,
+     "list": 126834,
+     "plain": 137408,
+     "own proof, else matching": 130902,
+     "any witness, else matching": 129872,
+     "matching, weights of the shot": 126560,
+     "guard, weights of the shot": 126955,
+     "guard and margin 3, weights of the shot": 126733,
+     "published matching": 140139,
+     "published correlated": 130418,
+     "published belief": 122119,
+     "published tensor": 119403
+    },
+    "17": {
+     "released": 138127,
+     "list": 138232,
+     "plain": 148404,
+     "own proof, else matching": 142364,
+     "any witness, else matching": 141009,
+     "matching, weights of the shot": 136925,
+     "guard, weights of the shot": 138043,
+     "guard and margin 3, weights of the shot": 137844,
+     "published matching": 150791,
+     "published correlated": 141004,
+     "published belief": 132765,
+     "published tensor": 129948
+    },
+    "19": {
+     "released": 143805,
+     "list": 143985,
+     "plain": 154397,
+     "own proof, else matching": 148424,
+     "any witness, else matching": 146655,
+     "matching, weights of the shot": 144216,
+     "guard, weights of the shot": 144255,
+     "guard and margin 3, weights of the shot": 144053,
+     "published matching": 156595,
+     "published correlated": 147713,
+     "published belief": 139647,
+     "published tensor": 137214
+    },
+    "21": {
+     "released": 152864,
+     "list": 152893,
+     "plain": 162691,
+     "own proof, else matching": 157145,
+     "any witness, else matching": 155539,
+     "matching, weights of the shot": 152409,
+     "guard, weights of the shot": 152885,
+     "guard and margin 3, weights of the shot": 152740,
+     "published matching": 164490,
+     "published correlated": 155700,
+     "published belief": 148369,
+     "published tensor": 146464
+    },
+    "23": {
+     "released": 156852,
+     "list": 156891,
+     "plain": 167114,
+     "own proof, else matching": 160931,
+     "any witness, else matching": 159568,
+     "matching, weights of the shot": 157171,
+     "guard, weights of the shot": 156981,
+     "guard and margin 3, weights of the shot": 156835,
+     "published matching": 168854,
+     "published correlated": 160293,
+     "published belief": 152474,
+     "published tensor": 150820
+    },
+    "25": {
+     "released": 162681,
+     "list": 162980,
+     "plain": 171196,
+     "own proof, else matching": 166158,
+     "any witness, else matching": 164711,
+     "matching, weights of the shot": 162061,
+     "guard, weights of the shot": 162921,
+     "guard and margin 3, weights of the shot": 162808,
+     "published matching": 173127,
+     "published correlated": 165620,
+     "published belief": 158273,
+     "published tensor": 156993
+    }
+   }
+  },
+  "5": {
+   "shots": 1275000,
+   "errors": {
+    "released": 332614,
+    "list": 328832,
+    "plain": 362417,
+    "own proof, else matching": 340032,
+    "any witness, else matching": 334242,
+    "matching, weights of the shot": 317917,
+    "guard, weights of the shot": 330248,
+    "guard and margin 3, weights of the shot": 322410,
+    "published matching": 365155,
+    "published correlated": 331371,
+    "published belief": 301035,
+    "published tensor": 291266
+   },
+   "per_round_percent": {
+    "released": 3.4919637172702798,
+    "list": 3.4250718066367813,
+    "plain": 4.110295237265987,
+    "own proof, else matching": 3.646433076700845,
+    "any witness, else matching": 3.533915242564939,
+    "matching, weights of the shot": 3.246361297672784,
+    "guard, weights of the shot": 3.45541210997013,
+    "guard and margin 3, weights of the shot": 3.311153766930669,
+    "published matching": 4.1745546473061,
+    "published correlated": 3.4883294228767623,
+    "published belief": 2.963461039811138,
+    "published tensor": 2.811472736322779
+   },
+   "released_against_plain": [
+    0.9177659988355955,
+    0.914762876612527,
+    0.920769121058664
+   ],
+   "against_released": {
+    "list": [
+     0.9886294623798156,
+     0.9869261309143246,
+     0.9903327938453067
+    ],
+    "plain": [
+     1.0896023618969737,
+     1.086330152829653,
+     1.0928745709642944
+    ],
+    "own proof, else matching": [
+     1.022302127992207,
+     1.0197293110200953,
+     1.0248749449643189
+    ],
+    "any witness, else matching": [
+     1.0048945624658012,
+     1.0040892628740947,
+     1.0056998620575077
+    ],
+    "matching, weights of the shot": [
+     0.9558136458477394,
+     0.9526340515752384,
+     0.9589932401202405
+    ],
+    "guard, weights of the shot": [
+     0.9928866493893823,
+     0.9923104272826474,
+     0.9934628714961172
+    ],
+    "guard and margin 3, weights of the shot": [
+     0.9693217964367105,
+     0.968379772396533,
+     0.970263820476888
+    ],
+    "published matching": [
+     1.097834126044003,
+     1.0945912629195178,
+     1.1010769891684882
+    ],
+    "published correlated": [
+     0.9962629354146247,
+     0.9932105708449557,
+     0.9993152999842938
+    ],
+    "published belief": [
+     0.9050581154130614,
+     0.9021631598819844,
+     0.9079530709441384
+    ],
+    "published tensor": [
+     0.8756877341302531,
+     0.872613700992941,
+     0.8787617672675653
+    ]
+   },
+   "by_rounds": {
+    "1": {
+     "released": 1065,
+     "list": 1030,
+     "plain": 843,
+     "own proof, else matching": 880,
+     "any witness, else matching": 969,
+     "matching, weights of the shot": 843,
+     "guard, weights of the shot": 979,
+     "guard and margin 3, weights of the shot": 957,
+     "published matching": 857,
+     "published correlated": 855,
+     "published belief": 846,
+     "published tensor": 811
+    },
+    "3": {
+     "released": 6824,
+     "list": 6687,
+     "plain": 7454,
+     "own proof, else matching": 6831,
+     "any witness, else matching": 6785,
+     "matching, weights of the shot": 6210,
+     "guard, weights of the shot": 6639,
+     "guard and margin 3, weights of the shot": 6374,
+     "published matching": 7726,
+     "published correlated": 6786,
+     "published belief": 5846,
+     "published tensor": 5433
+    },
+    "5": {
+     "released": 12905,
+     "list": 12624,
+     "plain": 14349,
+     "own proof, else matching": 13064,
+     "any witness, else matching": 12944,
+     "matching, weights of the shot": 11988,
+     "guard, weights of the shot": 12649,
+     "guard and margin 3, weights of the shot": 12066,
+     "published matching": 14600,
+     "published correlated": 12762,
+     "published belief": 11014,
+     "published tensor": 10500
+    },
+    "7": {
+     "released": 18085,
+     "list": 17822,
+     "plain": 20439,
+     "own proof, else matching": 18621,
+     "any witness, else matching": 18274,
+     "matching, weights of the shot": 16848,
+     "guard, weights of the shot": 17809,
+     "guard and margin 3, weights of the shot": 17025,
+     "published matching": 20600,
+     "published correlated": 17964,
+     "published belief": 15728,
+     "published tensor": 14885
+    },
+    "9": {
+     "released": 22145,
+     "list": 21814,
+     "plain": 24779,
+     "own proof, else matching": 22611,
+     "any witness, else matching": 22386,
+     "matching, weights of the shot": 20871,
+     "guard, weights of the shot": 21866,
+     "guard and margin 3, weights of the shot": 21024,
+     "published matching": 25237,
+     "published correlated": 21938,
+     "published belief": 19395,
+     "published tensor": 18523
+    },
+    "11": {
+     "released": 26440,
+     "list": 26047,
+     "plain": 29338,
+     "own proof, else matching": 27082,
+     "any witness, else matching": 26647,
+     "matching, weights of the shot": 24862,
+     "guard, weights of the shot": 26196,
+     "guard and margin 3, weights of the shot": 25263,
+     "published matching": 29671,
+     "published correlated": 26029,
+     "published belief": 23343,
+     "published tensor": 22483
+    },
+    "13": {
+     "released": 29465,
+     "list": 29018,
+     "plain": 32459,
+     "own proof, else matching": 30060,
+     "any witness, else matching": 29623,
+     "matching, weights of the shot": 27875,
+     "guard, weights of the shot": 29245,
+     "guard and margin 3, weights of the shot": 28359,
+     "published matching": 32780,
+     "published correlated": 29228,
+     "published belief": 26085,
+     "published tensor": 24951
+    },
+    "15": {
+     "released": 32235,
+     "list": 31873,
+     "plain": 35707,
+     "own proof, else matching": 33101,
+     "any witness, else matching": 32447,
+     "matching, weights of the shot": 30825,
+     "guard, weights of the shot": 32036,
+     "guard and margin 3, weights of the shot": 31265,
+     "published matching": 35957,
+     "published correlated": 32420,
+     "published belief": 29098,
+     "published tensor": 28164
+    },
+    "17": {
+     "released": 34945,
+     "list": 34515,
+     "plain": 38053,
+     "own proof, else matching": 35865,
+     "any witness, else matching": 35159,
+     "matching, weights of the shot": 33304,
+     "guard, weights of the shot": 34737,
+     "guard and margin 3, weights of the shot": 33985,
+     "published matching": 38157,
+     "published correlated": 34936,
+     "published belief": 31659,
+     "published tensor": 30568
+    },
+    "19": {
+     "released": 37232,
+     "list": 36920,
+     "plain": 40170,
+     "own proof, else matching": 37940,
+     "any witness, else matching": 37387,
+     "matching, weights of the shot": 35954,
+     "guard, weights of the shot": 37110,
+     "guard and margin 3, weights of the shot": 36448,
+     "published matching": 40372,
+     "published correlated": 37209,
+     "published belief": 34252,
+     "published tensor": 33433
+    },
+    "21": {
+     "released": 29044,
+     "list": 28854,
+     "plain": 31017,
+     "own proof, else matching": 29786,
+     "any witness, else matching": 29169,
+     "matching, weights of the shot": 28318,
+     "guard, weights of the shot": 28971,
+     "guard and margin 3, weights of the shot": 28570,
+     "published matching": 31282,
+     "published correlated": 28979,
+     "published belief": 26871,
+     "published tensor": 26154
+    },
+    "23": {
+     "released": 40382,
+     "list": 40179,
+     "plain": 43437,
+     "own proof, else matching": 41552,
+     "any witness, else matching": 40535,
+     "matching, weights of the shot": 39105,
+     "guard, weights of the shot": 40250,
+     "guard and margin 3, weights of the shot": 39719,
+     "published matching": 43436,
+     "published correlated": 40470,
+     "published belief": 37599,
+     "published tensor": 36739
+    },
+    "25": {
+     "released": 41847,
+     "list": 41449,
+     "plain": 44372,
+     "own proof, else matching": 42639,
+     "any witness, else matching": 41917,
+     "matching, weights of the shot": 40914,
+     "guard, weights of the shot": 41761,
+     "guard and margin 3, weights of the shot": 41355,
+     "published matching": 44480,
+     "published correlated": 41795,
+     "published belief": 39299,
+     "published tensor": 38622
+    }
+   }
+  }
+ },
+ "scores": {
+  "P1 released / plain matching: 0.85 to 0.97 at d = 3, 0.92 to 1.06 at d = 5": {
+   "holds": false,
+   "numbers": "{3: [0.9256, 0.9243, 0.927], 5: [0.9178, 0.9148, 0.9208]}"
+  },
+  "P2 error per round of the released pipeline, d = 5 / d = 3, between 1.00 and 1.15": {
+   "holds": true,
+   "numbers": "1.0474"
+  },
+  "P3 proof and margin 3: 0.80 to 0.95 of the errors of the released, and at most 1.01 times matching with the weights of the shot": {
+   "holds": false,
+   "numbers": "{3: [1.0002, 1.0024], 5: [0.9693, 1.0141]}"
+  },
+  "P4 proof only: 0.93 to 1.00 of the errors of the released": {
+   "holds": false,
+   "numbers": "{3: 1.0017, 5: 0.9929}"
+  },
+  "AGAINST: released more than 10 % worse than plain at d = 5, or not better at d = 3 (HOLDS = the case against is met)": {
+   "holds": false,
+   "numbers": "{3: 0.9256, 5: 0.9178}"
+  }
+ }
+}

@@ -1,0 +1,18 @@
+\begin{table*}[tbp]
+\caption{\label{stab:blind}Answers written down before the networks were run on the sets. \emph{Left out}: sets for which the network lists an edge that is not on the path (a condition fixed in advance). \emph{Compared}: the other sets. \emph{Near ties}: answers that a rounding could change, set apart in advance. Answers that were known when the prediction was written are not counted.}
+\begin{ruledtabular}
+\begin{tabular}{lrrrrr}
+test & compared & left out & near ties & answers & wrong \\
+\colrule
+Fast, chosen sets, $d=25$, 41; five levels of trust below 2 & -- & -- & 0 & 380 & 0 \\
+Accurate, chosen sets, $d=33$, 41; the same levels & -- & -- & 3 & 447 & 0 \\
+Fast, all sets of up to $(d-1)/2$ faults, $d=9$ to 17; the same levels & 76\,635 & 10\,656 & 2881 & 380\,294 & 0 \\
+Fast, the same lists, $d=9$ to 15; trust $1/4$ and $1/10$ & 19\,100 & 2656 & 19 & 38\,181 & 0 \\
+Accurate, all sets of up to $(d-1)/2$ faults, $d=9$ to 17; five levels & 72\,302 & 14\,989 & 2641 & 358\,869 & 0 \\
+both released pipelines, 118 constructed sets, $d=41$ & -- & -- & 0 & 221 & 0 \\
+failing sets of Ref.~\cite{bonilla2026certifiedtests} on a diagonal path, both bases, $d=9$ to 21; seven levels & -- & -- & 110 & 5689 & 0 \\
+\colrule
+different answers in all (519 stand in two rows) &  &  &  & 783\,562 & 0 \\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}

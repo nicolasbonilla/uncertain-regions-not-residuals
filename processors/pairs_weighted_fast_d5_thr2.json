@@ -1,0 +1,97 @@
+{
+ "files": [
+  "pairsfast_t2_d5_census.json"
+ ],
+ "model": "fast",
+ "d": 5,
+ "T": 5,
+ "basis": "Z",
+ "p": 0.003,
+ "decision_threshold": 2.0,
+ "mechanisms": 1687,
+ "P0": 0.09546844980157758,
+ "probability_of_exactly_two_mechanisms": 0.26402655487453097,
+ "levels": {
+  "2.0000": {
+   "wrong_pairs": 305,
+   "tied_pairs": 0,
+   "probability_wrong": 4.986448315909717e-06,
+   "probability_tied": 0.0,
+   "share_of_exactly_two": 1.88861621069871e-05,
+   "ratio_to_plain": 0.8497163619778679,
+   "ratio_to_released": 1.0
+  },
+  "1.5000": {
+   "wrong_pairs": 319,
+   "tied_pairs": 0,
+   "probability_wrong": 5.051391333043372e-06,
+   "probability_tied": 0.0,
+   "share_of_exactly_two": 1.9132133642556757e-05,
+   "ratio_to_plain": 0.8607829851049158,
+   "ratio_to_released": 1.0130239025894339
+  },
+  "1.3333": {
+   "wrong_pairs": 390,
+   "tied_pairs": 0,
+   "probability_wrong": 6.675544846530825e-06,
+   "probability_tied": 0.0,
+   "share_of_exactly_two": 2.5283611528026546e-05,
+   "ratio_to_plain": 1.1375470719542455,
+   "ratio_to_released": 1.3387373985672109
+  },
+  "1.0000": {
+   "wrong_pairs": 406,
+   "tied_pairs": 4,
+   "probability_wrong": 6.916258262194551e-06,
+   "probability_tied": 3.8207242857293875e-08,
+   "share_of_exactly_two": 2.6195313064177395e-05,
+   "ratio_to_plain": 1.1785658722864278,
+   "ratio_to_released": 1.3870109192002653
+  },
+  "0.6667": {
+   "wrong_pairs": 502,
+   "tied_pairs": 0,
+   "probability_wrong": 8.402630261511567e-06,
+   "probability_tied": 0.0,
+   "share_of_exactly_two": 3.18249437656171e-05,
+   "ratio_to_plain": 1.4318512826206182,
+   "ratio_to_released": 1.6850932225051265
+  },
+  "0.5000": {
+   "wrong_pairs": 576,
+   "tied_pairs": 0,
+   "probability_wrong": 9.793432981038763e-06,
+   "probability_tied": 0.0,
+   "share_of_exactly_two": 3.7092606028559275e-05,
+   "ratio_to_plain": 1.6688511976292573,
+   "ratio_to_released": 1.9640097240739314
+  },
+  "0.2500": {
+   "wrong_pairs": 882,
+   "tied_pairs": 0,
+   "probability_wrong": 1.1447063035032898e-05,
+   "probability_tied": 0.0,
+   "share_of_exactly_two": 4.3355726246826566e-05,
+   "ratio_to_plain": 1.9506382381274028,
+   "ratio_to_released": 2.295634549847835
+  },
+  "0.1000": {
+   "wrong_pairs": 832,
+   "tied_pairs": 0,
+   "probability_wrong": 1.0121020012651594e-05,
+   "probability_tied": 0.0,
+   "share_of_exactly_two": 3.833334119540075e-05,
+   "ratio_to_plain": 1.7246737075798895,
+   "ratio_to_released": 2.0297051872290663
+  },
+  "0.0000": {
+   "wrong_pairs": 588,
+   "tied_pairs": 0,
+   "probability_wrong": 5.86836800965308e-06,
+   "probability_tied": 0.0,
+   "share_of_exactly_two": 2.22264310210835e-05,
+   "ratio_to_plain": 1.0,
+   "ratio_to_released": 1.1768632978566163
+  }
+ }
+}

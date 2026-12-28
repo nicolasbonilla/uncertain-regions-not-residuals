@@ -1,0 +1,20 @@
+\begin{table*}[tbp]
+\caption{\label{stab:time}What the rule costs behind the network Fast on one core of a cloud server. \emph{Events}: per run. \emph{Alone}: time of correlated matching of all events, in microseconds per run. \emph{Runs}: runs with a round in doubt, in \%. The other columns are times in units of that of correlated matching: plain matching of the leftovers, the two signs, correlated matching of the runs in doubt, the last check of every run, and all this together. Four rounds on each side; $G=10$ on the processor, $G=D/2$ in the simulations.}
+\begin{ruledtabular}
+\begin{tabular}{rlrrrrrrrrr}
+& & & & & & \multicolumn{5}{c}{in units of ``alone''} \\
+$d$ & runs from & number & events & alone & runs & leftovers & signs & second call & last check & together \\
+\colrule
+7 & processor, 10 cycles & 4000 & 35 & 66 & 9 & 0.08 & 0.12 & 0.17 & 0.06 & 0.43 \\
+7 & processor, 30 cycles & 2000 & 120 & 285 & 30 & 0.06 & 0.19 & 0.24 & 0.07 & 0.55 \\
+7 & processor, 50 cycles & 1000 & 186 & 496 & 43 & 0.05 & 0.24 & 0.26 & 0.07 & 0.63 \\
+9 & simulated, 0.5\,\% & 2000 & 54 & 91 & 9 & 0.07 & 0.11 & 0.16 & 0.08 & 0.41 \\
+13 & simulated, 0.3\,\% & 1000 & 107 & 210 & 2 & 0.03 & 0.12 & 0.02 & 0.11 & 0.28 \\
+13 & simulated, 0.5\,\% & 1000 & 173 & 366 & 14 & 0.05 & 0.16 & 0.18 & 0.10 & 0.49 \\
+17 & simulated, 0.3\,\% & 400 & 249 & 525 & 2 & 0.03 & 0.19 & 0.02 & 0.14 & 0.38 \\
+17 & simulated, 0.5\,\% & 400 & 400 & 1062 & 16 & 0.04 & 0.12 & 0.19 & 0.08 & 0.42 \\
+21 & simulated, 0.3\,\% & 200 & 482 & 1172 & 0 & 0.02 & 0.16 & 0.00 & 0.13 & 0.31 \\
+21 & simulated, 0.5\,\% & 200 & 777 & 2928 & 23 & 0.03 & 0.13 & 0.22 & 0.06 & 0.43 \\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}

@@ -1,0 +1,113 @@
+{
+ "files": {
+  "pairsfast_t2_d5_census.json": "5dabef1cf0fc9abb7cbe3a507f19bd1f9d8f3f123c4a833365105dda4a0397ab"
+ },
+ "model": "fast",
+ "d": 5,
+ "levels": [
+  "2.0000",
+  "1.5000",
+  "1.3333",
+  "1.0000",
+  "0.6667",
+  "0.5000",
+  "0.2500",
+  "0.1000",
+  "0.0000"
+ ],
+ "table": {
+  "2.0000": {
+   "wrong": 305,
+   "ties": 0,
+   "released_wrong_right_here": 0,
+   "plain_wrong_right_here": 482,
+   "new": 0
+  },
+  "1.5000": {
+   "wrong": 319,
+   "ties": 0,
+   "released_wrong_right_here": 12,
+   "plain_wrong_right_here": 456,
+   "new": 0
+  },
+  "1.3333": {
+   "wrong": 390,
+   "ties": 0,
+   "released_wrong_right_here": 12,
+   "plain_wrong_right_here": 455,
+   "new": 70
+  },
+  "1.0000": {
+   "wrong": 406,
+   "ties": 4,
+   "released_wrong_right_here": 15,
+   "plain_wrong_right_here": 455,
+   "new": 89
+  },
+  "0.6667": {
+   "wrong": 502,
+   "ties": 0,
+   "released_wrong_right_here": 30,
+   "plain_wrong_right_here": 389,
+   "new": 134
+  },
+  "0.5000": {
+   "wrong": 576,
+   "ties": 0,
+   "released_wrong_right_here": 47,
+   "plain_wrong_right_here": 382,
+   "new": 218
+  },
+  "0.2500": {
+   "wrong": 882,
+   "ties": 0,
+   "released_wrong_right_here": 107,
+   "plain_wrong_right_here": 0,
+   "new": 202
+  },
+  "0.1000": {
+   "wrong": 832,
+   "ties": 0,
+   "released_wrong_right_here": 135,
+   "plain_wrong_right_here": 0,
+   "new": 180
+  },
+  "0.0000": {
+   "wrong": 588,
+   "ties": 0,
+   "released_wrong_right_here": 199,
+   "plain_wrong_right_here": 0,
+   "new": 0
+  }
+ },
+ "released_wrong": 305,
+ "plain_wrong": 588,
+ "patterns": {
+  "rrwwwwrrr": 10,
+  "wwwwwwrrr": 60,
+  "wwwwwwwwr": 64,
+  "rrrrwwrrr": 7,
+  "rrwwwwwrr": 19,
+  "wwwwwwwrr": 28,
+  "rrrrwwwrr": 3,
+  "wrrrrrrrr": 12,
+  "wwwwwrrrr": 17,
+  "wwwwrrrrr": 15,
+  "rrrrrrwww": 382,
+  "wwwwwwwww": 106,
+  "rrwwwwwwr": 40,
+  "rrrrrwwwr": 106,
+  "rrrrwwwwr": 32,
+  "rrrrrwwww": 7,
+  "rrrrwwwww": 66,
+  "rwwwwwwww": 26,
+  "rrwwwwwww": 1,
+  "wwwrrrrrr": 3,
+  "rrrtwwwwr": 1,
+  "rrrwwrrrr": 19,
+  "rrwwrrrrr": 1,
+  "rrrrrrwwr": 1,
+  "rrrtwrrrr": 3
+ },
+ "not_monotone": 242
+}

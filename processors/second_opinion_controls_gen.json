@@ -1,0 +1,1087 @@
+{
+ "controls": [],
+ "missing": 0,
+ "sets": {
+  "gen": {
+   "all": {
+    "shots": 1410000,
+    "matching": 6338,
+    "alone": {
+     "network": 9594,
+     "library plain": 13093,
+     "library correlated": 7227,
+     "coin": 705828,
+     "always the other": 1403662
+    },
+    "second": {
+     "network | 1": {
+      "errors": 5934,
+      "repaired": 1378,
+      "spoiled": 974,
+      "ratio": 0.9362574944777532,
+      "p": 8.086242347441078e-17
+     },
+     "network | 3": {
+      "errors": 6607,
+      "repaired": 2388,
+      "spoiled": 2657,
+      "ratio": 1.0424424108551593,
+      "p": 0.00016066557114074466
+     },
+     "library plain | 1": {
+      "errors": 6381,
+      "repaired": 1255,
+      "spoiled": 1298,
+      "ratio": 1.0067844745976648,
+      "p": 0.40584556416988643
+     },
+     "library plain | 3": {
+      "errors": 7954,
+      "repaired": 2196,
+      "spoiled": 3812,
+      "ratio": 1.254970022088987,
+      "p": 1.391918613762488e-97
+     },
+     "library correlated | 1": {
+      "errors": 6720,
+      "repaired": 855,
+      "spoiled": 1237,
+      "ratio": 1.0602713789839067,
+      "p": 6.657792760018217e-17
+     },
+     "library correlated | 3": {
+      "errors": 7185,
+      "repaired": 1060,
+      "spoiled": 1907,
+      "ratio": 1.1336383717260965,
+      "p": 3.9228460155849054e-55
+     },
+     "coin | 1": {
+      "errors": 6900,
+      "repaired": 1178,
+      "spoiled": 1740,
+      "ratio": 1.0886715052066898,
+      "p": 2.0641519540720063e-25
+     },
+     "coin | 3": {
+      "errors": 11673,
+      "repaired": 2431,
+      "spoiled": 7766,
+      "ratio": 1.8417481855474913,
+      "p": 0.0
+     },
+     "always the other | 1": {
+      "errors": 7484,
+      "repaired": 2400,
+      "spoiled": 3546,
+      "ratio": 1.1808141369517198,
+      "p": 3.543662628162377e-50
+     },
+     "always the other | 3": {
+      "errors": 17116,
+      "repaired": 4904,
+      "spoiled": 15682,
+      "ratio": 2.700536446828653,
+      "p": 0.0
+     }
+    }
+   },
+   "d = 5, 50 rounds, p = 0.003": {
+    "shots": 100000,
+    "matching": 1826,
+    "alone": {
+     "network": 1987,
+     "library plain": 3464,
+     "library correlated": 2116,
+     "coin": 50375,
+     "always the other": 98174
+    },
+    "second": {
+     "network | 1": {
+      "errors": 1715,
+      "repaired": 370,
+      "spoiled": 259,
+      "ratio": 0.93921139101862,
+      "p": 1.0990746773179906e-05
+     },
+     "network | 3": {
+      "errors": 1797,
+      "repaired": 633,
+      "spoiled": 604,
+      "ratio": 0.984118291347207,
+      "p": 0.42597944405372956
+     },
+     "library plain | 1": {
+      "errors": 1892,
+      "repaired": 330,
+      "spoiled": 396,
+      "ratio": 1.036144578313253,
+      "p": 0.01579083491033011
+     },
+     "library plain | 3": {
+      "errors": 2299,
+      "repaired": 592,
+      "spoiled": 1065,
+      "ratio": 1.2590361445783131,
+      "p": 1.7015195025453318e-31
+     },
+     "library correlated | 1": {
+      "errors": 1985,
+      "repaired": 216,
+      "spoiled": 375,
+      "ratio": 1.0870755750273822,
+      "p": 6.232346794000541e-11
+     },
+     "library correlated | 3": {
+      "errors": 2101,
+      "repaired": 260,
+      "spoiled": 535,
+      "ratio": 1.1506024096385543,
+      "p": 9.486159140874611e-23
+     },
+     "coin | 1": {
+      "errors": 2058,
+      "repaired": 323,
+      "spoiled": 555,
+      "ratio": 1.1270536692223438,
+      "p": 4.461000823175533e-15
+     },
+     "coin | 3": {
+      "errors": 3532,
+      "repaired": 658,
+      "spoiled": 2364,
+      "ratio": 1.9342825848849945,
+      "p": 5.364309685822964e-224
+     },
+     "always the other | 1": {
+      "errors": 2254,
+      "repaired": 670,
+      "spoiled": 1098,
+      "ratio": 1.234392113910186,
+      "p": 1.8812733407257754e-24
+     },
+     "always the other | 3": {
+      "errors": 5218,
+      "repaired": 1357,
+      "spoiled": 4749,
+      "ratio": 2.8576122672508215,
+      "p": 0.0
+     }
+    }
+   },
+   "d = 5, 50 rounds, p = 0.005": {
+    "shots": 20000,
+    "matching": 1683,
+    "alone": {
+     "network": 1913,
+     "library plain": 2618,
+     "library correlated": 1879,
+     "coin": 9795,
+     "always the other": 18317
+    },
+    "second": {
+     "network | 1": {
+      "errors": 1589,
+      "repaired": 365,
+      "spoiled": 271,
+      "ratio": 0.9441473559120618,
+      "p": 0.00022090590230171926
+     },
+     "network | 3": {
+      "errors": 1771,
+      "repaired": 563,
+      "spoiled": 651,
+      "ratio": 1.0522875816993464,
+      "p": 0.012494934676530239
+     },
+     "library plain | 1": {
+      "errors": 1697,
+      "repaired": 344,
+      "spoiled": 358,
+      "ratio": 1.008318478906714,
+      "p": 0.6237029931597958
+     },
+     "library plain | 3": {
+      "errors": 2083,
+      "repaired": 555,
+      "spoiled": 955,
+      "ratio": 1.23767082590612,
+      "p": 5.227267979073937e-25
+     },
+     "library correlated | 1": {
+      "errors": 1755,
+      "repaired": 237,
+      "spoiled": 309,
+      "ratio": 1.0427807486631016,
+      "p": 0.002347305913640234
+     },
+     "library correlated | 3": {
+      "errors": 1871,
+      "repaired": 279,
+      "spoiled": 467,
+      "ratio": 1.1117052881758764,
+      "p": 5.882624691662091e-12
+     },
+     "coin | 1": {
+      "errors": 1758,
+      "repaired": 352,
+      "spoiled": 427,
+      "ratio": 1.0445632798573976,
+      "p": 0.007977026984116174
+     },
+     "coin | 3": {
+      "errors": 2779,
+      "repaired": 706,
+      "spoiled": 1802,
+      "ratio": 1.6512180629827689,
+      "p": 1.4746223843327691e-109
+     },
+     "always the other | 1": {
+      "errors": 1889,
+      "repaired": 691,
+      "spoiled": 897,
+      "ratio": 1.1224004753416519,
+      "p": 2.587649368269586e-07
+     },
+     "always the other | 3": {
+      "errors": 4049,
+      "repaired": 1342,
+      "spoiled": 3708,
+      "ratio": 2.4058229352347,
+      "p": 1.607053866047942e-252
+     }
+    }
+   },
+   "d = 7, 5 rounds, p = 0.005": {
+    "shots": 100000,
+    "matching": 402,
+    "alone": {
+     "network": 536,
+     "library plain": 659,
+     "library correlated": 436,
+     "coin": 50287,
+     "always the other": 99598
+    },
+    "second": {
+     "network | 1": {
+      "errors": 353,
+      "repaired": 98,
+      "spoiled": 49,
+      "ratio": 0.8781094527363185,
+      "p": 6.517525759627374e-05
+     },
+     "network | 3": {
+      "errors": 386,
+      "repaired": 168,
+      "spoiled": 152,
+      "ratio": 0.9601990049751243,
+      "p": 0.40177257240371217
+     },
+     "library plain | 1": {
+      "errors": 380,
+      "repaired": 81,
+      "spoiled": 59,
+      "ratio": 0.945273631840796,
+      "p": 0.0755508287526569
+     },
+     "library plain | 3": {
+      "errors": 446,
+      "repaired": 144,
+      "spoiled": 188,
+      "ratio": 1.109452736318408,
+      "p": 0.018144635781545224
+     },
+     "library correlated | 1": {
+      "errors": 412,
+      "repaired": 50,
+      "spoiled": 60,
+      "ratio": 1.0248756218905473,
+      "p": 0.39092745669949386
+     },
+     "library correlated | 3": {
+      "errors": 436,
+      "repaired": 65,
+      "spoiled": 99,
+      "ratio": 1.0845771144278606,
+      "p": 0.009756084718006111
+     },
+     "coin | 1": {
+      "errors": 431,
+      "repaired": 67,
+      "spoiled": 96,
+      "ratio": 1.072139303482587,
+      "p": 0.02798897191188049
+     },
+     "coin | 3": {
+      "errors": 735,
+      "repaired": 143,
+      "spoiled": 476,
+      "ratio": 1.828358208955224,
+      "p": 1.000194114671278e-42
+     },
+     "always the other | 1": {
+      "errors": 446,
+      "repaired": 148,
+      "spoiled": 192,
+      "ratio": 1.109452736318408,
+      "p": 0.01956680737288477
+     },
+     "always the other | 3": {
+      "errors": 1081,
+      "repaired": 315,
+      "spoiled": 994,
+      "ratio": 2.689054726368159,
+      "p": 3.4135634820047796e-82
+     }
+    }
+   },
+   "d = 7, 50 rounds, p = 0.003": {
+    "shots": 100000,
+    "matching": 396,
+    "alone": {
+     "network": 548,
+     "library plain": 1141,
+     "library correlated": 474,
+     "coin": 50169,
+     "always the other": 99604
+    },
+    "second": {
+     "network | 1": {
+      "errors": 374,
+      "repaired": 86,
+      "spoiled": 64,
+      "ratio": 0.9444444444444444,
+      "p": 0.08607110318597846
+     },
+     "network | 3": {
+      "errors": 407,
+      "repaired": 155,
+      "spoiled": 166,
+      "ratio": 1.0277777777777777,
+      "p": 0.5768135509871233
+     },
+     "library plain | 1": {
+      "errors": 412,
+      "repaired": 75,
+      "spoiled": 91,
+      "ratio": 1.0404040404040404,
+      "p": 0.2442499271206729
+     },
+     "library plain | 3": {
+      "errors": 536,
+      "repaired": 146,
+      "spoiled": 286,
+      "ratio": 1.3535353535353536,
+      "p": 1.5169179187189895e-11
+     },
+     "library correlated | 1": {
+      "errors": 433,
+      "repaired": 52,
+      "spoiled": 89,
+      "ratio": 1.0934343434343434,
+      "p": 0.0023131070595484387
+     },
+     "library correlated | 3": {
+      "errors": 471,
+      "repaired": 67,
+      "spoiled": 142,
+      "ratio": 1.1893939393939394,
+      "p": 2.3084486447139388e-07
+     },
+     "coin | 1": {
+      "errors": 448,
+      "repaired": 71,
+      "spoiled": 123,
+      "ratio": 1.1313131313131313,
+      "p": 0.00023177105980308151
+     },
+     "coin | 3": {
+      "errors": 815,
+      "repaired": 163,
+      "spoiled": 582,
+      "ratio": 2.058080808080808,
+      "p": 5.110447849676801e-56
+     },
+     "always the other | 1": {
+      "errors": 494,
+      "repaired": 136,
+      "spoiled": 234,
+      "ratio": 1.2474747474747474,
+      "p": 3.952105769611953e-07
+     },
+     "always the other | 3": {
+      "errors": 1222,
+      "repaired": 304,
+      "spoiled": 1130,
+      "ratio": 3.085858585858586,
+      "p": 7.763992105374068e-112
+     }
+    }
+   },
+   "d = 7, 50 rounds, p = 0.005": {
+    "shots": 20000,
+    "matching": 676,
+    "alone": {
+     "network": 1052,
+     "library plain": 1556,
+     "library correlated": 782,
+     "coin": 10035,
+     "always the other": 19324
+    },
+    "second": {
+     "network | 1": {
+      "errors": 630,
+      "repaired": 169,
+      "spoiled": 123,
+      "ratio": 0.9319526627218935,
+      "p": 0.008341548748821682
+     },
+     "network | 3": {
+      "errors": 727,
+      "repaired": 293,
+      "spoiled": 344,
+      "ratio": 1.0754437869822486,
+      "p": 0.04749811420040411
+     },
+     "library plain | 1": {
+      "errors": 667,
+      "repaired": 146,
+      "spoiled": 137,
+      "ratio": 0.9866863905325444,
+      "p": 0.6344722831590176
+     },
+     "library plain | 3": {
+      "errors": 899,
+      "repaired": 252,
+      "spoiled": 475,
+      "ratio": 1.3298816568047338,
+      "p": 1.0518312576456043e-16
+     },
+     "library correlated | 1": {
+      "errors": 716,
+      "repaired": 106,
+      "spoiled": 146,
+      "ratio": 1.0591715976331362,
+      "p": 0.013859149316426508
+     },
+     "library correlated | 3": {
+      "errors": 776,
+      "repaired": 134,
+      "spoiled": 234,
+      "ratio": 1.1479289940828403,
+      "p": 2.08605389040925e-07
+     },
+     "coin | 1": {
+      "errors": 732,
+      "repaired": 131,
+      "spoiled": 187,
+      "ratio": 1.0828402366863905,
+      "p": 0.001993484362282389
+     },
+     "coin | 3": {
+      "errors": 1236,
+      "repaired": 259,
+      "spoiled": 819,
+      "ratio": 1.8284023668639053,
+      "p": 3.5296114559896586e-68
+     },
+     "always the other | 1": {
+      "errors": 789,
+      "repaired": 269,
+      "spoiled": 382,
+      "ratio": 1.1671597633136095,
+      "p": 1.0824943248134237e-05
+     },
+     "always the other | 3": {
+      "errors": 1807,
+      "repaired": 550,
+      "spoiled": 1681,
+      "ratio": 2.673076923076923,
+      "p": 1.9530007920202503e-132
+     }
+    }
+   },
+   "d = 9, 10 rounds, p = 0.005": {
+    "shots": 100000,
+    "matching": 300,
+    "alone": {
+     "network": 818,
+     "library plain": 764,
+     "library correlated": 350,
+     "coin": 49922,
+     "always the other": 99700
+    },
+    "second": {
+     "network | 1": {
+      "errors": 284,
+      "repaired": 60,
+      "spoiled": 44,
+      "ratio": 0.9466666666666667,
+      "p": 0.14095628821231337
+     },
+     "network | 3": {
+      "errors": 329,
+      "repaired": 131,
+      "spoiled": 160,
+      "ratio": 1.0966666666666667,
+      "p": 0.10055140621221484
+     },
+     "library plain | 1": {
+      "errors": 301,
+      "repaired": 56,
+      "spoiled": 57,
+      "ratio": 1.0033333333333334,
+      "p": 1.0
+     },
+     "library plain | 3": {
+      "errors": 380,
+      "repaired": 107,
+      "spoiled": 187,
+      "ratio": 1.2666666666666666,
+      "p": 3.57791580125735e-06
+     },
+     "library correlated | 1": {
+      "errors": 327,
+      "repaired": 39,
+      "spoiled": 66,
+      "ratio": 1.09,
+      "p": 0.010817905625818868
+     },
+     "library correlated | 3": {
+      "errors": 345,
+      "repaired": 53,
+      "spoiled": 98,
+      "ratio": 1.15,
+      "p": 0.00031242467996646806
+     },
+     "coin | 1": {
+      "errors": 316,
+      "repaired": 56,
+      "spoiled": 72,
+      "ratio": 1.0533333333333332,
+      "p": 0.1846826270596634
+     },
+     "coin | 3": {
+      "errors": 525,
+      "repaired": 120,
+      "spoiled": 345,
+      "ratio": 1.75,
+      "p": 2.804160714600168e-26
+     },
+     "always the other | 1": {
+      "errors": 351,
+      "repaired": 109,
+      "spoiled": 160,
+      "ratio": 1.17,
+      "p": 0.002239493318924923
+     },
+     "always the other | 3": {
+      "errors": 801,
+      "repaired": 230,
+      "spoiled": 731,
+      "ratio": 2.67,
+      "p": 2.1377003209716116e-61
+     }
+    }
+   },
+   "d = 9, 5 rounds, p = 0.003": {
+    "shots": 400000,
+    "matching": 37,
+    "alone": {
+     "network": 127,
+     "library plain": 90,
+     "library correlated": 41,
+     "coin": 200418,
+     "always the other": 399963
+    },
+    "second": {
+     "network | 1": {
+      "errors": 30,
+      "repaired": 13,
+      "spoiled": 6,
+      "ratio": 0.8108108108108109,
+      "p": 0.167068481445313
+     },
+     "network | 3": {
+      "errors": 40,
+      "repaired": 18,
+      "spoiled": 21,
+      "ratio": 1.0810810810810811,
+      "p": 0.7492586247608435
+     },
+     "library plain | 1": {
+      "errors": 29,
+      "repaired": 11,
+      "spoiled": 3,
+      "ratio": 0.7837837837837838,
+      "p": 0.05737304687500017
+     },
+     "library plain | 3": {
+      "errors": 35,
+      "repaired": 17,
+      "spoiled": 15,
+      "ratio": 0.9459459459459459,
+      "p": 0.8600500659085737
+     },
+     "library correlated | 1": {
+      "errors": 37,
+      "repaired": 7,
+      "spoiled": 7,
+      "ratio": 1.0,
+      "p": 1.0
+     },
+     "library correlated | 3": {
+      "errors": 41,
+      "repaired": 9,
+      "spoiled": 13,
+      "ratio": 1.1081081081081081,
+      "p": 0.5234670639038085
+     },
+     "coin | 1": {
+      "errors": 45,
+      "repaired": 6,
+      "spoiled": 14,
+      "ratio": 1.2162162162162162,
+      "p": 0.11531829833984385
+     },
+     "coin | 3": {
+      "errors": 82,
+      "repaired": 7,
+      "spoiled": 52,
+      "ratio": 2.2162162162162162,
+      "p": 1.3589917802203402e-09
+     },
+     "always the other | 1": {
+      "errors": 43,
+      "repaired": 15,
+      "spoiled": 21,
+      "ratio": 1.162162162162162,
+      "p": 0.40503224614076205
+     },
+     "always the other | 3": {
+      "errors": 104,
+      "repaired": 29,
+      "spoiled": 96,
+      "ratio": 2.810810810810811,
+      "p": 1.4292764071780615e-09
+     }
+    }
+   },
+   "d = 9, 5 rounds, p = 0.004": {
+    "shots": 200000,
+    "matching": 97,
+    "alone": {
+     "network": 296,
+     "library plain": 192,
+     "library correlated": 108,
+     "coin": 99767,
+     "always the other": 199903
+    },
+    "second": {
+     "network | 1": {
+      "errors": 83,
+      "repaired": 29,
+      "spoiled": 15,
+      "ratio": 0.8556701030927835,
+      "p": 0.04876676590447507
+     },
+     "network | 3": {
+      "errors": 109,
+      "repaired": 44,
+      "spoiled": 56,
+      "ratio": 1.1237113402061856,
+      "p": 0.27125302407382784
+     },
+     "library plain | 1": {
+      "errors": 84,
+      "repaired": 26,
+      "spoiled": 13,
+      "ratio": 0.865979381443299,
+      "p": 0.053251914097927615
+     },
+     "library plain | 3": {
+      "errors": 102,
+      "repaired": 38,
+      "spoiled": 43,
+      "ratio": 1.0515463917525774,
+      "p": 0.656992467586342
+     },
+     "library correlated | 1": {
+      "errors": 102,
+      "repaired": 17,
+      "spoiled": 22,
+      "ratio": 1.0515463917525774,
+      "p": 0.5223973804968418
+     },
+     "library correlated | 3": {
+      "errors": 108,
+      "repaired": 22,
+      "spoiled": 33,
+      "ratio": 1.1134020618556701,
+      "p": 0.1770013647703601
+     },
+     "coin | 1": {
+      "errors": 105,
+      "repaired": 16,
+      "spoiled": 24,
+      "ratio": 1.0824742268041236,
+      "p": 0.2681872510547646
+     },
+     "coin | 3": {
+      "errors": 180,
+      "repaired": 33,
+      "spoiled": 116,
+      "ratio": 1.8556701030927836,
+      "p": 5.017947665978925e-12
+     },
+     "always the other | 1": {
+      "errors": 117,
+      "repaired": 36,
+      "spoiled": 56,
+      "ratio": 1.2061855670103092,
+      "p": 0.04701156164485279
+     },
+     "always the other | 3": {
+      "errors": 268,
+      "repaired": 69,
+      "spoiled": 240,
+      "ratio": 2.7628865979381443,
+      "p": 2.689490542773733e-23
+     }
+    }
+   },
+   "d = 9, 5 rounds, p = 0.005": {
+    "shots": 200000,
+    "matching": 325,
+    "alone": {
+     "network": 917,
+     "library plain": 639,
+     "library correlated": 358,
+     "coin": 99815,
+     "always the other": 199675
+    },
+    "second": {
+     "network | 1": {
+      "errors": 306,
+      "repaired": 65,
+      "spoiled": 46,
+      "ratio": 0.9415384615384615,
+      "p": 0.08708912722374855
+     },
+     "network | 3": {
+      "errors": 343,
+      "repaired": 136,
+      "spoiled": 154,
+      "ratio": 1.0553846153846154,
+      "p": 0.3181474358528358
+     },
+     "library plain | 1": {
+      "errors": 324,
+      "repaired": 59,
+      "spoiled": 58,
+      "ratio": 0.9969230769230769,
+      "p": 1.0
+     },
+     "library plain | 3": {
+      "errors": 376,
+      "repaired": 117,
+      "spoiled": 168,
+      "ratio": 1.156923076923077,
+      "p": 0.002992091172885387
+     },
+     "library correlated | 1": {
+      "errors": 346,
+      "repaired": 36,
+      "spoiled": 57,
+      "ratio": 1.0646153846153845,
+      "p": 0.03751423180190001
+     },
+     "library correlated | 3": {
+      "errors": 360,
+      "repaired": 48,
+      "spoiled": 83,
+      "ratio": 1.1076923076923078,
+      "p": 0.0028288955142736147
+     },
+     "coin | 1": {
+      "errors": 352,
+      "repaired": 58,
+      "spoiled": 85,
+      "ratio": 1.083076923076923,
+      "p": 0.029331594533465975
+     },
+     "coin | 3": {
+      "errors": 564,
+      "repaired": 129,
+      "spoiled": 368,
+      "ratio": 1.7353846153846153,
+      "p": 1.1919941796952834e-27
+     },
+     "always the other | 1": {
+      "errors": 389,
+      "repaired": 108,
+      "spoiled": 172,
+      "ratio": 1.196923076923077,
+      "p": 0.00015682246854539355
+     },
+     "always the other | 3": {
+      "errors": 818,
+      "repaired": 249,
+      "spoiled": 742,
+      "ratio": 2.516923076923077,
+      "p": 1.730315601932342e-57
+     }
+    }
+   },
+   "d = 9, 50 rounds, p = 0.003": {
+    "shots": 100000,
+    "matching": 89,
+    "alone": {
+     "network": 185,
+     "library plain": 379,
+     "library correlated": 104,
+     "coin": 50178,
+     "always the other": 99911
+    },
+    "second": {
+     "network | 1": {
+      "errors": 80,
+      "repaired": 17,
+      "spoiled": 8,
+      "ratio": 0.898876404494382,
+      "p": 0.10775214433670016
+     },
+     "network | 3": {
+      "errors": 96,
+      "repaired": 43,
+      "spoiled": 50,
+      "ratio": 1.0786516853932584,
+      "p": 0.5340598617346082
+     },
+     "library plain | 1": {
+      "errors": 91,
+      "repaired": 13,
+      "spoiled": 15,
+      "ratio": 1.0224719101123596,
+      "p": 0.8505540192127172
+     },
+     "library plain | 3": {
+      "errors": 130,
+      "repaired": 31,
+      "spoiled": 72,
+      "ratio": 1.4606741573033708,
+      "p": 6.596332626922754e-05
+     },
+     "library correlated | 1": {
+      "errors": 92,
+      "repaired": 12,
+      "spoiled": 15,
+      "ratio": 1.0337078651685394,
+      "p": 0.7011080384254494
+     },
+     "library correlated | 3": {
+      "errors": 102,
+      "repaired": 17,
+      "spoiled": 30,
+      "ratio": 1.146067415730337,
+      "p": 0.07894069368148693
+     },
+     "coin | 1": {
+      "errors": 92,
+      "repaired": 12,
+      "spoiled": 15,
+      "ratio": 1.0337078651685394,
+      "p": 0.7011080384254494
+     },
+     "coin | 3": {
+      "errors": 195,
+      "repaired": 32,
+      "spoiled": 138,
+      "ratio": 2.191011235955056,
+      "p": 6.898771706812938e-17
+     },
+     "always the other | 1": {
+      "errors": 115,
+      "repaired": 25,
+      "spoiled": 51,
+      "ratio": 1.2921348314606742,
+      "p": 0.003836235751614736
+     },
+     "always the other | 3": {
+      "errors": 298,
+      "repaired": 71,
+      "spoiled": 280,
+      "ratio": 3.348314606741573,
+      "p": 1.770752827045223e-30
+     }
+    }
+   },
+   "d = 9, 50 rounds, p = 0.004": {
+    "shots": 50000,
+    "matching": 211,
+    "alone": {
+     "network": 521,
+     "library plain": 748,
+     "library correlated": 237,
+     "coin": 25000,
+     "always the other": 49789
+    },
+    "second": {
+     "network | 1": {
+      "errors": 200,
+      "repaired": 43,
+      "spoiled": 32,
+      "ratio": 0.9478672985781991,
+      "p": 0.24804574189251954
+     },
+     "network | 3": {
+      "errors": 255,
+      "repaired": 84,
+      "spoiled": 128,
+      "ratio": 1.2085308056872037,
+      "p": 0.00305301532160749
+     },
+     "library plain | 1": {
+      "errors": 203,
+      "repaired": 51,
+      "spoiled": 43,
+      "ratio": 0.9620853080568721,
+      "p": 0.4704921148903902
+     },
+     "library plain | 3": {
+      "errors": 273,
+      "repaired": 84,
+      "spoiled": 146,
+      "ratio": 1.2938388625592416,
+      "p": 5.2340368085827704e-05
+     },
+     "library correlated | 1": {
+      "errors": 212,
+      "repaired": 35,
+      "spoiled": 36,
+      "ratio": 1.004739336492891,
+      "p": 0.9999999999999996
+     },
+     "library correlated | 3": {
+      "errors": 237,
+      "repaired": 46,
+      "spoiled": 72,
+      "ratio": 1.1232227488151658,
+      "p": 0.020970029530033806
+     },
+     "coin | 1": {
+      "errors": 231,
+      "repaired": 40,
+      "spoiled": 60,
+      "ratio": 1.09478672985782,
+      "p": 0.05688793364097981
+     },
+     "coin | 3": {
+      "errors": 446,
+      "repaired": 76,
+      "spoiled": 311,
+      "ratio": 2.1137440758293837,
+      "p": 7.660384605564644e-35
+     },
+     "always the other | 1": {
+      "errors": 248,
+      "repaired": 82,
+      "spoiled": 119,
+      "ratio": 1.1753554502369667,
+      "p": 0.01092642859398938
+     },
+     "always the other | 3": {
+      "errors": 645,
+      "repaired": 164,
+      "spoiled": 598,
+      "ratio": 3.056872037914692,
+      "p": 8.88192764791282e-59
+     }
+    }
+   },
+   "d = 9, 50 rounds, p = 0.005": {
+    "shots": 20000,
+    "matching": 296,
+    "alone": {
+     "network": 694,
+     "library plain": 843,
+     "library correlated": 342,
+     "coin": 10067,
+     "always the other": 19704
+    },
+    "second": {
+     "network | 1": {
+      "errors": 290,
+      "repaired": 63,
+      "spoiled": 57,
+      "ratio": 0.9797297297297297,
+      "p": 0.6482600518209565
+     },
+     "network | 3": {
+      "errors": 347,
+      "repaired": 120,
+      "spoiled": 171,
+      "ratio": 1.1722972972972974,
+      "p": 0.003308798633127161
+     },
+     "library plain | 1": {
+      "errors": 301,
+      "repaired": 63,
+      "spoiled": 68,
+      "ratio": 1.0168918918918919,
+      "p": 0.7268761029664762
+     },
+     "library plain | 3": {
+      "errors": 395,
+      "repaired": 113,
+      "spoiled": 212,
+      "ratio": 1.3344594594594594,
+      "p": 4.3203886762267334e-08
+     },
+     "library correlated | 1": {
+      "errors": 303,
+      "repaired": 48,
+      "spoiled": 55,
+      "ratio": 1.0236486486486487,
+      "p": 0.5546010666648538
+     },
+     "library correlated | 3": {
+      "errors": 337,
+      "repaired": 60,
+      "spoiled": 101,
+      "ratio": 1.1385135135135136,
+      "p": 0.0015383166151491517
+     },
+     "coin | 1": {
+      "errors": 332,
+      "repaired": 46,
+      "spoiled": 82,
+      "ratio": 1.1216216216216217,
+      "p": 0.0018624685242991056
+     },
+     "coin | 3": {
+      "errors": 584,
+      "repaired": 105,
+      "spoiled": 393,
+      "ratio": 1.972972972972973,
+      "p": 3.6512728241789902e-40
+     },
+     "always the other | 1": {
+      "errors": 349,
+      "repaired": 111,
+      "spoiled": 164,
+      "ratio": 1.179054054054054,
+      "p": 0.0016653032084299555
+     },
+     "always the other | 3": {
+      "errors": 805,
+      "repaired": 224,
+      "spoiled": 733,
+      "ratio": 2.7195945945945947,
+      "p": 1.0290553841730195e-63
+     }
+    }
+   }
+  }
+ }
+}

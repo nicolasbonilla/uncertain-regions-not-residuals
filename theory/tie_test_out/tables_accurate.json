@@ -1,0 +1,90 @@
+{
+ "table": "accurate",
+ "windows": 8192,
+ "ties": 1716,
+ "ties_corrected_by_table": 644,
+ "decided": 6476,
+ "abstentions": 434,
+ "false_corrections": 212,
+ "abstentions_by_faults_of_lighter": {
+  "0": 0,
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 2,
+  "5": 55,
+  "6": 377,
+  "7": 0
+ },
+ "false_by_faults_of_lighter": {
+  "0": 0,
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 18,
+  "6": 194,
+  "7": 0
+ },
+ "rho": "2",
+ "worst_pattern": "0011011010",
+ "worst_pattern_windows": {
+  "tied": 4,
+  "abstention": 2,
+  "false_correction": 1,
+  "as_the_rule": 3
+ },
+ "floor": "7/4",
+ "variants": {
+  "ties none corrected": {
+   "rho": "21/11",
+   "worst_pattern": "111011000101101101000",
+   "entries_changed": 644
+  },
+  "ties all corrected": {
+   "rho": "33/16",
+   "worst_pattern": "110000001101110000001111011000000111",
+   "entries_changed": 1072
+  },
+  "ties copy newest edge": {
+   "rho": "2",
+   "worst_pattern": "1100000101101",
+   "entries_changed": 1180
+  },
+  "ties copy oldest edge": {
+   "rho": "2",
+   "worst_pattern": "1100000101011",
+   "entries_changed": 1152
+  },
+  "false corrections removed, ties as trained": {
+   "rho": "31/16",
+   "worst_pattern": "0001011101000110110100101011011",
+   "entries_changed": 212
+  },
+  "false corrections removed, ties none corrected": {
+   "rho": "9/5",
+   "worst_pattern": "100011110",
+   "entries_changed": 856
+  },
+  "false corrections removed, ties all corrected": {
+   "rho": "2",
+   "worst_pattern": "0000000111111",
+   "entries_changed": 1284
+  },
+  "decided windows by the rule, ties as trained": {
+   "rho": "25/13",
+   "worst_pattern": "1100110100101101100101001",
+   "entries_changed": 646
+  },
+  "rule, ties none corrected": {
+   "rho": "13/7",
+   "worst_pattern": "0000011111110",
+   "entries_changed": 1290
+  },
+  "rule, ties all corrected": {
+   "rho": "7/4",
+   "worst_pattern": "000000111111110",
+   "entries_changed": 1718
+  }
+ }
+}

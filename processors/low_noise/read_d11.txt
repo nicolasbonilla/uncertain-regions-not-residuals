@@ -1,0 +1,54 @@
+files:
+  lowfast_d11_trust.json (SHA-256 35b007d0f7628dd8...), model fast, d = 11, rounds 11, final True, 30049 s
+
+0  INTEGRITY
+  lowfast_d11_trust.json: pass 'torch float32, double precision within the margin of a threshold'; shots 8192008; decided in double precision 750874; audited 5128 (differ 0); wrong shots decided again 279 (differ 0); against the numpy pass: {'shots': 8, 'decisions_that_differ': 0}; largest difference single against double 0.0003594029481490679; margin 0.017970147407453396
+  p = 0.0015: 8192000 shots (X 4096000, Z 4096000); cut by the clock; shots with some decoder wrong 279
+-> passed
+
+1  REPLICATION OF THE AUDIT'S LOW-NOISE MEASUREMENTS (two bases together)
+  p = 0.0015, plain matching: here 69 in 8192000 (rate 8.423e-06, 95 % interval 6.553e-06 to 1.066e-05); the audit's measurement fixed in advance at d = 11 84 in 8000000 (rate 1.05e-05); same rate? p-value 0.196
+  p = 0.0015, released pipeline: here 153 in 8192000 (rate 1.868e-05, 95 % interval 1.583e-05 to 2.188e-05); the audit's measurement fixed in advance at d = 11 139 in 8000000 (rate 1.737e-05); same rate? p-value 0.559
+-> the rates of the audit's measurement are reproduced
+
+2  CONTROLS OF THE METHOD
+  trust 2 against the released pipeline: 0 of 2048000 shots differ
+  trust 0 against plain matching: 0 of 949389 shots differ (shots where the runner's view is the raw syndrome and no decision is other than an edge); on all the shots of those blocks: 0 differ
+  slow implementation (weights replaced shot by shot) against the fixed graphs: 0 of 576 answers differ
+-> all controls of the method are zero
+
+3  THE SENTENCES FIXED BEFOREHAND
+  replication of the direction (level 0.05): the released pipeline against plain matching
+  R.01: replicated at p = 0.0015, d = 11: the Fast pipeline made more logical errors than plain matching on the same shots: 153 against 69 in 8192000 shots; ratio 2.22 (95 % conditional interval 1.69 to 2.9); p-value 1.41e-09.
+  family of this distance (4 exact sign tests, level 0.0125)
+  A.01: at p = 0.0015, d = 11, the Fast network used as advice at trust 1.0000 made FEWER logical errors than the released pipeline on the same shots: 80 against 153 in 8192000 shots; ratio 0.523 (95 % conditional interval 0.471 to 0.605); p-value 4.52e-15.
+  A.03: at p = 0.0015, d = 11, advice at trust 1.0000 against plain matching: the difference is not significant at this sample size: 80 against 69 in 8192000 shots; ratio 1.16 (0.867 to 1.55); p-value 0.343, above the level 0.0125.
+  A.01: at p = 0.0015, d = 11, the Fast network used as advice at trust 0.5000 made FEWER logical errors than the released pipeline on the same shots: 47 against 153 in 8192000 shots; ratio 0.307 (95 % conditional interval 0.253 to 0.389); p-value 2.21e-21.
+  A.01: at p = 0.0015, d = 11, the Fast network used as advice at trust 0.5000 made FEWER logical errors than plain matching on the same shots: 47 against 69 in 8192000 shots; ratio 0.681 (95 % conditional interval 0.519 to 0.913); p-value 0.00921.
+
+4  EVERY DECODER AT EVERY NOISE LEVEL (descriptive; p-values exact, two-sided, not corrected)
+  p = 0.0015, 8192000 shots (cut by the clock)
+    plain        failures     69 (rate 8.423e-06) | against the released pipeline: only this fails    55, only the other   139, both    14; ratio 0.451 (0.345 to 0.59); p = 1.41e-09
+    hard         failures    153 (rate 1.868e-05) | against plain matching: only this fails   139, only the other    55, both    14; ratio 2.22 (1.69 to 2.9); p = 1.41e-09
+    tau=1.0000   failures     80 (rate 9.766e-06) | against plain matching: only this fails    61, only the other    50, both    19; ratio 1.16 (0.867 to 1.55); p = 0.343 | against the released pipeline: only this fails    11, only the other    84, both    69; ratio 0.523 (0.471 to 0.605); p = 4.52e-15
+    tau=0.6667   failures     55 (rate 6.714e-06) | against plain matching: only this fails    33, only the other    47, both    22; ratio 0.797 (0.596 to 1.08); p = 0.146 | against the released pipeline: only this fails    15, only the other   113, both    40; ratio 0.359 (0.305 to 0.442); p = 8.93e-20
+    tau=0.5000   failures     47 (rate 5.737e-06) | against plain matching: only this fails    22, only the other    44, both    25; ratio 0.681 (0.519 to 0.913); p = 0.00921 | against the released pipeline: only this fails    16, only the other   122, both    31; ratio 0.307 (0.253 to 0.389); p = 2.21e-21
+    tau=0.2500   failures     42 (rate 5.127e-06) | against plain matching: only this fails    10, only the other    37, both    32; ratio 0.609 (0.501 to 0.783); p = 9.85e-05 | against the released pipeline: only this fails    23, only the other   134, both    19; ratio 0.275 (0.211 to 0.366); p = 3e-20
+    thr=2        failures    113 (rate 1.379e-05) | against plain matching: only this fails    98, only the other    54, both    15; ratio 1.64 (1.24 to 2.17); p = 0.000449 | against the released pipeline: only this fails    57, only the other    97, both    56; ratio 0.739 (0.615 to 0.894); p = 0.00159
+    thr=5        failures     57 (rate 6.958e-06) | against plain matching: only this fails    27, only the other    39, both    30; ratio 0.826 (0.639 to 1.08); p = 0.175 | against the released pipeline: only this fails    37, only the other   133, both    20; ratio 0.373 (0.287 to 0.488); p = 6.51e-14
+    basis X: plain 31, hard 82, tau=1.0000 43, tau=0.6667 28, tau=0.5000 21, tau=0.2500 18, thr=2 62, thr=5 23
+    basis Z: plain 38, hard 71, tau=1.0000 37, tau=0.6667 27, tau=0.5000 26, tau=0.2500 24, thr=2 51, thr=5 34
+
+5  THE GUESSES WRITTEN BEFORE THE SESSIONS
+  G1 (the released pipeline has more failures than plain matching at p = 0.0015): 153 against 69: held
+  G7 (d = 11, order of the levels at p = 0.0015: 1/2 <= 2/3 <= 1 <= released): [47, 55, 80, 153]: held
+  G8 (ratio of trust 0.5000 to plain matching at p = 0.0015 within 0.55 to 1.00): 0.681: held
+  G8 (ratio of trust 1.0000 to plain matching at p = 0.0015 within 1.00 to 1.60): 1.159: held
+
+6  INFORMATION
+  p = 0.0015 basis X, 4096000 shots: events per shot events 32.774, fixed_graph_events 74.022, other_decisions 0.000, proposed_edges 21.148, residual_released 0.525, residual_thr=2 1.285, residual_thr=5 5.225
+      microseconds per shot: decode_tau=0.0000 93.3, decode_tau=0.2500 77.4, decode_tau=0.5000 71.9, decode_tau=0.6667 64.0, decode_tau=1.0000 63.2, decode_tau=2.0000 45.5, encode 30.7, network 2420.9, plain_decode 11.0, postprocess 179.4, proposals 238.2, recheck_of_wrong_shots 3.6, released_decode 6.1, sample 7.8, slow_check 0.3, thresholds 384.5; in all 278 shots per second
+      shots with a decision that is no edge: 0; shots where the runner's view differs from the raw events: 2195315
+  p = 0.0015 basis Z, 4096000 shots: events per shot events 32.771, fixed_graph_events 74.017, other_decisions 0.000, proposed_edges 21.147, residual_released 0.533, residual_thr=2 1.297, residual_thr=5 5.201
+      microseconds per shot: decode_tau=0.0000 93.3, decode_tau=0.2500 77.2, decode_tau=0.5000 71.6, decode_tau=0.6667 63.5, decode_tau=1.0000 63.2, decode_tau=2.0000 45.6, encode 30.6, network 2559.5, plain_decode 10.7, postprocess 180.5, proposals 238.8, recheck_of_wrong_shots 3.5, released_decode 6.1, sample 7.8, slow_check 0.4, thresholds 386.3; in all 268 shots per second
+      shots with a decision that is no edge: 0; shots where the runner's view differs from the raw events: 2198658
