@@ -1,0 +1,23 @@
+{
+  "title": "Neural pre-decoders for quantum error correction should forward uncertain regions, not residuals (programs and data)",
+  "upload_type": "software",
+  "description": "<p>Repository of the paper, programs and results of N. Bonilla Vargas, <em>Neural pre-decoders for quantum error correction should forward uncertain regions, not residuals</em>.</p><p>Version 0.1.0 holds no results: it was made to obtain the DOI that the deposit and the paper cite. The deposit is version 1.0.0.</p>",
+  "creators": [
+    {
+      "name": "Bonilla Vargas, Nicolás",
+      "affiliation": "Universidad Nacional de Colombia",
+      "orcid": "0009-0006-6155-4391"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "quantum error correction",
+    "neural decoder",
+    "neural pre-decoder",
+    "residual syndrome",
+    "real-time decoding",
+    "surface code"
+  ],
+  "version": "0.1.0"
+}
